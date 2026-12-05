@@ -140,7 +140,7 @@ class IrcCommand(TextCodec):
     command         ::=  letter* / 3digit
     ```"""
 
-    command: str  # TODO: validate this later
+    command: str
 
     @override
     def encode(self) -> str:

@@ -1,6 +1,7 @@
 from dataclasses import dataclass, fields
 from typing import get_type_hints
 
+from salty_irc_client.command_ids import IrcCommandId
 from salty_irc_client.message import (
     IrcCommand,
     IrcMessage,
@@ -44,7 +45,7 @@ def main() -> None:
         setattr(config, f.name, value)
 
     msg = IrcMessage(
-        command=IrcCommand("CAP"),
+        command=IrcCommand(IrcCommandId.CAP),
         parameters=IrcParameters(
             (
                 IrcParameter("*"),
