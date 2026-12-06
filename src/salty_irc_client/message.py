@@ -97,7 +97,7 @@ class IrcTag(TextCodec):
         if not self.value:
             return
 
-        if '\0' in self._escaped_value:
+        if '\0' in self.value:
             raise ValueError("tag value must not contain NUL")
 
     @override
