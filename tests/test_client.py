@@ -9,7 +9,8 @@ not a protocol rule; those tests say so in their docstrings.
 
 import pytest
 
-from salty_irc_client.client import format_message, input_to_message
+from salty_irc_client.client import format_message, input_to_message, joined_channel
+from salty_irc_client.command_ids import IrcNumeric
 from salty_irc_client.message import IrcMessage
 
 # ---------------------------------------------------------------------------
@@ -112,3 +113,86 @@ def test_format_other_messages_shows_the_line() -> None:
     """
     message = IrcMessage.decode(":WiZ!jto@tolsun.oulu.fi KICK #Finnish John\r\n")
     assert format_message(message) == ":WiZ!jto@tolsun.oulu.fi KICK #Finnish :John"
+
+
+@pytest.mark.parametrize(
+    ("line", "numeric", "rest"),
+    [
+        (
+            ":ircd.stealth.net 302 yournick :syrk=+syrk@millennium.stealth.net",
+            IrcNumeric.RPL_USERHOST,
+            "syrk=+syrk@millennium.stealth.net",
+        ),
+        (
+            ":server.example 406 val someone :There was no such nickname",
+            IrcNumeric.ERR_WASNOSUCHNICK,
+            "someone: There was no such nickname",
+        ),
+        (
+            ":calcium.libera.chat 319 val val :#ircv3 #libera +#limnoria",
+            IrcNumeric.RPL_WHOISCHANNELS,
+            "val: #ircv3 #libera +#limnoria",
+        ),
+        (
+            ":example.com 400 dan!~d@n PACK :Could not process multiple invalid parameters",
+            IrcNumeric.ERR_UNKNOWNERROR,
+            "PACK: Could not process multiple invalid parameters",
+        ),
+        (
+            ":example.com 400 dan!~d@n PACK BOX :Could not find box to pack",
+            IrcNumeric.ERR_UNKNOWNERROR,
+            "PACK BOX: Could not find box to pack",
+        ),
+    ],
+)
+def test_format_numerics(line: str, numeric: IrcNumeric, rest: str) -> None:
+    """Spec examples from the USERHOST, WHOWAS, WHOIS and ERR_UNKNOWNERROR
+    sections. Spec, Numerics: "the first parameter of most numerics is the
+    target of that numeric (the nickname of the client that is receiving it)",
+    and every numeric listed there starts with `<client>` except RPL_NONE.
+    Design: show the numeric's name, then the parameters after `<client>`, with
+    the last one (usually the human-readable text) after a colon.
+    """
+    assert (
+        format_message(IrcMessage.decode(line + "\r\n")) == f"* {numeric.name}: {rest}"
+    )
+
+
+def test_format_numeric_not_in_spec_shows_the_line() -> None:
+    """Design: a numeric the spec doesn't list is shown as its raw line, since
+    there's no name to give it. `250` isn't in the spec's Numerics section;
+    this line is one Libera.Chat sent during registration.
+    """
+    line = ":zirconium.libera.chat 250 SaltyTaro :Highest connection count: 2668 (2667 clients) (36101 connections received)"
+    assert format_message(IrcMessage.decode(line + "\r\n")) == line
+
+
+# ---------------------------------------------------------------------------
+# Which channel we're in: only a JOIN the server sends back for our own nick
+# ---------------------------------------------------------------------------
+
+
+@pytest.mark.parametrize(
+    ("line", "nick", "channel"),
+    [
+        (":dan-!d@localhost JOIN #test", "dan-", "#test"),
+        (":WiZ JOIN #Twilight_zone", "WiZ", "#Twilight_zone"),
+        (":dan-!d@localhost JOIN #test", "SaltyTaro", None),
+        (":dan-!d@localhost PART #test", "dan-", None),
+        (
+            ":zirconium.libera.chat 403 SaltyTaro saltytaro-test :No such channel",
+            "SaltyTaro",
+            None,
+        ),
+    ],
+)
+def test_joined_channel(line: str, nick: str, channel: str | None) -> None:
+    """Spec, JOIN message: "If a client’s JOIN command to the server is
+    successful, the server MUST send, in this order: A JOIN message with the
+    client as the message <source> and the channel they have joined as the
+    first parameter of the message." The JOIN lines are the spec's examples.
+    Design: only that JOIN switches the current channel; someone else's JOIN,
+    a PART, or an error reply doesn't. The 403 line is Libera.Chat's reply to
+    a failed `/join saltytaro-test`.
+    """
+    assert joined_channel(IrcMessage.decode(line + "\r\n"), nick) == channel

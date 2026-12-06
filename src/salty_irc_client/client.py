@@ -25,11 +25,29 @@ class IrcConfig:
     realname: str = "Salty IRC Client"
 
 
+@dataclass
+class ChatState:
+    nick: str
+    channel: str | None = None
+
+
 def make_message(command: IrcCommandName, params: Sequence[str]) -> IrcMessage:
     return IrcMessage(
         command=IrcCommand(command),
         parameters=IrcParameters.from_values(params),
     )
+
+
+def format_numeric(numeric: IrcNumeric, parts: list[str]) -> str:
+    details = parts[1:]
+    if len(details) == 0:
+        return f"* {numeric.name}"
+
+    elif len(details) == 1:
+        return f"* {numeric.name}: {details[0]}"
+
+    middle = " ".join(details[:-1])
+    return f"* {numeric.name}: {middle}: {details[-1]}"
 
 
 def format_message(message: IrcMessage) -> str:
@@ -60,7 +78,21 @@ def format_message(message: IrcMessage) -> str:
     elif command == IrcCommandName.QUIT:
         return f"- {name} quit"
 
+    elif command in IrcNumeric:
+        return format_numeric(IrcNumeric(command), parts)
+
     return message.encode().removesuffix("\r\n")
+
+
+def joined_channel(message: IrcMessage, nick: str) -> str | None:
+    parts = message.parameters.values
+    if message.command.command != IrcCommandName.JOIN or len(parts) < 1:
+        return None
+
+    if message.source is None or message.source.nick != nick:
+        return None
+
+    return parts[0]
 
 
 def input_to_message(line: str, channel: str | None) -> IrcMessage | None:
@@ -129,7 +161,7 @@ async def register(connection: Connection, config: IrcConfig) -> str:
             return nick
 
 
-async def stay_connected(connection: Connection) -> None:
+async def stay_connected(connection: Connection, state: ChatState) -> None:
     while True:
         message = await receive(connection)
         if message is None:
@@ -137,6 +169,10 @@ async def stay_connected(connection: Connection) -> None:
 
         if message.command.command == IrcCommandName.PING:
             await answer_ping(connection, message)
+
+        channel = joined_channel(message, state.nick)
+        if channel is not None:
+            state.channel = channel
 
 
 async def open_keyboard() -> asyncio.StreamReader:
@@ -148,9 +184,8 @@ async def open_keyboard() -> asyncio.StreamReader:
     return keyboard
 
 
-async def read_keyboard(connection: Connection, nick: str) -> None:
+async def read_keyboard(connection: Connection, state: ChatState) -> None:
     keyboard = await open_keyboard()
-    channel: str | None = None
 
     while True:
         data = await keyboard.readline()
@@ -162,7 +197,7 @@ async def read_keyboard(connection: Connection, nick: str) -> None:
 
         line = data.decode("utf-8").strip()
         try:
-            message = input_to_message(line, channel)
+            message = input_to_message(line, state.channel)
         except ValueError as exc:
             print(exc)
             continue
@@ -174,20 +209,18 @@ async def read_keyboard(connection: Connection, nick: str) -> None:
         await connection.send_message(message)
 
         command = message.command.command
-        if command == IrcCommandName.JOIN:
-            channel = message.parameters.values[0]
-
-        elif command == IrcCommandName.PRIVMSG:
-            print(f"{channel} [{nick}] {line}")
+        if command == IrcCommandName.PRIVMSG:
+            print(f"{state.channel} [{state.nick}] {line}")
 
         elif command == IrcCommandName.QUIT:
             return
 
 
 async def chat(connection: Connection, nick: str) -> None:
-    keyboard_task = asyncio.create_task(read_keyboard(connection, nick))
+    state = ChatState(nick=nick)
+    keyboard_task = asyncio.create_task(read_keyboard(connection, state))
     try:
-        await stay_connected(connection)
+        await stay_connected(connection, state)
     finally:
         _ = keyboard_task.cancel()
 
