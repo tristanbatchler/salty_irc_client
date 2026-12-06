@@ -12,11 +12,6 @@ import pytest
 from salty_irc_client.client import format_message, input_to_message
 from salty_irc_client.message import IrcMessage
 
-
-def _parts(message: IrcMessage) -> list[str]:
-    return [param.identifier for param in message.parameters.parameters]
-
-
 # ---------------------------------------------------------------------------
 # Typed lines -> messages to send
 # ---------------------------------------------------------------------------
@@ -30,7 +25,7 @@ def test_join_command() -> None:
     message = input_to_message("/join #test", None)
     assert message is not None
     assert message.command.command == "JOIN"
-    assert _parts(message) == ["#test"]
+    assert message.parameters.values == ["#test"]
 
 
 def test_text_is_sent_to_the_current_channel() -> None:
@@ -41,7 +36,7 @@ def test_text_is_sent_to_the_current_channel() -> None:
     message = input_to_message("Hi everyone!", "#coolpeople")
     assert message is not None
     assert message.command.command == "PRIVMSG"
-    assert _parts(message) == ["#coolpeople", "Hi everyone!"]
+    assert message.parameters.values == ["#coolpeople", "Hi everyone!"]
 
 
 def test_quit_command() -> None:
@@ -51,7 +46,7 @@ def test_quit_command() -> None:
     message = input_to_message("/quit", "#coolpeople")
     assert message is not None
     assert message.command.command == "QUIT"
-    assert len(_parts(message)) <= 1
+    assert len(message.parameters.values) <= 1
 
 
 @pytest.mark.parametrize(

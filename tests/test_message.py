@@ -18,10 +18,10 @@ from typing import cast
 import pytest
 import yaml
 
+from salty_irc_client.command_ids import IrcCommandName, IrcNumeric
 from salty_irc_client.message import (
     IrcCommand,
     IrcMessage,
-    IrcParameter,
     IrcParameters,
     IrcSource,
     IrcTag,
@@ -224,22 +224,6 @@ MSG_SPLIT_VERBS_AND_PARAMS = [
 # ---------------------------------------------------------------------------
 
 
-def key_from_string(raw: str) -> IrcTagKey:
-    """Split a tag key like "+vendor.example/name" into its parts.
-
-    IRCv3: <key> ::= [ <client_prefix> ] [ <vendor> '/' ] <key_name>
-    """
-    include_prefix = raw.startswith("+")
-    if include_prefix:
-        raw = raw[1:]
-    vendor, _, name = raw.rpartition("/")
-    return IrcTagKey(name, include_prefix=include_prefix, vendor=vendor or None)
-
-
-def parameters(*values: str) -> IrcParameters:
-    return IrcParameters(tuple(IrcParameter(value) for value in values))
-
-
 def message_from_case(case: JoinCase) -> IrcMessage:
     if case.source is not None:
         # Every source in msg-join.yaml is a bare word ("src", "coolguy"),
@@ -249,10 +233,10 @@ def message_from_case(case: JoinCase) -> IrcMessage:
         )
     return IrcMessage(
         command=IrcCommand(case.verb),
-        parameters=parameters(*case.params),
+        parameters=IrcParameters.from_values(case.params),
         tags=IrcTags(
             tuple(
-                IrcTag(key_from_string(key), value) for key, value in case.tags.items()
+                IrcTag(IrcTagKey.decode(key), value) for key, value in case.tags.items()
             )
         )
         if case.tags
@@ -329,7 +313,9 @@ def test_modern_spec_parameter_examples(
     `Hey!`), either is accepted; the others need the ':' because the last param
     is empty, has a space, or starts with ':'.
     """
-    message = IrcMessage(IrcCommand(command), parameters(*params), source=source)
+    message = IrcMessage(
+        IrcCommand(command), IrcParameters.from_values(params), source=source
+    )
     assert render(message) in lines
 
 
@@ -339,7 +325,9 @@ def test_message_without_parameters() -> None:
     (msg-join.yaml "Simple test with source and no params" checks the same:
     `:src AWAY`.)
     """
-    assert render(IrcMessage(IrcCommand("AWAY"), parameters())) == "AWAY"
+    assert (
+        render(IrcMessage(IrcCommand("AWAY"), IrcParameters.from_values([]))) == "AWAY"
+    )
 
 
 # ---------------------------------------------------------------------------
@@ -355,13 +343,13 @@ def test_middle_parameter_rejects(bad: str) -> None:
     character MUST be sent with a preceding ':'", which only the last one can be.
     """
     with pytest.raises(ValueError):
-        _ = parameters(bad, "last")
+        _ = IrcParameters.from_values([bad, "last"])
 
 
 @pytest.mark.parametrize("ok", ["a:b", "x:::", "#chan"])
 def test_middle_parameter_allows_inner_colons(ok: str) -> None:
     """modern.ircdocs.horse: in `middle`, colons are allowed after the first character."""
-    message = IrcMessage(IrcCommand("FOO"), parameters(ok, "last"))
+    message = IrcMessage(IrcCommand("FOO"), IrcParameters.from_values([ok, "last"]))
     assert render(message) in {f"FOO {ok} last", f"FOO {ok} :last"}
 
 
@@ -373,14 +361,16 @@ def test_parameter_rejects_nul_cr_lf(char: str, position: str) -> None:
     """
     params = ["ok", f"bad{char}x"] if position == "trailing" else [f"bad{char}x", "ok"]
     with pytest.raises(ValueError):
-        _ = parameters(*params)
+        _ = IrcParameters.from_values(params)
 
 
 def test_message_ends_with_crlf() -> None:
     """modern.ircdocs.horse: `message ::= ... <command> <parameters> <crlf>`,
     `crlf ::= %x0D %x0A`.
     """
-    assert str(IrcMessage(IrcCommand("PING"), parameters("x"))).endswith("\r\n")
+    assert str(
+        IrcMessage(IrcCommand("PING"), IrcParameters.from_values(["x"]))
+    ).endswith("\r\n")
 
 
 # ---------------------------------------------------------------------------
@@ -694,7 +684,7 @@ def test_source_is_written_after_tags_with_a_colon() -> None:
     """
     message = IrcMessage(
         IrcCommand("foo"),
-        parameters("bar", "baz", "  "),
+        IrcParameters.from_values(["bar", "baz", "  "]),
         tags=IrcTags((IrcTag(IrcTagKey("asd")),)),
         source=IrcSource(nick="coolguy"),
     )
@@ -707,7 +697,7 @@ def test_message_without_source_has_no_colon_prefix() -> None:
     starts straight with the command. (The ':' before `x` is OPTIONAL, so
     both forms are accepted.)
     """
-    assert render(IrcMessage(IrcCommand("PING"), parameters("x"))) in {
+    assert render(IrcMessage(IrcCommand("PING"), IrcParameters.from_values(["x"]))) in {
         "PING :x",
         "PING x",
     }
@@ -775,15 +765,64 @@ def test_user_rejects_nul_cr_lf_space(char: str) -> None:
 # ---------------------------------------------------------------------------
 
 
-@pytest.mark.parametrize("text", ["PRIVMSG", "CAP", "JOIN", "001", "005", "432"])
+KNOWN_COMMANDS = [command.value for command in IrcCommandName] + [
+    numeric.value for numeric in IrcNumeric
+]
+
+
+@pytest.mark.parametrize("text", KNOWN_COMMANDS)
 def test_command_decode_round_trip(text: str) -> None:
     """modern.ircdocs.horse: `command ::= letter* / 3digit`, and "The command
     must either be a valid IRC command or a numeric (a three-digit number
-    represented as text)" - so decoding a command and encoding it again must
-    give back the same text; a numeric stays three digits. (432 is from
-    msg-split.yaml; 001 and 005 are RPL_WELCOME and RPL_ISUPPORT in the spec.)
+    represented as text)" - so every command in IrcCommandName (Client Messages)
+    and numeric in IrcNumeric (Numerics) decodes, and encodes back to the
+    same text; a numeric stays three digits.
     """
     assert IrcCommand.decode(text).encode() == text
+
+
+def test_command_accepts_lowercase_letters() -> None:
+    """RFC 2812 section 2.3.1: `letter = %x41-5A / %x61-7A ; A-Z / a-z`.
+    `foo` is a verb in msg-join.yaml.
+    """
+    assert IrcCommand("foo").encode() == "foo"
+
+
+def test_command_accepts_no_letters() -> None:
+    """modern.ircdocs.horse: `command ::= letter* / 3digit`, and `*` allows zero
+    letters. (RFC 1459 and RFC 2812 require at least one: `1*letter`. This
+    client follows the modern spec.)
+    """
+    assert IrcCommand("").encode() == ""
+
+
+@pytest.mark.parametrize(
+    "bad",
+    [
+        pytest.param("12", id="two digits"),
+        pytest.param("0001", id="four digits"),
+        pytest.param("PRIVMSG1", id="letters then a digit"),
+        pytest.param("1PRIVMSG", id="a digit then letters"),
+        pytest.param("PRIV MSG", id="space"),
+        pytest.param("PRIV-MSG", id="hyphen"),
+        pytest.param("PRIVMSG\r\n", id="CR LF"),
+        pytest.param("PRIVMSGÉ", id="non-ASCII letter"),
+    ],
+)
+def test_command_rejects(bad: str) -> None:
+    """modern.ircdocs.horse: `command ::= letter* / 3digit` - only letters, or
+    exactly three digits, never a mix. RFC 2812 section 2.3.1 defines the
+    characters: `letter = %x41-5A / %x61-7A ; A-Z / a-z` and
+    `digit = %x30-39 ; 0-9`.
+    """
+    with pytest.raises(ValueError):
+        _ = IrcCommand(bad)
+
+
+def test_command_decode_rejects() -> None:
+    """Decoding checks the same `command ::= letter* / 3digit` rule."""
+    with pytest.raises(ValueError):
+        _ = IrcCommand.decode("12")
 
 
 @pytest.mark.parametrize(
@@ -809,9 +848,7 @@ def test_parameters_decode_modern_spec_examples(text: str, expected: list[str]) 
     of each example line after the command, with its leading SPACE, as in
     `parameters ::= *( SPACE middle ) [ SPACE ":" trailing ]`.
     """
-    assert [
-        param.identifier for param in IrcParameters.decode(text).parameters
-    ] == expected
+    assert IrcParameters.decode(text).values == expected
 
 
 def test_parameters_decode_nothing() -> None:
@@ -844,7 +881,7 @@ def _unique[T](items: list[T], key: Callable[[T], str]) -> dict[str, T]:
 
 
 ROUND_TRIP_TAG_KEYS = _unique(
-    [key_from_string(key) for key in MSG_SPLIT_TAG_KEYS + IRCV3_EXAMPLE_TAG_KEYS], str
+    [IrcTagKey.decode(key) for key in MSG_SPLIT_TAG_KEYS + IRCV3_EXAMPLE_TAG_KEYS], str
 )
 
 
@@ -857,7 +894,7 @@ def test_tag_key_round_trip(key: IrcTagKey) -> None:
 
 
 ROUND_TRIP_TAGS = _unique(
-    [IrcTag(key_from_string(tag.key), tag.value) for tag in MSG_SPLIT_TAGS]
+    [IrcTag(IrcTagKey.decode(tag.key), tag.value) for tag in MSG_SPLIT_TAGS]
     + [IrcTag(IrcTagKey("k"), raw) for raw in [";", " ", "\\", "\r", "\n", "abc"]]
     + [IrcTag(IrcTagKey("example", include_prefix=True), "raw+:=,escaped; \\")],
     str,
@@ -876,7 +913,7 @@ def test_tag_round_trip(tag: IrcTag) -> None:
 
 def _tags(pairs: dict[str, str]) -> IrcTags:
     return IrcTags(
-        tuple(IrcTag(key_from_string(key), value) for key, value in pairs.items())
+        tuple(IrcTag(IrcTagKey.decode(key), value) for key, value in pairs.items())
     )
 
 
@@ -906,7 +943,7 @@ def test_tags_round_trip(tags: IrcTags) -> None:
 ROUND_TRIP_COMMANDS = sorted(
     {case.verb for case in MSG_JOIN}
     | {verb for verb, _ in MSG_SPLIT_VERBS_AND_PARAMS}
-    | {"001", "005"}
+    | set(KNOWN_COMMANDS)
 )
 
 
@@ -938,8 +975,8 @@ def test_parameters_round_trip(params: list[str]) -> None:
     """Design requirement: IrcParameters.decode(p.encode()) has the same
     parameters, in order (parameter order is meaningful).
     """
-    decoded = IrcParameters.decode(parameters(*params).encode())
-    assert [param.identifier for param in decoded.parameters] == params
+    decoded = IrcParameters.decode(IrcParameters.from_values(params).encode())
+    assert decoded.values == params
 
 
 def _source_parts(source: IrcSource) -> tuple[str | None, ...]:
@@ -980,7 +1017,7 @@ def test_source_round_trip(source: IrcSource) -> None:
 def _message_parts(message: IrcMessage) -> tuple[object, ...]:
     return (
         message.command.encode(),
-        [param.identifier for param in message.parameters.parameters],
+        message.parameters.values,
         _decoded(message.tags) if message.tags else {},
         _source_parts(message.source) if message.source else None,
     )
@@ -989,9 +1026,21 @@ def _message_parts(message: IrcMessage) -> tuple[object, ...]:
 ROUND_TRIP_MESSAGES = _unique(
     [message_from_case(case) for case in MSG_JOIN]
     + [
-        IrcMessage(IrcCommand("CAP"), parameters("*", "LIST", ""), source=SPEC_SERVER),
-        IrcMessage(IrcCommand("PRIVMSG"), parameters("#chan", "Hey!"), source=SPEC_DAN),
-        IrcMessage(IrcCommand("PRIVMSG"), parameters("#chan", ":-)"), source=SPEC_DAN),
+        IrcMessage(
+            IrcCommand("CAP"),
+            IrcParameters.from_values(["*", "LIST", ""]),
+            source=SPEC_SERVER,
+        ),
+        IrcMessage(
+            IrcCommand("PRIVMSG"),
+            IrcParameters.from_values(["#chan", "Hey!"]),
+            source=SPEC_DAN,
+        ),
+        IrcMessage(
+            IrcCommand("PRIVMSG"),
+            IrcParameters.from_values(["#chan", ":-)"]),
+            source=SPEC_DAN,
+        ),
     ],
     render,
 )

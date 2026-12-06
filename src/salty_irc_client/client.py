@@ -1,20 +1,17 @@
 import asyncio
 import os
 import sys
+from collections.abc import Sequence
 from dataclasses import dataclass, fields
 from typing import get_type_hints
 
-from salty_irc_client.command_ids import IrcCommandId
+from salty_irc_client.command_ids import IrcCommandName, IrcNumeric
 from salty_irc_client.message import (
     IrcCommand,
     IrcMessage,
-    IrcParameter,
     IrcParameters,
 )
 from salty_irc_client.net import Connection
-
-RPL_WELCOME = "001"
-ERR_NICKNAMEINUSE = "433"
 
 QUIT_REASON = "Goodbye"
 HELP = "Commands: /join #channel, /quit. Join a channel before sending messages."
@@ -28,16 +25,16 @@ class IrcConfig:
     realname: str = "Salty IRC Client"
 
 
-def make_message(command: IrcCommandId, params: list[str]) -> IrcMessage:
+def make_message(command: IrcCommandName, params: Sequence[str]) -> IrcMessage:
     return IrcMessage(
         command=IrcCommand(command),
-        parameters=IrcParameters(tuple(IrcParameter(param) for param in params)),
+        parameters=IrcParameters.from_values(params),
     )
 
 
 def format_message(message: IrcMessage) -> str:
     command = message.command.command
-    parts = [param.identifier for param in message.parameters.parameters]
+    parts = message.parameters.values
 
     name = ""
     if message.source is not None and message.source.nick is not None:
@@ -45,22 +42,22 @@ def format_message(message: IrcMessage) -> str:
     elif message.source is not None and message.source.server is not None:
         name = message.source.server
 
-    if command == IrcCommandId.PRIVMSG and len(parts) == 2:
+    if command == IrcCommandName.PRIVMSG and len(parts) == 2:
         return f"{parts[0]} [{name}] {parts[1]}"
 
-    elif command == IrcCommandId.NOTICE and len(parts) == 2:
+    elif command == IrcCommandName.NOTICE and len(parts) == 2:
         return f"* {parts[0]} [{name}] {parts[1]}"
 
-    elif command == IrcCommandId.JOIN and len(parts) >= 1:
+    elif command == IrcCommandName.JOIN and len(parts) >= 1:
         return f"+ {name} joined {parts[0]}"
 
-    elif command == IrcCommandId.PART and len(parts) >= 1:
+    elif command == IrcCommandName.PART and len(parts) >= 1:
         return f"- {name} left {parts[0]}"
 
-    elif command == IrcCommandId.QUIT and len(parts) == 1:
+    elif command == IrcCommandName.QUIT and len(parts) == 1:
         return f"- {name} quit ({parts[0]})"
 
-    elif command == IrcCommandId.QUIT:
+    elif command == IrcCommandName.QUIT:
         return f"- {name} quit"
 
     return message.encode().removesuffix("\r\n")
@@ -70,26 +67,28 @@ def input_to_message(line: str, channel: str | None) -> IrcMessage | None:
     words = line.split(" ")
 
     if words[0] == "/join" and len(words) == 2 and words[1] != "":
-        return make_message(IrcCommandId.JOIN, [words[1]])
+        return make_message(IrcCommandName.JOIN, [words[1]])
 
     elif line == "/quit":
-        return make_message(IrcCommandId.QUIT, [QUIT_REASON])
+        return make_message(IrcCommandName.QUIT, [QUIT_REASON])
 
     elif line.startswith("/") or line == "" or channel is None:
         return None
 
-    return make_message(IrcCommandId.PRIVMSG, [channel, line])
+    return make_message(IrcCommandName.PRIVMSG, [channel, line])
 
 
 async def receive(connection: Connection) -> IrcMessage | None:
     message = await connection.receive_message()
-    if message is not None and message.command.command != IrcCommandId.PING:
+    if message is not None and message.command.command != IrcCommandName.PING:
         print(format_message(message))
     return message
 
 
 async def answer_ping(connection: Connection, ping: IrcMessage) -> None:
-    pong = IrcMessage(command=IrcCommand(IrcCommandId.PONG), parameters=ping.parameters)
+    pong = IrcMessage(
+        command=IrcCommand(IrcCommandName.PONG), parameters=ping.parameters
+    )
     await connection.send_message(pong)
 
 
@@ -102,10 +101,10 @@ async def register(connection: Connection, config: IrcConfig) -> str:
     # SASL (if negotiated)
     # CAP END
     nick = config.nick
-    await connection.send_message(make_message(IrcCommandId.CAP, ["LS", "302"]))
-    await connection.send_message(make_message(IrcCommandId.NICK, [nick]))
+    await connection.send_message(make_message(IrcCommandName.CAP, ["LS", "302"]))
+    await connection.send_message(make_message(IrcCommandName.NICK, [nick]))
     await connection.send_message(
-        make_message(IrcCommandId.USER, [nick, "0", "*", config.realname])
+        make_message(IrcCommandName.USER, [nick, "0", "*", config.realname])
     )
 
     while True:
@@ -114,19 +113,19 @@ async def register(connection: Connection, config: IrcConfig) -> str:
             raise ConnectionError("server closed the connection during registration")
 
         command = message.command.command
-        parts = [param.identifier for param in message.parameters.parameters]
+        parts = message.parameters.values
 
-        if command == IrcCommandId.PING:
+        if command == IrcCommandName.PING:
             await answer_ping(connection, message)
 
-        elif command == IrcCommandId.CAP and len(parts) == 3 and parts[1] == "LS":
-            await connection.send_message(make_message(IrcCommandId.CAP, ["END"]))
+        elif command == IrcCommandName.CAP and len(parts) == 3 and parts[1] == "LS":
+            await connection.send_message(make_message(IrcCommandName.CAP, ["END"]))
 
-        elif command == ERR_NICKNAMEINUSE:
+        elif command == IrcNumeric.ERR_NICKNAMEINUSE:
             nick = nick + "_"
-            await connection.send_message(make_message(IrcCommandId.NICK, [nick]))
+            await connection.send_message(make_message(IrcCommandName.NICK, [nick]))
 
-        elif command == RPL_WELCOME:
+        elif command == IrcNumeric.RPL_WELCOME:
             return nick
 
 
@@ -136,7 +135,7 @@ async def stay_connected(connection: Connection) -> None:
         if message is None:
             return
 
-        if message.command.command == IrcCommandId.PING:
+        if message.command.command == IrcCommandName.PING:
             await answer_ping(connection, message)
 
 
@@ -157,7 +156,7 @@ async def read_keyboard(connection: Connection, nick: str) -> None:
         data = await keyboard.readline()
         if not data:
             await connection.send_message(
-                make_message(IrcCommandId.QUIT, [QUIT_REASON])
+                make_message(IrcCommandName.QUIT, [QUIT_REASON])
             )
             return
 
@@ -175,13 +174,13 @@ async def read_keyboard(connection: Connection, nick: str) -> None:
         await connection.send_message(message)
 
         command = message.command.command
-        if command == IrcCommandId.JOIN:
-            channel = message.parameters.parameters[0].identifier
+        if command == IrcCommandName.JOIN:
+            channel = message.parameters.values[0]
 
-        elif command == IrcCommandId.PRIVMSG:
+        elif command == IrcCommandName.PRIVMSG:
             print(f"{channel} [{nick}] {line}")
 
-        elif command == IrcCommandId.QUIT:
+        elif command == IrcCommandName.QUIT:
             return
 
 
@@ -194,7 +193,7 @@ async def chat(connection: Connection, nick: str) -> None:
 
 
 async def disconnect(connection: Connection) -> None:
-    await connection.send_message(make_message(IrcCommandId.QUIT, [QUIT_REASON]))
+    await connection.send_message(make_message(IrcCommandName.QUIT, [QUIT_REASON]))
     while await receive(connection) is not None:
         pass
 

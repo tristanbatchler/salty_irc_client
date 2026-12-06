@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import re
 from abc import ABC, abstractmethod
+from collections.abc import Sequence
 from dataclasses import dataclass
 from functools import cached_property
 from re import Pattern
@@ -77,13 +78,19 @@ class IrcTag(TextCodec):
         "\r": r"\r",
         "\n": r"\n",
     }
-    _ESCAPE_REGEX: ClassVar[Pattern[str]] = re.compile("|".join(re.escape(k) for k in _ESCAPE_TABLE))
+    _ESCAPE_REGEX: ClassVar[Pattern[str]] = re.compile(
+        "|".join(re.escape(k) for k in _ESCAPE_TABLE)
+    )
     _UNESCAPE_TABLE: ClassVar[dict[str, str]] = {v: k for k, v in _ESCAPE_TABLE.items()}
-    _UNESCAPE_REGEX: ClassVar[Pattern[str]] = re.compile("|".join(re.escape(k) for k in _UNESCAPE_TABLE))
+    _UNESCAPE_REGEX: ClassVar[Pattern[str]] = re.compile(
+        "|".join(re.escape(k) for k in _UNESCAPE_TABLE)
+    )
 
     @classmethod
-    def _apply_table_rules(cls, direction: Literal['escape', 'unescape'], text: str) -> str:
-        is_escape = direction == 'escape'
+    def _apply_table_rules(
+        cls, direction: Literal["escape", "unescape"], text: str
+    ) -> str:
+        is_escape = direction == "escape"
         regex = cls._ESCAPE_REGEX if is_escape else cls._UNESCAPE_REGEX
         table = cls._ESCAPE_TABLE if is_escape else cls._UNESCAPE_TABLE
         return regex.sub(repl=lambda match: table[match[0]], string=text)
@@ -91,13 +98,13 @@ class IrcTag(TextCodec):
     @cached_property
     def _escaped_value(self) -> str:
         assert self.value is not None, "attempted to escape value before value was set"
-        return self._apply_table_rules('escape', self.value)
+        return self._apply_table_rules("escape", self.value)
 
     def __post_init__(self):
         if not self.value:
             return
 
-        if '\0' in self.value:
+        if "\0" in self.value:
             raise ValueError("tag value must not contain NUL")
 
     @override
@@ -114,7 +121,7 @@ class IrcTag(TextCodec):
         value: str | None = None
         if "=" in text:
             text, escaped_value = text.split("=", maxsplit=1)
-            value = cls._apply_table_rules('unescape', escaped_value)
+            value = cls._apply_table_rules("unescape", escaped_value)
 
         key = IrcTagKey.decode(text)
         return cls(key, value=value)
@@ -150,6 +157,15 @@ class IrcCommand(TextCodec):
     ```"""
 
     command: str
+    _COMMAND_REGEX: ClassVar[Pattern[str]] = re.compile(
+        r"(?:[A-Za-z]*|[0-9]{3})", re.ASCII
+    )
+
+    def __post_init__(self):
+        if not re.fullmatch(self._COMMAND_REGEX, self.command):
+            raise ValueError(
+                "command must be a sequence of letters, or a 3-digit numeric code"
+            )
 
     @override
     def encode(self) -> str:
@@ -191,6 +207,14 @@ class IrcParameters(TextCodec):
     ```"""
 
     parameters: tuple[IrcParameter, ...]
+
+    @classmethod
+    def from_values(cls, values: Sequence[str]) -> Self:
+        return cls(parameters=tuple(IrcParameter(value) for value in values))
+
+    @property
+    def values(self) -> list[str]:
+        return [param.identifier for param in self.parameters]
 
     def __post_init__(self):
         if len(self.parameters) < 1:
@@ -237,8 +261,7 @@ class IrcParameters(TextCodec):
         if trailing is not None:
             all_parts.append(trailing)
 
-        params = tuple(IrcParameter.decode(part) for part in all_parts)
-        return cls(parameters=params)
+        return cls.from_values(all_parts)
 
 
 @dataclass(frozen=True)

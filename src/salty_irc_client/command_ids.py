@@ -1,7 +1,7 @@
 from enum import StrEnum
 
 
-class IrcCommandId(StrEnum):
+class IrcCommandName(StrEnum):
     CAP = "CAP"
     """The CAP command is used for capability negotiation between a server and a client."""
 
@@ -121,3 +121,658 @@ class IrcCommandId(StrEnum):
 
     WALLOPS = "WALLOPS"
     """The WALLOPS command is used to send a message to all currently connected users who have set the ‘w’ user mode for themselves. The <text> SHOULD be non-empty."""
+
+
+class IrcNumeric(StrEnum):
+    RPL_WELCOME = "001"
+    """`"<client> :Welcome to the <networkname> Network, <nick>[!<user>@<host>]"`
+
+    The first message sent after client registration, this message introduces the client to the network. The text used in the last param of this message varies wildly."""
+
+    RPL_YOURHOST = "002"
+    """`"<client> :Your host is <servername>, running version <version>"`
+
+    Part of the post-registration greeting, this numeric returns the name and software/version of the server the client is currently connected to. The text used in the last param of this message varies wildly."""
+
+    RPL_CREATED = "003"
+    """`"<client> :This server was created <datetime>"`
+
+    Part of the post-registration greeting, this numeric returns a human-readable date/time that the server was started or created. The text used in the last param of this message varies wildly."""
+
+    RPL_MYINFO = "004"
+    """`"<client> <servername> <version> <available user modes>
+  <available channel modes> [<channel modes with a parameter>]"`
+
+    Part of the post-registration greeting. Clients SHOULD discover available features using RPL_ISUPPORT tokens rather than the mode letters listed in this reply."""
+
+    RPL_ISUPPORT = "005"
+    """`"<client> <1-13 tokens> :are supported by this server"`
+
+    The ABNF representation for an RPL_ISUPPORT token is:"""
+
+    RPL_BOUNCE = "010"
+    """`"<client> <hostname> <port> :<info>"`
+
+    Sent to the client to redirect it to another server. The <info> text varies between server software and reasons for the redirection."""
+
+    RPL_STATSCOMMANDS = "212"
+    """`"<client> <command> <count> [<byte count> <remote count>]"`
+
+    Sent as a reply to the STATS command, when a client requests statistics on command usage."""
+
+    RPL_ENDOFSTATS = "219"
+    """`"<client> <stats letter> :End of /STATS report"`
+
+    Indicates the end of a STATS response."""
+
+    RPL_UMODEIS = "221"
+    """`"<client> <user modes>"`
+
+    Sent to a client to inform that client of their currently-set user modes."""
+
+    RPL_STATSUPTIME = "242"
+    """`"<client> :Server Up <days> days <hours>:<minutes>:<seconds>"`
+
+    Sent as a reply to the STATS command, when a client requests the server uptime. The text used in the last param of this message may vary."""
+
+    RPL_LUSERCLIENT = "251"
+    """`"<client> :There are <u> users and <i> invisible on <s> servers"`
+
+    Sent as a reply to the LUSERS command. <u>, <i>, and <s> are non-negative integers, and represent the number of total users, invisible users, and other servers connected to this server."""
+
+    RPL_LUSEROP = "252"
+    """`"<client> <ops> :operator(s) online"`
+
+    Sent as a reply to the LUSERS command. <ops> is a positive integer and represents the number of IRC operators connected to this server. The text used in the last param of this message may vary."""
+
+    RPL_LUSERUNKNOWN = "253"
+    """`"<client> <connections> :unknown connection(s)"`
+
+    Sent as a reply to the LUSERS command. <connections> is a positive integer and represents the number of connections to this server that are currently in an unknown state. The text used in the last param of this message may vary."""
+
+    RPL_LUSERCHANNELS = "254"
+    """`"<client> <channels> :channels formed"`
+
+    Sent as a reply to the LUSERS command. <channels> is a positive integer and represents the number of channels that currently exist on this server. The text used in the last param of this message may vary."""
+
+    RPL_LUSERME = "255"
+    """`"<client> :I have <c> clients and <s> servers"`
+
+    Sent as a reply to the LUSERS command. <c> and <s> are non-negative integers and represent the number of clients and other servers connected to this server, respectively."""
+
+    RPL_ADMINME = "256"
+    """`"<client> [<server>] :Administrative info"`
+
+    Sent as a reply to an ADMIN command, this numeric establishes the name of the server whose administrative info is being provided. The text used in the last param of this message may vary."""
+
+    RPL_ADMINLOC1 = "257"
+    """`"<client> :<info>"`
+
+    Sent as a reply to an ADMIN command, <info> is a string intended to provide information about the location of the server (i.e. city, state and country). The text used in the last param of this message varies wildly."""
+
+    RPL_ADMINLOC2 = "258"
+    """`"<client> :<info>"`
+
+    Sent as a reply to an ADMIN command, <info> is a string intended to provide information about whoever runs the server (i.e. details of the institution hosting it). The text used in the last param of this message varies wildly."""
+
+    RPL_ADMINEMAIL = "259"
+    """`"<client> :<info>"`
+
+    Sent as a reply to an ADMIN command, <info> MUST contain the email address to contact the administrator(s) of the server. The text used in the last param of this message varies wildly."""
+
+    RPL_TRYAGAIN = "263"
+    """`"<client> <command> :Please wait a while and try again."`
+
+    When a server drops a command without processing it, this numeric MUST be sent to inform the client. The text used in the last param of this message varies wildly, and commonly provides the client with more information about why the command could not be processed (i.e., due to rate-limiting)."""
+
+    RPL_LOCALUSERS = "265"
+    """`"<client> [<u> <m>] :Current local users <u>, max <m>"`
+
+    Sent as a reply to the LUSERS command. <u> and <m> are non-negative integers and represent the number of clients currently and the maximum number of clients that have been connected directly to this server at one time, respectively."""
+
+    RPL_GLOBALUSERS = "266"
+    """`"<client> [<u> <m>] :Current global users <u>, max <m>"`
+
+    Sent as a reply to the LUSERS command. <u> and <m> are non-negative integers. <u> represents the number of clients currently connected to this server, globally (directly and through other server links). <m> represents the maximum number of clients that have been connected to this server at one time, globally."""
+
+    RPL_WHOISCERTFP = "276"
+    """`"<client> <nick> :has client certificate fingerprint <fingerprint>"`
+
+    Sent as a reply to the WHOIS command, this numeric shows the SSL/TLS certificate fingerprint used by the client with the nickname <nick>. Clients MUST only be sent this numeric if they are either using the WHOIS command on themselves or they are an operator."""
+
+    RPL_NONE = "300"
+    """`Undefined format`
+
+    RPL_NONE is a dummy numeric. It does not have a defined use nor format."""
+
+    RPL_AWAY = "301"
+    """`"<client> <nick> :<message>"`
+
+    Indicates that the user with the nickname <nick> is currently away and sends the away message that they set."""
+
+    RPL_USERHOST = "302"
+    """`"<client> :[<reply>{ <reply>}]"`
+
+    Sent as a reply to the USERHOST command, this numeric lists nicknames and the information associated with them. The last parameter of this numeric (if there are any results) is a list of <reply> values, delimited by a SPACE character (' ', 0x20)."""
+
+    RPL_UNAWAY = "305"
+    """`"<client> :You are no longer marked as being away"`
+
+    Sent as a reply to the AWAY command, this lets the client know that they are no longer set as being away. The text used in the last param of this message may vary."""
+
+    RPL_NOWAWAY = "306"
+    """`"<client> :You have been marked as being away"`
+
+    Sent as a reply to the AWAY command, this lets the client know that they are set as being away. The text used in the last param of this message may vary."""
+
+    RPL_WHOISREGNICK = "307"
+    """`"<client> <nick> :has identified for this nick"`
+
+    Sent as a reply to the WHOIS command, this numeric indicates that the client with the nickname <nick> was authenticated as the owner of this nick on the network."""
+
+    RPL_WHOISUSER = "311"
+    """`"<client> <nick> <username> <host> * :<realname>"`
+
+    Sent as a reply to the WHOIS command, this numeric shows details about the client with the nickname <nick>. <username> and <realname> represent the names set by the USER command (though <username> may be set by the server in other ways). <host> represents the host used for the client in nickmasks (which may or may not be a real hostname or IP address). <host> CANNOT start with a colon (':', 0x3A) as this would get parsed as a trailing parameter – IPv6 addresses such as "::1" are prefixed with a zero ('0', 0x30) to ensure this. The second-last parameter is a literal asterisk character ('*', 0x2A) and does not mean anything."""
+
+    RPL_WHOISSERVER = "312"
+    """`"<client> <nick> <server> :<server info>"`
+
+    Sent as a reply to the WHOIS (or WHOWAS) command, this numeric shows which server the client with the nickname <nick> is (or was) connected to. <server> is the name of the server (as used in message prefixes). <server info> is a string containing a description of that server."""
+
+    RPL_WHOISOPERATOR = "313"
+    """`"<client> <nick> :is an IRC operator"`
+
+    Sent as a reply to the WHOIS command, this numeric indicates that the client with the nickname <nick> is an operator. This command MAY also indicate what type or level of operator the client is by changing the text in the last parameter of this numeric. The text used in the last param of this message varies wildly, and SHOULD be displayed as-is by IRC clients to their users."""
+
+    RPL_WHOWASUSER = "314"
+    """`"<client> <nick> <username> <host> * :<realname>"`
+
+    Sent as a reply to the WHOWAS command, this numeric shows details about one of the last clients that used the nickname <nick>. The purpose of each argument is the same as with the RPL_WHOISUSER (311) numeric."""
+
+    RPL_ENDOFWHO = "315"
+    """`"<client> <mask> :End of WHO list"`
+
+    Sent as a reply to the WHO command, this numeric indicates the end of a WHO response for the mask <mask>."""
+
+    RPL_WHOISIDLE = "317"
+    """`"<client> <nick> <secs> <signon> :seconds idle, signon time"`
+
+    Sent as a reply to the WHOIS command, this numeric indicates how long the client with the nickname <nick> has been idle. <secs> is the number of seconds since the client has been active. Servers generally denote specific commands (for instance, perhaps JOIN, PRIVMSG, NOTICE, etc) as updating the ‘idle time’, and calculate this off when the idle time was last updated. <signon> is a unix timestamp representing when the user joined the network. The text used in the last param of this message may vary."""
+
+    RPL_ENDOFWHOIS = "318"
+    """`"<client> <nick> :End of /WHOIS list"`
+
+    Sent as a reply to the WHOIS command, this numeric indicates the end of a WHOIS response for the client with the nickname <nick>."""
+
+    RPL_WHOISCHANNELS = "319"
+    """`"<client> <nick> :[prefix]<channel>{ [prefix]<channel>}`
+
+    Sent as a reply to the WHOIS command, this numeric lists the channels that the client with the nickname <nick> is joined to and their status in these channels. <prefix> is the highest channel membership prefix that the client has in that channel, if the client has one. <channel> is the name of a channel that the client is joined to. The last parameter of this numeric is a list of [prefix]<channel> pairs, delimited by a SPACE character (' ', 0x20). Clients MUST ignore the trailing SPACE character, if any."""
+
+    RPL_WHOISSPECIAL = "320"
+    """`"<client> <nick> :blah blah blah"`
+
+    Sent as a reply to the WHOIS command, this numeric is used for extra human-readable information on the client with nickname <nick>. This should only be used for non-essential information that does not need to be machine-readable or understood by client software."""
+
+    RPL_LISTSTART = "321"
+    """`"<client> Channel :Users  Name"`
+
+    Sent as a reply to the LIST command, this numeric marks the start of a channel list. As noted in the command description, this numeric MAY be skipped by the server so clients MUST NOT depend on receiving it."""
+
+    RPL_LIST = "322"
+    """`"<client> <channel> <client count> :<topic>"`
+
+    Sent as a reply to the LIST command, this numeric sends information about a channel to the client. <channel> is the name of the channel. <client count> is an integer indicating how many clients are joined to that channel. <topic> is the channel’s topic (as set by the TOPIC command)."""
+
+    RPL_LISTEND = "323"
+    """`"<client> :End of /LIST"`
+
+    Sent as a reply to the LIST command, this numeric indicates the end of a LIST response."""
+
+    RPL_CHANNELMODEIS = "324"
+    """`"<client> <channel> <modestring> <mode arguments>..."`
+
+    Sent to a client to inform them of the currently-set modes of a channel. <channel> is the name of the channel. <modestring> and <mode arguments> are a mode string and the mode arguments (delimited as separate parameters) as defined in the MODE message description."""
+
+    RPL_CREATIONTIME = "329"
+    """`"<client> <channel> <creationtime>"`
+
+    Sent to a client to inform them of the creation time of a channel. <channel> is the name of the channel. <creationtime> is a unix timestamp representing when the channel was created on the network."""
+
+    RPL_WHOISACCOUNT = "330"
+    """`"<client> <nick> <account> :is logged in as"`
+
+    Sent as a reply to the WHOIS command, this numeric indicates that the client with the nickname <nick> was authenticated as the owner of <account>."""
+
+    RPL_NOTOPIC = "331"
+    """`"<client> <channel> :No topic is set"`
+
+    Sent as a reply to the TOPIC command to inform the client that the channel with the name <channel> does not have any topic set."""
+
+    RPL_TOPIC = "332"
+    """`"<client> <channel> :<topic>"`
+
+    Sent to a client when joining the <channel> to inform them of the current topic of the channel."""
+
+    RPL_TOPICWHOTIME = "333"
+    """`"<client> <channel> <nick> <setat>"`
+
+    Sent to a client to let them know who set the topic (<nick>) and when they set it (<setat> is a unix timestamp). Sent after RPL_TOPIC (332)."""
+
+    RPL_INVITELIST = "336"
+    """`"<client> <channel>"`
+
+    Sent to a client as a reply to the INVITE command when used with no parameter, to indicate a channel the client was invited to."""
+
+    RPL_ENDOFINVITELIST = "337"
+    """`"<client> :End of /INVITE list"`
+
+    Sent as a reply to the INVITE command when used with no parameter, this numeric indicates the end of invitations a client received."""
+
+    RPL_WHOISACTUALLY = "338"
+    """`"<client> <nick> :is actually ..."
+  "<client> <nick> <host|ip> :Is actually using host"
+  "<client> <nick> <username>@<hostname> <ip> :Is actually using host"`
+
+    Sent as a reply to the WHOIS and WHOWAS commands, this numeric shows details about the client with the nickname <nick>."""
+
+    RPL_INVITING = "341"
+    """`"<client> <nick> <channel>"`
+
+    Sent as a reply to the INVITE command to indicate that the attempt was successful and the client with the nickname <nick> has been invited to <channel>."""
+
+    RPL_INVEXLIST = "346"
+    """`"<client> <channel> <mask> [<who> <set-ts>]"`
+
+    Sent as a reply to the MODE command, when clients are viewing the current entries on a channel’s invite-exception list. <mask> is the given mask on the invite-exception list."""
+
+    RPL_ENDOFINVEXLIST = "347"
+    """`"<client> <channel> :End of Channel Invite Exception List"`
+
+    Sent as a reply to the MODE command, this numeric indicates the end of a channel’s invite-exception list."""
+
+    RPL_EXCEPTLIST = "348"
+    """`"<client> <channel> <mask>"`
+
+    Sent as a reply to the MODE command, when clients are viewing the current entries on a channel’s exception list. <mask> is the given mask on the exception list."""
+
+    RPL_ENDOFEXCEPTLIST = "349"
+    """`"<client> <channel> :End of channel exception list"`
+
+    Sent as a reply to the MODE command, this numeric indicates the end of a channel’s exception list."""
+
+    RPL_VERSION = "351"
+    """`"<client> <version> <server> :<comments>"`
+
+    Sent as a reply to the VERSION command, this numeric indicates information about the desired server. <version> is the name and version of the software being used (including any revision information). <server> is the name of the server. <comments> may contain any further comments or details about the specific version of the server."""
+
+    RPL_WHOREPLY = "352"
+    """`"<client> <channel> <username> <host> <server> <nick> <flags> :<hopcount> <realname>"`
+
+    Sent as a reply to the WHO command, this numeric gives information about the client with the nickname <nick>. Refer to RPL_WHOISUSER (311) for the meaning of the fields <username>, <host> and <realname>. <server> is the name of the server the client is connected to. If the WHO command was given a channel as the <mask> parameter, then the same channel MUST be returned in <channel>. Otherwise <channel> is an arbitrary channel the client is joined to or a literal asterisk character ('*', 0x2A) if no channel is returned. <hopcount> is the number of intermediate servers between the client issuing the WHO command and the client <nick>, it might be unreliable so clients SHOULD ignore it."""
+
+    RPL_NAMREPLY = "353"
+    """`"<client> <symbol> <channel> :[prefix]<nick>{ [prefix]<nick>}"`
+
+    Sent as a reply to the NAMES command, this numeric lists the clients that are joined to <channel> and their status in that channel."""
+
+    RPL_LINKS = "364"
+    """`"<client> <server1> <server2> :<hopcount> <server info>"`
+
+    Sent as a reply to the LINKS command, this numeric specifies servers <server1> and <server2> are linked together. For servers which follow a spanning tree topology, <server2> is the closest to the client."""
+
+    RPL_ENDOFLINKS = "365"
+    """`"<client> * :End of /LINKS list"`
+
+    Sent as a reply to the LINKS command, this numeric specifies the end of a list of channel member names."""
+
+    RPL_ENDOFNAMES = "366"
+    """`"<client> <channel> :End of /NAMES list"`
+
+    Sent as a reply to the NAMES command, this numeric specifies the end of a list of channel member names."""
+
+    RPL_BANLIST = "367"
+    """`"<client> <channel> <mask> [<who> <set-ts>]"`
+
+    Sent as a reply to the MODE command, when clients are viewing the current entries on a channel’s ban list. <mask> is the given mask on the ban list."""
+
+    RPL_ENDOFBANLIST = "368"
+    """`"<client> <channel> :End of channel ban list"`
+
+    Sent as a reply to the MODE command, this numeric indicates the end of a channel’s ban list."""
+
+    RPL_ENDOFWHOWAS = "369"
+    """`"<client> <nick> :End of WHOWAS"`
+
+    Sent as a reply to the WHOWAS command, this numeric indicates the end of a WHOWAS reponse for the nickname <nick>. This numeric is sent after all other WHOWAS response numerics have been sent to the client."""
+
+    RPL_INFO = "371"
+    """`"<client> :<string>"`
+
+    Sent as a reply to the INFO command, this numeric returns human-readable information describing the server: e.g. its version, list of authors and contributors, and any other miscellaneous information which may be considered to be relevant."""
+
+    RPL_MOTD = "372"
+    """`"<client> :<line of the motd>"`
+
+    When sending the Message of the Day to the client, servers reply with each line of the MOTD as this numeric. MOTD lines MAY be wrapped to 80 characters by the server."""
+
+    RPL_ENDOFINFO = "374"
+    """`"<client> :End of INFO list"`
+
+    Indicates the end of an INFO response."""
+
+    RPL_MOTDSTART = "375"
+    """`"<client> :- <server> Message of the day - "`
+
+    Indicates the start of the Message of the Day to the client. The text used in the last param of this message may vary, and SHOULD be displayed as-is by IRC clients to their users."""
+
+    RPL_ENDOFMOTD = "376"
+    """`"<client> :End of /MOTD command."`
+
+    Indicates the end of the Message of the Day to the client. The text used in the last param of this message may vary."""
+
+    RPL_WHOISHOST = "378"
+    """`"<client> <nick> :is connecting from *@localhost 127.0.0.1"`
+
+    Sent as a reply to the WHOIS command, this numeric shows details about where the client with nickname <nick> is connecting from."""
+
+    RPL_WHOISMODES = "379"
+    """`"<client> <nick> :is using modes +ailosw"`
+
+    Sent as a reply to the WHOIS command, this numeric shows the client what user modes the target users has."""
+
+    RPL_YOUREOPER = "381"
+    """`"<client> :You are now an IRC operator"`
+
+    Sent to a client which has just successfully issued an OPER command and gained operator status. The text used in the last param of this message varies wildly."""
+
+    RPL_REHASHING = "382"
+    """`"<client> <config file> :Rehashing"`
+
+    Sent to an operator which has just successfully issued a REHASH command. The text used in the last param of this message may vary."""
+
+    RPL_TIME = "391"
+    """`"<client> <server> [<timestamp> [<TS offset>]] :<human-readable time>"`
+
+    Reply to the TIME command. Typically only contains the human-readable time, but it may include a UNIX timestamp."""
+
+    ERR_UNKNOWNERROR = "400"
+    """`"<client> <command>{ <subcommand>} :<info>"`
+
+    Indicates that the given command/subcommand could not be processed. <subcommand> may repeat for more specific subcommands."""
+
+    ERR_NOSUCHNICK = "401"
+    """`"<client> <nickname> :No such nick/channel"`
+
+    Indicates that no client can be found for the supplied nickname. The text used in the last param of this message may vary."""
+
+    ERR_NOSUCHSERVER = "402"
+    """`"<client> <server name> :No such server"`
+
+    Indicates that the given server name does not exist. The text used in the last param of this message may vary."""
+
+    ERR_NOSUCHCHANNEL = "403"
+    """`"<client> <channel> :No such channel"`
+
+    Indicates that no channel can be found for the supplied channel name. The text used in the last param of this message may vary."""
+
+    ERR_CANNOTSENDTOCHAN = "404"
+    """`"<client> <channel> :Cannot send to channel"`
+
+    Indicates that the PRIVMSG / NOTICE could not be delivered to <channel>. The text used in the last param of this message may vary."""
+
+    ERR_TOOMANYCHANNELS = "405"
+    """`"<client> <channel> :You have joined too many channels"`
+
+    Indicates that the JOIN command failed because the client has joined their maximum number of channels. The text used in the last param of this message may vary."""
+
+    ERR_WASNOSUCHNICK = "406"
+    """`"<client> <nickname> :There was no such nickname"`
+
+    Returned as a reply to WHOWAS to indicate there is no history information for that nickname."""
+
+    ERR_NOORIGIN = "409"
+    """`"<client> :No origin specified"`
+
+    Indicates a PING or PONG message missing the originator parameter which is required by old IRC servers. Nowadays, this may be used by some servers when the PING <token> is empty."""
+
+    ERR_NORECIPIENT = "411"
+    """`"<client> :No recipient given (<command>)"`
+
+    Returned by the PRIVMSG command to indicate the message wasn’t delivered because there was no recipient given."""
+
+    ERR_NOTEXTTOSEND = "412"
+    """`"<client> :No text to send"`
+
+    Returned by the PRIVMSG command to indicate the message wasn’t delivered because there was no text to send."""
+
+    ERR_INPUTTOOLONG = "417"
+    """`"<client> :Input line was too long"`
+
+    Indicates a given line does not follow the specified size limits (512 bytes for the main section, 4094 or 8191 bytes for the tag section)."""
+
+    ERR_UNKNOWNCOMMAND = "421"
+    """`"<client> <command> :Unknown command"`
+
+    Sent to a registered client to indicate that the command they sent isn’t known by the server. The text used in the last param of this message may vary."""
+
+    ERR_NOMOTD = "422"
+    """`"<client> :MOTD File is missing"`
+
+    Indicates that the Message of the Day file does not exist or could not be found. The text used in the last param of this message may vary."""
+
+    ERR_NONICKNAMEGIVEN = "431"
+    """`"<client> :No nickname given"`
+
+    Returned when a nickname parameter is expected for a command but isn’t given."""
+
+    ERR_ERRONEUSNICKNAME = "432"
+    """`"<client> <nick> :Erroneus nickname"`
+
+    Returned when a NICK command cannot be successfully completed as the desired nickname contains characters that are disallowed by the server. See the NICK command for more information on characters which are allowed in various IRC servers. The text used in the last param of this message may vary."""
+
+    ERR_NICKNAMEINUSE = "433"
+    """`"<client> <nick> :Nickname is already in use"`
+
+    Returned when a NICK command cannot be successfully completed as the desired nickname is already in use on the network. The text used in the last param of this message may vary."""
+
+    ERR_NICKCOLLISION = "436"
+    """`"<client> <nick> :Nickname collision KILL from <user>@<host>"`
+
+    Returned by a server to a client when it detects a nickname collision (registered of a NICK that already exists by another server). The text used in the last param of this message may vary."""
+
+    ERR_USERNOTINCHANNEL = "441"
+    """`"<client> <nick> <channel> :They aren't on that channel"`
+
+    Returned when a client tries to perform a channel+nick affecting command, when the nick isn’t joined to the channel (for example, MODE #channel +o nick)."""
+
+    ERR_NOTONCHANNEL = "442"
+    """`"<client> <channel> :You're not on that channel"`
+
+    Returned when a client tries to perform a channel-affecting command on a channel which the client isn’t a part of."""
+
+    ERR_USERONCHANNEL = "443"
+    """`"<client> <nick> <channel> :is already on channel"`
+
+    Returned when a client tries to invite <nick> to a channel they’re already joined to."""
+
+    ERR_NOTREGISTERED = "451"
+    """`"<client> :You have not registered"`
+
+    Returned when a client command cannot be parsed as they are not yet registered. Servers offer only a limited subset of commands until clients are properly registered to the server. The text used in the last param of this message may vary."""
+
+    ERR_NEEDMOREPARAMS = "461"
+    """`"<client> <command> :Not enough parameters"`
+
+    Returned when a client command cannot be parsed because not enough parameters were supplied. The text used in the last param of this message may vary."""
+
+    ERR_ALREADYREGISTERED = "462"
+    """`"<client> :You may not reregister"`
+
+    Returned when a client tries to change a detail that can only be set during registration (such as resending the PASS or USER after registration). The text used in the last param of this message varies."""
+
+    ERR_PASSWDMISMATCH = "464"
+    """`"<client> :Password incorrect"`
+
+    Returned to indicate that the connection could not be registered as the password was either incorrect or not supplied. The text used in the last param of this message may vary."""
+
+    ERR_YOUREBANNEDCREEP = "465"
+    """`"<client> :You are banned from this server."`
+
+    Returned to indicate that the server has been configured to explicitly deny connections from this client. The text used in the last param of this message varies wildly and typically also contains the reason for the ban and/or ban details, and SHOULD be displayed as-is by IRC clients to their users."""
+
+    ERR_CHANNELISFULL = "471"
+    """`"<client> <channel> :Cannot join channel (+l)"`
+
+    Returned to indicate that a JOIN command failed because the client limit mode has been set and the maximum number of users are already joined to the channel. The text used in the last param of this message may vary."""
+
+    ERR_UNKNOWNMODE = "472"
+    """`"<client> <modechar> :is unknown mode char to me"`
+
+    Indicates that a mode character used by a client is not recognized by the server. The text used in the last param of this message may vary."""
+
+    ERR_INVITEONLYCHAN = "473"
+    """`"<client> <channel> :Cannot join channel (+i)"`
+
+    Returned to indicate that a JOIN command failed because the channel is set to [invite-only] mode and the client has not been invited to the channel or had an invite exception set for them. The text used in the last param of this message may vary."""
+
+    ERR_BANNEDFROMCHAN = "474"
+    """`"<client> <channel> :Cannot join channel (+b)"`
+
+    Returned to indicate that a JOIN command failed because the client has been banned from the channel and has not had a ban exception set for them. The text used in the last param of this message may vary."""
+
+    ERR_BADCHANNELKEY = "475"
+    """`"<client> <channel> :Cannot join channel (+k)"`
+
+    Returned to indicate that a JOIN command failed because the channel requires a key and the key was either incorrect or not supplied. The text used in the last param of this message may vary."""
+
+    ERR_BADCHANMASK = "476"
+    """`"<client> <channel> :Bad Channel Mask"`
+
+    Indicates the supplied channel name is not valid."""
+
+    ERR_NOPRIVILEGES = "481"
+    """`"<client> :Permission Denied- You're not an IRC operator"`
+
+    Indicates that the command failed because the user is not an IRC operator. The text used in the last param of this message may vary."""
+
+    ERR_CHANOPRIVSNEEDED = "482"
+    """`"<client> <channel> :You're not channel operator"`
+
+    Indicates that a command failed because the client does not have the appropriate channel privileges. This numeric can apply for different prefixes such as halfop, operator, etc. The text used in the last param of this message may vary."""
+
+    ERR_CANTKILLSERVER = "483"
+    """`"<client> :You cant kill a server!"`
+
+    Indicates that a KILL command failed because the user tried to kill a server. The text used in the last param of this message may vary."""
+
+    ERR_NOOPERHOST = "491"
+    """`"<client> :No O-lines for your host"`
+
+    Indicates that an OPER command failed because the server has not been configured to allow connections from this client’s host to become an operator. The text used in the last param of this message may vary."""
+
+    ERR_UMODEUNKNOWNFLAG = "501"
+    """`"<client> :Unknown MODE flag"`
+
+    Indicates that a MODE command affecting a user contained a MODE letter that was not recognized. The text used in the last param of this message may vary."""
+
+    ERR_USERSDONTMATCH = "502"
+    """`"<client> :Cant change mode for other users"`
+
+    Indicates that a MODE command affecting a user failed because they were trying to set or view modes for other users. The text used in the last param of this message varies, for instance when trying to view modes for another user, a server may send: "Can't view modes for other users"."""
+
+    ERR_HELPNOTFOUND = "524"
+    """`"<client> <subject> :No help available on this topic"`
+
+    Indicates that a HELP command requested help on a subject the server does not know about."""
+
+    ERR_INVALIDKEY = "525"
+    """`"<client> <target chan> :Key is not well-formed"`
+
+    Indicates the value of a key channel mode change (+k) was rejected."""
+
+    RPL_STARTTLS = "670"
+    """`"<client> :STARTTLS successful, proceed with TLS handshake"`
+
+    This numeric is used by the IRCv3 tls extension and indicates that the client may begin a TLS handshake. For more information on this numeric, see the linked IRCv3 specification."""
+
+    RPL_WHOISSECURE = "671"
+    """`"<client> <nick> :is using a secure connection"`
+
+    Sent as a reply to the WHOIS command, this numeric shows the client is connecting to the server in a way the server considers reasonably safe from eavesdropping (e.g. connecting from localhost, using TLS, using Tor)."""
+
+    ERR_STARTTLS = "691"
+    """`"<client> :STARTTLS failed (Wrong moon phase)"`
+
+    This numeric is used by the IRCv3 tls extension and indicates that a server-side error occured and the STARTTLS command failed. For more information on this numeric, see the linked IRCv3 specification."""
+
+    ERR_INVALIDMODEPARAM = "696"
+    """`"<client> <target chan/user> <mode char> <parameter> :<description>"`
+
+    Indicates that there was a problem with a mode parameter. Replaces various implementation-specific mode-specific numerics."""
+
+    RPL_HELPSTART = "704"
+    """`"<client> <subject> :<first line of help section>"`
+
+    Indicates the start of a reply to a HELP command. The text used in the last parameter of this message may vary, and SHOULD be displayed as-is by IRC clients to their users; possibly emphasized as the title of the help section."""
+
+    RPL_HELPTXT = "705"
+    """`"<client> <subject> :<line of help text>"`
+
+    Returns a line of HELP text to the client. Lines MAY be wrapped to a certain line length by the server. Note that the final line MUST be a RPL_ENDOFHELP (706) numeric."""
+
+    RPL_ENDOFHELP = "706"
+    """`"<client> <subject> :<last line of help text>"`
+
+    Returns the final HELP line to the client."""
+
+    ERR_NOPRIVS = "723"
+    """`"<client> <priv> :Insufficient oper privileges."`
+
+    Sent by a server to alert an IRC operator that they they do not have the specific operator privilege required by this server/network to perform the command or action they requested. The text used in the last param of this message may vary."""
+
+    RPL_LOGGEDIN = "900"
+    """`"<client> <nick>!<user>@<host> <account> :You are now logged in as <username>"`
+
+    This numeric indicates that the client was logged into the specified account (whether by SASL authentication or otherwise). For more information on this numeric, see the IRCv3 sasl-3.1 extension."""
+
+    RPL_LOGGEDOUT = "901"
+    """`"<client> <nick>!<user>@<host> :You are now logged out"`
+
+    This numeric indicates that the client was logged out of their account. For more information on this numeric, see the IRCv3 sasl-3.1 extension."""
+
+    ERR_NICKLOCKED = "902"
+    """`"<client> :You must use a nick assigned to you"`
+
+    This numeric indicates that SASL authentication failed because the account is currently locked out, held, or otherwise administratively made unavailable. For more information on this numeric, see the IRCv3 sasl-3.1 extension."""
+
+    RPL_SASLSUCCESS = "903"
+    """`"<client> :SASL authentication successful"`
+
+    This numeric indicates that SASL authentication was completed successfully, and is normally sent along with RPL_LOGGEDIN (900). For more information on this numeric, see the IRCv3 sasl-3.1 extension."""
+
+    ERR_SASLFAIL = "904"
+    """`"<client> :SASL authentication failed"`
+
+    This numeric indicates that SASL authentication failed because of invalid credentials or other errors not explicitly mentioned by other numerics. For more information on this numeric, see the IRCv3 sasl-3.1 extension."""
+
+    ERR_SASLTOOLONG = "905"
+    """`"<client> :SASL message too long"`
+
+    This numeric indicates that SASL authentication failed because the AUTHENTICATE command sent by the client was too long (i.e. the parameter was longer than 400 bytes). For more information on this numeric, see the IRCv3 sasl-3.1 extension."""
+
+    ERR_SASLABORTED = "906"
+    """`"<client> :SASL authentication aborted"`
+
+    This numeric indicates that SASL authentication failed because the client sent an AUTHENTICATE command with the parameter ('*', 0x2A). For more information on this numeric, see the IRCv3 sasl-3.1 extension."""
+
+    ERR_SASLALREADY = "907"
+    """`"<client> :You have already authenticated using SASL"`
+
+    This numeric indicates that SASL authentication failed because the client has already authenticated using SASL and reauthentication is not available or has been administratively disabled. For more information on this numeric, see the IRCv3 sasl-3.1 and sasl-3.2 extensions."""
+
+    RPL_SASLMECHS = "908"
+    """`"<client> <mechanisms> :are available SASL mechanisms"`
+
+    This numeric specifies the mechanisms supported for SASL authentication. <mechanisms> is a list of SASL mechanisms, delimited by a comma (',', 0x2C). For more information on this numeric, see the IRCv3 sasl-3.1 extension."""
