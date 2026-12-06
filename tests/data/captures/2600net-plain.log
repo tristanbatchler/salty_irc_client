@@ -1,0 +1,239 @@
+>> CAP LS 302
+>> NICK SaltyTaro
+>> USER SaltyTaro 0 * :Salty IRC Client
+<< :djslocker.scuttled.net NOTICE * :*** Looking up your hostname
+<< :djslocker.scuttled.net NOTICE * :*** Checking Ident
+<< :djslocker.scuttled.net NOTICE * :*** Found your hostname
+<< :djslocker.scuttled.net NOTICE * :*** No Ident response
+<< :djslocker.scuttled.net CAP * LS :account-notify away-notify chghost extended-join invite-notify multi-prefix userhost-in-names
+>> CAP END
+<< :djslocker.scuttled.net NOTICE SaltyTaro :*** Connected securely via TLSv1.3-TLS_AES_256_GCM_SHA384
+<< :djslocker.scuttled.net 001 SaltyTaro :Welcome to the 2600net Internet Relay Chat Network SaltyTaro!~SaltyTaro@203.0.113.9
+<< :djslocker.scuttled.net 002 SaltyTaro :Your host is djslocker.scuttled.net[0.0.0.0/6697], running version hybrid-8.2.34
+<< :djslocker.scuttled.net 003 SaltyTaro :This server was created Jul  2 2024 at 21:41:21
+<< :djslocker.scuttled.net 004 SaltyTaro djslocker.scuttled.net hybrid-8.2.34 DFGHXRSWacdefgijklnopqrswy bchiklmnoprstuveCIKLMNORST bkloveIh
+<< :djslocker.scuttled.net 005 SaltyTaro CALLERID CASEMAPPING=ascii DEAF=D KICKLEN=180 MODES=6 PREFIX=(ohv)@%+ STATUSMSG=@%+ EXCEPTS INVEX NICKLEN=15 NETWORK=2600net MAXLIST=beI:100 MAXTARGETS=4 :are supported by this server
+<< :djslocker.scuttled.net 005 SaltyTaro CHANTYPES=# CHANLIMIT=#:25 CHANNELLEN=50 TOPICLEN=300 CHANMODES=beI,k,l,cimnprstuCKLMNORST EXTBAN=$,acjmnorstuz ELIST=CMNTU SAFELIST AWAYLEN=180 KNOCK WATCH=30 :are supported by this server
+<< :djslocker.scuttled.net 251 SaltyTaro :There are 0 users and 320 invisible on 4 servers
+<< :djslocker.scuttled.net 252 SaltyTaro 13 :IRC Operators online
+<< :djslocker.scuttled.net 253 SaltyTaro 5 :unknown connection(s)
+<< :djslocker.scuttled.net 254 SaltyTaro 223 :channels formed
+<< :djslocker.scuttled.net 255 SaltyTaro :I have 225 clients and 1 servers
+<< :djslocker.scuttled.net 265 SaltyTaro :Current local users: 225  Max: 232
+<< :djslocker.scuttled.net 266 SaltyTaro :Current global users: 320  Max: 328
+<< :djslocker.scuttled.net 250 SaltyTaro :Highest connection count: 233 (232 clients) (33762 connections received)
+<< :djslocker.scuttled.net 375 SaltyTaro :- djslocker.scuttled.net Message of the Day - 
+<< :djslocker.scuttled.net 372 SaltyTaro :-    ____   __    ___   ___             _   
+<< :djslocker.scuttled.net 372 SaltyTaro :-   |___ \ / /_  / _ \ / _ \ _ __   ___| |_ 
+<< :djslocker.scuttled.net 372 SaltyTaro :-     __) | '_ \| | | | | | | '_ \ / _ \ __|
+<< :djslocker.scuttled.net 372 SaltyTaro :-    / __/| (_) | |_| | |_| | | | |  __/ |_ 
+<< :djslocker.scuttled.net 372 SaltyTaro :-   |_____|\___/ \___/ \___/|_| |_|\___|\__|
+<< :djslocker.scuttled.net 372 SaltyTaro :- 
+<< :djslocker.scuttled.net 372 SaltyTaro :-         http://scuttled.net
+<< :djslocker.scuttled.net 372 SaltyTaro :-  ===================================================================
+<< :djslocker.scuttled.net 372 SaltyTaro :-  Welcome to the 2600.net IRC Network!
+<< :djslocker.scuttled.net 372 SaltyTaro :- 
+<< :djslocker.scuttled.net 372 SaltyTaro :-  This is a communications network for the hacker communities
+<< :djslocker.scuttled.net 372 SaltyTaro :-  made possible by the 2600 Magazine, scuttled.net and friends.
+<< :djslocker.scuttled.net 372 SaltyTaro :- 
+<< :djslocker.scuttled.net 372 SaltyTaro :-  Arghhh, Scourge of the seven seas!
+<< :djslocker.scuttled.net 372 SaltyTaro :- 
+<< :djslocker.scuttled.net 372 SaltyTaro :-  -------- Server Rules ---------------------------------------------
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] No Flooding                       [*] No DoS bots
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] No Clones                         [*] No Spamming
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] No Takeovers                      [*] No Whiners
+<< :djslocker.scuttled.net 372 SaltyTaro :- 
+<< :djslocker.scuttled.net 372 SaltyTaro :-  -------- Server Staff ---------------------------------------------
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] droogie                           [*] dclaw
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] morb                              [*] r0d3nt
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] Phreaked                          [*] Bunni3
+<< :djslocker.scuttled.net 372 SaltyTaro :- 
+<< :djslocker.scuttled.net 372 SaltyTaro :-  -------- Hub Staff ------------------------------------------------
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] r0d3nt                            [*] dclaw
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] droogie                           [*] 
+<< :djslocker.scuttled.net 372 SaltyTaro :- 
+<< :djslocker.scuttled.net 372 SaltyTaro :-  -------- Server Specs ---------------------------------------------
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] ircd-hybrid
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] Listening on ports: 6665 - 6669
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] SSL Clients on ports: 6697 & 9999
+<< :djslocker.scuttled.net 372 SaltyTaro :- 
+<< :djslocker.scuttled.net 372 SaltyTaro :-  -------- Disclaimer -----------------------------------------------
+<< :djslocker.scuttled.net 372 SaltyTaro :-    This server, its staff and the people hosting it are *NOT* 
+<< :djslocker.scuttled.net 372 SaltyTaro :-    responsible for the content that passes through this server. 
+<< :djslocker.scuttled.net 372 SaltyTaro :-    Use of this server is a *privilege* which may be removed at 
+<< :djslocker.scuttled.net 372 SaltyTaro :-    any time and for any reason by the server operators.
+<< :djslocker.scuttled.net 372 SaltyTaro :- 
+<< :djslocker.scuttled.net 372 SaltyTaro :-  -------- News -----------------------------------------------------
+<< :djslocker.scuttled.net 372 SaltyTaro :-  irc.2600.net <-- All Servers
+<< :djslocker.scuttled.net 372 SaltyTaro :-  irc-us.scuttled.net <-- All US Servers
+<< :djslocker.scuttled.net 372 SaltyTaro :-  irc-eu.scuttled.net <-- All EU Servers
+<< :djslocker.scuttled.net 372 SaltyTaro :-  irc-ipv6.scuttled.net <-- All IPv6 Servers
+<< :djslocker.scuttled.net 372 SaltyTaro :- 
+<< :djslocker.scuttled.net 372 SaltyTaro :-  " They that can give up essential liberty to obtain a little 
+<< :djslocker.scuttled.net 372 SaltyTaro :-   temporary safety deserve neither liberty nor safety. "
+<< :djslocker.scuttled.net 372 SaltyTaro :- 
+<< :djslocker.scuttled.net 372 SaltyTaro :-       --Benjamin Franklin
+<< :djslocker.scuttled.net 372 SaltyTaro :- 
+<< :djslocker.scuttled.net 372 SaltyTaro :-  -------- Services -------------------------------------------------
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] Chanserv                          [*] Nickserv
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] Memoserv                          [*] Botserv
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] Hostserv
+<< :djslocker.scuttled.net 372 SaltyTaro :- 
+<< :djslocker.scuttled.net 372 SaltyTaro :-  -------- Popular Channels -----------------------------------------
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] #pirates                          [*] #2600
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] #idlerpg                          [*] #secnews
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] #worldnews                        [*] #hamradio
+<< :djslocker.scuttled.net 372 SaltyTaro :- 
+<< :djslocker.scuttled.net 372 SaltyTaro :-  -------- Server IPs -----------------------------------------------
+<< :djslocker.scuttled.net 372 SaltyTaro :-    [*] IPv4: 44.236.238.98
+<< :djslocker.scuttled.net 372 SaltyTaro :-    {*} IPv6: 2600:1f14:b65:f603:ccfa:af53:61de:e972
+<< :djslocker.scuttled.net 372 SaltyTaro :- 
+<< :djslocker.scuttled.net 372 SaltyTaro :-  -------- End of MOTD ----------------------------------------------
+<< :djslocker.scuttled.net 376 SaltyTaro :End of /MOTD command.
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 MODE SaltyTaro :+Si
+<< :HOPM!irc@pirate.ship NOTICE SaltyTaro :You are now being scanned for open proxies. If you have nothing to hide, you have nothing to fear.
+<< :NickServ!services@services.2600.net NOTICE SaltyTaro :Your nickname is not registered. To register it, use: /msg NickServ REGISTER password email
+<< :Global!services@services.2600.net NOTICE SaltyTaro :[Logon News - Mar 12 21:14:17 2026 UTC] Remember to hide your IP address w/ hostserv!
+<< :Global!services@services.2600.net NOTICE SaltyTaro :[Logon News - Mar 12 21:14:57 2026 UTC] get support in #help
+<< :Global!services@services.2600.net NOTICE SaltyTaro :[Logon News - Mar 28 02:41:32 2026 UTC] Scheduled Maintenance - 01APR26 1500-1600 ET - details @ https://scuttled.net/paste/i-rated-server | thanks for using 2600net <3
+<< :Global!services@services.2600.net NOTICE SaltyTaro :[Random News - Jul 03 22:51:55 2024 UTC] #hamradio for ham radio and pirate radio!
+>> VERSION
+<< :djslocker.scuttled.net 351 SaltyTaro hybrid-8.2.34. djslocker.scuttled.net :TSow
+<< :djslocker.scuttled.net 005 SaltyTaro CALLERID CASEMAPPING=ascii DEAF=D KICKLEN=180 MODES=6 PREFIX=(ohv)@%+ STATUSMSG=@%+ EXCEPTS INVEX NICKLEN=15 NETWORK=2600net MAXLIST=beI:100 MAXTARGETS=4 :are supported by this server
+<< :djslocker.scuttled.net 005 SaltyTaro CHANTYPES=# CHANLIMIT=#:25 CHANNELLEN=50 TOPICLEN=300 CHANMODES=beI,k,l,cimnprstuCKLMNORST EXTBAN=$,acjmnorstuz ELIST=CMNTU SAFELIST AWAYLEN=180 KNOCK WATCH=30 :are supported by this server
+>> TIME
+<< :djslocker.scuttled.net 391 SaltyTaro djslocker.scuttled.net :Sunday December 6 2026 -- 02:04:09 +0000
+>> ADMIN
+<< :djslocker.scuttled.net 256 SaltyTaro :Administrative info about djslocker.scuttled.net
+<< :djslocker.scuttled.net 257 SaltyTaro :dclaw
+<< :djslocker.scuttled.net 258 SaltyTaro :djslocker's Server Administrator
+<< :djslocker.scuttled.net 259 SaltyTaro :dclaw123@gmail.com
+>> LUSERS
+<< :djslocker.scuttled.net 251 SaltyTaro :There are 0 users and 320 invisible on 4 servers
+<< :djslocker.scuttled.net 252 SaltyTaro 13 :IRC Operators online
+<< :djslocker.scuttled.net 253 SaltyTaro 5 :unknown connection(s)
+<< :djslocker.scuttled.net 254 SaltyTaro 223 :channels formed
+<< :djslocker.scuttled.net 255 SaltyTaro :I have 225 clients and 1 servers
+<< :djslocker.scuttled.net 265 SaltyTaro :Current local users: 225  Max: 232
+<< :djslocker.scuttled.net 266 SaltyTaro :Current global users: 320  Max: 328
+<< :djslocker.scuttled.net 250 SaltyTaro :Highest connection count: 233 (232 clients) (33762 connections received)
+>> LINKS
+<< :djslocker.scuttled.net 364 SaltyTaro services.2600.net blackbeard.scuttled.net :2 Yarrr! Walk the plank!
+<< :djslocker.scuttled.net 364 SaltyTaro cornelius.scuttled.net blackbeard.scuttled.net :2 Arghhh, Scourge of the seven seas!
+<< :djslocker.scuttled.net 364 SaltyTaro blackbeard.scuttled.net djslocker.scuttled.net :1 Arrgh Villains! I neither take nor give mercy!
+<< :djslocker.scuttled.net 364 SaltyTaro djslocker.scuttled.net djslocker.scuttled.net :0 Davey Jones's Locker, Death be @ your Door!
+<< :djslocker.scuttled.net 365 SaltyTaro * :End of /LINKS list.
+>> HELP
+<< :djslocker.scuttled.net 524 SaltyTaro index :Help not found
+>> WHOIS SaltyTaro
+<< :djslocker.scuttled.net 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :djslocker.scuttled.net 312 SaltyTaro SaltyTaro djslocker.scuttled.net :Davey Jones's Locker, Death be @ your Door!
+<< :djslocker.scuttled.net 379 SaltyTaro SaltyTaro :is using modes +Si
+<< :djslocker.scuttled.net 338 SaltyTaro SaltyTaro ~SaltyTaro@203.0.113.9 203.0.113.9 :Actual user@host, actual IP
+<< :djslocker.scuttled.net 671 SaltyTaro SaltyTaro :is connected via TLS (secure link)
+<< :djslocker.scuttled.net 317 SaltyTaro SaltyTaro 14 1796522643 :seconds idle, signon time
+<< :djslocker.scuttled.net 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS SaltyTaro SaltyTaro
+<< :djslocker.scuttled.net 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :djslocker.scuttled.net 312 SaltyTaro SaltyTaro djslocker.scuttled.net :Davey Jones's Locker, Death be @ your Door!
+<< :djslocker.scuttled.net 379 SaltyTaro SaltyTaro :is using modes +Si
+<< :djslocker.scuttled.net 338 SaltyTaro SaltyTaro ~SaltyTaro@203.0.113.9 203.0.113.9 :Actual user@host, actual IP
+<< :djslocker.scuttled.net 671 SaltyTaro SaltyTaro :is connected via TLS (secure link)
+<< :djslocker.scuttled.net 317 SaltyTaro SaltyTaro 16 1796522643 :seconds idle, signon time
+<< :djslocker.scuttled.net 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS NickServ
+<< :djslocker.scuttled.net 311 SaltyTaro NickServ services services.2600.net * :Nickname Registration Service
+<< :djslocker.scuttled.net 319 SaltyTaro NickServ :@#services
+<< :djslocker.scuttled.net 312 SaltyTaro NickServ services.2600.net :Yarrr! Walk the plank!
+<< :djslocker.scuttled.net 313 SaltyTaro NickServ :is a Network Service
+<< :djslocker.scuttled.net 318 SaltyTaro NickServ :End of /WHOIS list.
+>> WHOIS saltytaro-nobody
+<< :djslocker.scuttled.net 401 SaltyTaro saltytaro-nobody :No such nick/channel
+<< :djslocker.scuttled.net 318 SaltyTaro saltytaro-nobody :End of /WHOIS list.
+>> WHOWAS saltytaro-nobody
+<< :djslocker.scuttled.net 406 SaltyTaro saltytaro-nobody :There was no such nickname
+<< :djslocker.scuttled.net 369 SaltyTaro saltytaro-nobody :End of WHOWAS
+>> WHO SaltyTaro
+<< :djslocker.scuttled.net 352 SaltyTaro * ~SaltyTaro 203.0.113.9 djslocker.scuttled.net SaltyTaro H :0 Salty IRC Client
+<< :djslocker.scuttled.net 315 SaltyTaro SaltyTaro :End of /WHO list.
+>> USERHOST SaltyTaro
+<< :djslocker.scuttled.net 302 SaltyTaro :SaltyTaro=+~SaltyTaro@203.0.113.9
+>> ISON SaltyTaro NickServ saltytaro-nobody
+<< :djslocker.scuttled.net 303 SaltyTaro :SaltyTaro NickServ
+>> MODE SaltyTaro
+<< :djslocker.scuttled.net 221 SaltyTaro +Si
+>> AWAY :back soon
+<< :djslocker.scuttled.net 306 SaltyTaro :You have been marked as being away
+>> AWAY
+<< :djslocker.scuttled.net 305 SaltyTaro :You are no longer marked as being away
+>> JOIN #saltytaro-test
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 JOIN :#saltytaro-test
+<< :djslocker.scuttled.net MODE #saltytaro-test +nt
+<< :djslocker.scuttled.net 353 SaltyTaro = #saltytaro-test :@SaltyTaro
+<< :djslocker.scuttled.net 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> MODE #saltytaro-test
+<< :djslocker.scuttled.net 324 SaltyTaro #saltytaro-test +nt 
+<< :djslocker.scuttled.net 329 SaltyTaro #saltytaro-test 1796522673
+>> MODE #saltytaro-test +b
+<< :djslocker.scuttled.net 368 SaltyTaro #saltytaro-test :End of Channel Ban List
+>> TOPIC #saltytaro-test :Testing a home-made IRC client
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 TOPIC #saltytaro-test :Testing a home-made IRC client
+>> TOPIC #saltytaro-test
+<< :djslocker.scuttled.net 332 SaltyTaro #saltytaro-test :Testing a home-made IRC client
+<< :djslocker.scuttled.net 333 SaltyTaro #saltytaro-test SaltyTaro!~SaltyTaro@203.0.113.9 1796522678
+>> NAMES #saltytaro-test
+<< :djslocker.scuttled.net 353 SaltyTaro = #saltytaro-test :@SaltyTaro
+<< :djslocker.scuttled.net 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> WHO #saltytaro-test
+<< :djslocker.scuttled.net 352 SaltyTaro #saltytaro-test ~SaltyTaro 203.0.113.9 djslocker.scuttled.net SaltyTaro H@ :0 Salty IRC Client
+<< :djslocker.scuttled.net 315 SaltyTaro #saltytaro-test :End of /WHO list.
+>> LIST #saltytaro-test
+<< :djslocker.scuttled.net 321 SaltyTaro Channel :Users  Name
+<< :djslocker.scuttled.net 322 SaltyTaro #saltytaro-test 1 :[+nt] Testing a home-made IRC client
+<< :djslocker.scuttled.net 323 SaltyTaro :End of /LIST
+>> PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+>> PRIVMSG #saltytaro-test :ACTION waves
+>> NOTICE #saltytaro-test :a notice to the channel
+>> PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line 
+>> @+typing=active TAGMSG #saltytaro-test
+<< :djslocker.scuttled.net 421 SaltyTaro @+typing=active :Unknown command
+>> PRIVMSG SaltyTaro :talking to myself
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :talking to myself
+>> NOTICE SaltyTaro :a notice to myself
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 NOTICE SaltyTaro :a notice to myself
+>> PRIVMSG SaltyTaro :VERSION
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :VERSION
+>> PART #saltytaro-test :done testing
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PART #saltytaro-test
+>> JOIN
+<< :djslocker.scuttled.net 461 SaltyTaro JOIN :Not enough parameters
+>> JOIN saltytaro-test
+<< :djslocker.scuttled.net 479 SaltyTaro saltytaro-test :Illegal channel name
+>> PART #saltytaro-nowhere
+<< :djslocker.scuttled.net 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> TOPIC #saltytaro-nowhere
+<< :djslocker.scuttled.net 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> PRIVMSG saltytaro-nobody :hi
+<< :djslocker.scuttled.net 401 SaltyTaro saltytaro-nobody :No such nick/channel
+>> PRIVMSG
+<< :djslocker.scuttled.net 411 SaltyTaro :No recipient given (PRIVMSG)
+>> PRIVMSG SaltyTaro
+<< :djslocker.scuttled.net 412 SaltyTaro :No text to send
+>> NICK
+<< :djslocker.scuttled.net 431 SaltyTaro :No nickname given
+>> NICK #bad
+<< :djslocker.scuttled.net 432 SaltyTaro #bad :Erroneous Nickname
+>> NICK NickServ
+<< :djslocker.scuttled.net 432 SaltyTaro NickServ :Reserved for services
+>> MODE NickServ
+<< :djslocker.scuttled.net 502 SaltyTaro :Cannot change mode for other users
+>> SALTYTARO
+<< :djslocker.scuttled.net 421 SaltyTaro SALTYTARO :Unknown command
+>> USER SaltyTaro 0 * :again
+<< :djslocker.scuttled.net 462 SaltyTaro :You may not reregister
+>> CAP LIST
+<< :djslocker.scuttled.net CAP SaltyTaro LIST :
+>> PING :salty-1234
+<< :djslocker.scuttled.net PONG djslocker.scuttled.net :salty-1234
+>> QUIT :Goodbye
+<< ERROR :Closing Link: 203.0.113.9 (Quit: )

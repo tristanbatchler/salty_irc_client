@@ -1,0 +1,206 @@
+>> CAP LS 302
+>> NICK SaltyTaro
+>> USER SaltyTaro 0 * :Salty IRC Client
+<< :eon.ny.us.dal.net NOTICE AUTH :*** Looking up your hostname...
+<< :eon.ny.us.dal.net NOTICE AUTH :*** Found your hostname, cached
+<< :eon.ny.us.dal.net NOTICE AUTH :*** Checking Ident
+<< :eon.ny.us.dal.net NOTICE AUTH :*** No Ident response
+<< :eon.ny.us.dal.net 001 SaltyTaro :Welcome to the DALnet IRC Network SaltyTaro!~SaltyTaro@203.0.113.9
+<< :eon.ny.us.dal.net 002 SaltyTaro :Your host is eon.ny.us.dal.net, running version bahamut-2.2.4
+<< :eon.ny.us.dal.net 003 SaltyTaro :This server was created Mon Dec 15 2025 at 18:33:26 UTC
+<< :eon.ny.us.dal.net 004 SaltyTaro eon.ny.us.dal.net bahamut-2.2.4 aAbcCdefFghHiIjkKmnoOPrRsSwxXy AbceiIjklLmMnoOpPrRsStv beIjklov
+<< :eon.ny.us.dal.net 005 SaltyTaro NETWORK=DALnet SAFELIST MAXBANS=200 MAXCHANNELS=30 CHANNELLEN=32 KICKLEN=307 NICKLEN=30 TOPICLEN=307 MODES=6 CHANTYPES=# CHANLIMIT=#:30 PREFIX=(ohv)@%+ STATUSMSG=@%+ :are available on this server
+<< :eon.ny.us.dal.net 005 SaltyTaro CASEMAPPING=ascii WATCH=128 SILENCE=10 ELIST=cmntu EXCEPTS INVEX CHANMODES=beI,k,jl,ciPAmMnOprRsSt MAXLIST=b:200,e:100,I:100 TARGMAX=DCCALLOW:,JOIN:,KICK:4,KILL:20,NOTICE:20,PART:,PRIVMSG:20,WHOIS:,WHOWAS: :are available on this server
+<< :eon.ny.us.dal.net 251 SaltyTaro :There are 124 users and 6463 invisible on 38 servers
+<< :eon.ny.us.dal.net 252 SaltyTaro 71 :IRC Operators online
+<< :eon.ny.us.dal.net 254 SaltyTaro 3582 :channels formed
+<< :eon.ny.us.dal.net 255 SaltyTaro :I have 1233 clients and 1 servers
+<< :eon.ny.us.dal.net 265 SaltyTaro :Current local users: 1233 Max: 1468
+<< :eon.ny.us.dal.net 266 SaltyTaro :Current global users: 6587 Max: 7364
+<< :eon.ny.us.dal.net NOTICE SaltyTaro :*** Notice -- motd was last changed at 17/9/2026 15:55
+<< :eon.ny.us.dal.net 375 SaltyTaro :- eon.ny.us.dal.net Message of the Day - 
+<< :eon.ny.us.dal.net 372 SaltyTaro :-17/9/2026 15:55
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   ---------------------
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   - eon.ny.us.dal.net -
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   ---------------------
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   Available SSL Port: 6697
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   By connecting to this network, you agree to abide by its Acceptable Use Policy,
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   available at https://www.dal.net/aup.
+<< :eon.ny.us.dal.net 372 SaltyTaro :- 
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   --
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   Server Administrator:     tau
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   Assistant Administrator:  Ayukawa
+<< :eon.ny.us.dal.net 372 SaltyTaro :- 
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   Newbie Server Operators:  kp0w
+<< :eon.ny.us.dal.net 372 SaltyTaro :-                             MauriceMoss
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   --
+<< :eon.ny.us.dal.net 372 SaltyTaro :- 
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   For general IRC-related help:  /join #help
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   For IRC Operator assistance:   /join #operhelp
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   For eon.dal.net staff:         /join #eon.dal.net
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   To request Ayukawa's remeval:  https://www.change.org/p/dalnet-remeve-ayukawa-oline
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   The use of this server is a privilege and we reserve the right to deny access to 
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   this server without warning or explanation.
+<< :eon.ny.us.dal.net 372 SaltyTaro :- 
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   To help prevent abuse, this server will check your PC for open proxy servers when 
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   you connect. If you do not want this test performed, do not connect.
+<< :eon.ny.us.dal.net 372 SaltyTaro :-  
+<< :eon.ny.us.dal.net 372 SaltyTaro :-   Welcome to DALnet!
+<< :eon.ny.us.dal.net 376 SaltyTaro :End of /MOTD command.
+<< :SaltyTaro MODE SaltyTaro :+iHS
+>> VERSION
+<< :eon.ny.us.dal.net 351 SaltyTaro bahamut-2.2.4. eon.ny.us.dal.net :aABCdEFhiMrstTY/op TS5ow RPL1 NP[kU]
+>> TIME
+<< :eon.ny.us.dal.net 391 SaltyTaro eon.ny.us.dal.net 1796523071 :Sunday December 6 2026 -- 02:11 +00:00
+>> ADMIN
+<< :eon.ny.us.dal.net 256 SaltyTaro :Administrative info about eon.ny.us.dal.net
+<< :eon.ny.us.dal.net 257 SaltyTaro :DALnet IRC Network
+<< :eon.ny.us.dal.net 258 SaltyTaro :Server Administrator - tau (tau@dal.net)
+<< :eon.ny.us.dal.net 259 SaltyTaro :Assistant Admin - Ayukawa (ayukawa@dal.net)
+>> LUSERS
+<< :eon.ny.us.dal.net 251 SaltyTaro :There are 124 users and 6462 invisible on 38 servers
+<< :eon.ny.us.dal.net 252 SaltyTaro 71 :IRC Operators online
+<< :eon.ny.us.dal.net 254 SaltyTaro 3583 :channels formed
+<< :eon.ny.us.dal.net 255 SaltyTaro :I have 1233 clients and 1 servers
+<< :eon.ny.us.dal.net 265 SaltyTaro :Current local users: 1233 Max: 1468
+<< :eon.ny.us.dal.net 266 SaltyTaro :Current global users: 6586 Max: 7364
+>> LINKS
+<< :eon.ny.us.dal.net 364 SaltyTaro services-redundant.dal.net district.hub.dal.net :4 DALnet services home base
+<< :eon.ny.us.dal.net 364 SaltyTaro ninja.hub.dal.net midnight.hub.dal.net :3 real ultimate power
+<< :eon.ny.us.dal.net 364 SaltyTaro hash.ix.nl.dal.net district.hub.dal.net :4 DALnet IX Client Server
+<< :eon.ny.us.dal.net 364 SaltyTaro rangers.ix.us.dal.net district.hub.dal.net :4 IX Client Server
+<< :eon.ny.us.dal.net 364 SaltyTaro karsk.ix.eu.dal.net district.hub.dal.net :4 DALnet IX Client Server
+<< :eon.ny.us.dal.net 364 SaltyTaro loyalty.ix.us.dal.net district.hub.dal.net :4 DALnet IX Client Server
+<< :eon.ny.us.dal.net 364 SaltyTaro oi.ix.au.dal.net district.hub.dal.net :4 I come from a land down under
+<< :eon.ny.us.dal.net 364 SaltyTaro district.hub.dal.net midnight.hub.dal.net :3 Red Light District
+<< :eon.ny.us.dal.net 364 SaltyTaro nonstop.ix.me.dal.net paradigm.hub.dal.net :4 DALnet IX Client Server
+<< :eon.ny.us.dal.net 364 SaltyTaro atw.hu.eu.dal.net paradigm.hub.dal.net :4 ATW.hu DALnet IRC server
+<< :eon.ny.us.dal.net 364 SaltyTaro smurf.hub.dal.net paradigm.hub.dal.net :4 Smurf DALnet EU Hub
+<< :eon.ny.us.dal.net 364 SaltyTaro bitcoin.uk.eu.dal.net paradigm.hub.dal.net :4 i like turtles
+<< :eon.ny.us.dal.net 364 SaltyTaro lair.nl.eu.dal.net paradigm.hub.dal.net :4 light the lamp within!
+<< :eon.ny.us.dal.net 364 SaltyTaro nibiru.ix.eu.dal.net paradigm.hub.dal.net :4 DALnet IX Client Server
+<< :eon.ny.us.dal.net 364 SaltyTaro lion.tx.us.dal.net paradigm.hub.dal.net :4 bliss
+<< :eon.ny.us.dal.net 364 SaltyTaro paradigm.hub.dal.net midnight.hub.dal.net :3 valar morghulis
+<< :eon.ny.us.dal.net 364 SaltyTaro koala.ix.au.dal.net midnight.hub.dal.net :3 EdgeIX, Perth, Australia
+<< :eon.ny.us.dal.net 364 SaltyTaro zion.hub.dal.net midnight.hub.dal.net :3 the zion hub
+<< :eon.ny.us.dal.net 364 SaltyTaro serenity.fl.us.dal.net midnight.hub.dal.net :3 serenity or something
+<< :eon.ny.us.dal.net 364 SaltyTaro oper-e.dal.net midnight.hub.dal.net :3 DALnet oper-only server run by SRA
+<< :eon.ny.us.dal.net 364 SaltyTaro laud.ix.us.dal.net midnight.hub.dal.net :3 DALnet IX Client Server
+<< :eon.ny.us.dal.net 364 SaltyTaro jingo.ix.us.dal.net midnight.hub.dal.net :3 DALnet IX Client Server
+<< :eon.ny.us.dal.net 364 SaltyTaro choopa.nj.us.dal.net midnight.hub.dal.net :3 choopa
+<< :eon.ny.us.dal.net 364 SaltyTaro kiwi.ix.nz.dal.net midnight.hub.dal.net :3 DALnet IX Client Server
+<< :eon.ny.us.dal.net 364 SaltyTaro hoon.ix.au.dal.net midnight.hub.dal.net :3 DALnet IX Client Server
+<< :eon.ny.us.dal.net 364 SaltyTaro midnight.hub.dal.net foxtrot.hub.dal.net :2 when true night falls
+<< :eon.ny.us.dal.net 364 SaltyTaro oper.dal.net foxtrot.hub.dal.net :2 DALnet oper-only server run by SRA
+<< :eon.ny.us.dal.net 364 SaltyTaro sakura.jp.as.dal.net foxtrot.hub.dal.net :2 Cherry Blossom
+<< :eon.ny.us.dal.net 364 SaltyTaro services-home.hub.dal.net foxtrot.hub.dal.net :2 Services home
+<< :eon.ny.us.dal.net 364 SaltyTaro foxtrot.hub.dal.net eon.ny.us.dal.net :1 Smooth
+<< :eon.ny.us.dal.net 364 SaltyTaro eon.ny.us.dal.net eon.ny.us.dal.net :0 What the heck? There’s a pink bag on my chair?
+<< :eon.ny.us.dal.net 365 SaltyTaro * :End of /LINKS list.
+>> HELP
+<< :eon.ny.us.dal.net NOTICE SaltyTaro :For a list of help topics, type /HelpServ ?
+>> WHOIS SaltyTaro
+<< :eon.ny.us.dal.net 311 SaltyTaro SaltyTaro ~SaltyTaro 5745-7a4e-9e4-e4ff-6a81.dyn.203.0.113.9.au * :Salty IRC Client
+<< :eon.ny.us.dal.net 338 SaltyTaro SaltyTaro :is actually ~SaltyTaro@203.0.113.9 [203.0.113.9]
+<< :eon.ny.us.dal.net 312 SaltyTaro SaltyTaro eon.ny.us.dal.net :What the heck? There’s a pink bag on my chair?
+<< :eon.ny.us.dal.net 275 SaltyTaro SaltyTaro :is using a secure connection (SSL)
+<< :eon.ny.us.dal.net 317 SaltyTaro SaltyTaro 14 1796523029 :seconds idle, signon time
+<< :eon.ny.us.dal.net 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS SaltyTaro SaltyTaro
+<< :eon.ny.us.dal.net 311 SaltyTaro SaltyTaro ~SaltyTaro 5745-7a4e-9e4-e4ff-6a81.dyn.203.0.113.9.au * :Salty IRC Client
+<< :eon.ny.us.dal.net 338 SaltyTaro SaltyTaro :is actually ~SaltyTaro@203.0.113.9 [203.0.113.9]
+<< :eon.ny.us.dal.net 312 SaltyTaro SaltyTaro eon.ny.us.dal.net :What the heck? There’s a pink bag on my chair?
+<< :eon.ny.us.dal.net 275 SaltyTaro SaltyTaro :is using a secure connection (SSL)
+<< :eon.ny.us.dal.net 317 SaltyTaro SaltyTaro 15 1796523029 :seconds idle, signon time
+<< :eon.ny.us.dal.net 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS NickServ
+<< :eon.ny.us.dal.net 311 SaltyTaro NickServ service dal.net * :Nick Registration Service
+<< :eon.ny.us.dal.net 312 SaltyTaro NickServ services.dal.net :DALnet services home base
+<< :eon.ny.us.dal.net 318 SaltyTaro NickServ :End of /WHOIS list.
+>> WHOIS saltytaro-nobody
+<< :eon.ny.us.dal.net 401 SaltyTaro saltytaro-nobody :No such nick/channel
+<< :eon.ny.us.dal.net 318 SaltyTaro saltytaro-nobody :End of /WHOIS list.
+>> WHOWAS saltytaro-nobody
+<< :eon.ny.us.dal.net 406 SaltyTaro saltytaro-nobody :There was no such nickname
+<< :eon.ny.us.dal.net 369 SaltyTaro saltytaro-nobody :End of WHOWAS
+>> WHO SaltyTaro
+<< :eon.ny.us.dal.net 352 SaltyTaro * ~SaltyTaro 5745-7a4e-9e4-e4ff-6a81.dyn.203.0.113.9.au eon.ny.us.dal.net SaltyTaro H :0 Salty IRC Client
+<< :eon.ny.us.dal.net 315 SaltyTaro SaltyTaro :End of /WHO list.
+>> USERHOST SaltyTaro
+<< :eon.ny.us.dal.net 302 SaltyTaro :SaltyTaro=+~SaltyTaro@203.0.113.9
+>> ISON SaltyTaro NickServ saltytaro-nobody
+<< :eon.ny.us.dal.net 303 SaltyTaro :SaltyTaro NickServ 
+>> MODE SaltyTaro
+<< :eon.ny.us.dal.net 221 SaltyTaro +iHS
+>> AWAY :back soon
+<< :eon.ny.us.dal.net 306 SaltyTaro :You have been marked as being away
+>> AWAY
+<< :eon.ny.us.dal.net 305 SaltyTaro :You are no longer marked as being away
+>> JOIN #saltytaro-test
+<< :SaltyTaro!~SaltyTaro@5745-7a4e-9e4-e4ff-6a81.dyn.203.0.113.9.au JOIN :#saltytaro-test
+<< :eon.ny.us.dal.net 353 SaltyTaro = #saltytaro-test :@SaltyTaro 
+<< :eon.ny.us.dal.net 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> MODE #saltytaro-test
+<< :eon.ny.us.dal.net 324 SaltyTaro #saltytaro-test + 
+<< :eon.ny.us.dal.net 329 SaltyTaro #saltytaro-test 1796523095
+>> MODE #saltytaro-test +b
+<< :eon.ny.us.dal.net 368 SaltyTaro #saltytaro-test :End of Channel Ban List
+>> TOPIC #saltytaro-test :Testing a home-made IRC client
+<< :SaltyTaro!~SaltyTaro@5745-7a4e-9e4-e4ff-6a81.dyn.203.0.113.9.au TOPIC #saltytaro-test :Testing a home-made IRC client
+>> TOPIC #saltytaro-test
+<< :eon.ny.us.dal.net 332 SaltyTaro #saltytaro-test :Testing a home-made IRC client
+<< :eon.ny.us.dal.net 333 SaltyTaro #saltytaro-test SaltyTaro!~SaltyTaro@5745-7a4e-9e4-e4ff-6a81.dyn.203.0.113.9.au 1796523101
+>> NAMES #saltytaro-test
+>> WHO #saltytaro-test
+<< :eon.ny.us.dal.net 353 SaltyTaro = #saltytaro-test :@SaltyTaro 
+<< :eon.ny.us.dal.net 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> LIST #saltytaro-test
+<< :eon.ny.us.dal.net 352 SaltyTaro #saltytaro-test ~SaltyTaro 5745-7a4e-9e4-e4ff-6a81.dyn.203.0.113.9.au eon.ny.us.dal.net SaltyTaro H@ :0 Salty IRC Client
+<< :eon.ny.us.dal.net 315 SaltyTaro #saltytaro-test :End of /WHO list.
+>> PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+<< :eon.ny.us.dal.net 321 SaltyTaro Channel :Users Name
+<< :eon.ny.us.dal.net 322 SaltyTaro #saltytaro-test 1 :Testing a home-made IRC client
+<< :eon.ny.us.dal.net 323 SaltyTaro :End of /LIST
+>> PRIVMSG #saltytaro-test :ACTION waves
+>> NOTICE #saltytaro-test :a notice to the channel
+>> PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line 
+>> @+typing=active TAGMSG #saltytaro-test
+>> PRIVMSG SaltyTaro :talking to myself
+>> NOTICE SaltyTaro :a notice to myself
+>> PRIVMSG SaltyTaro :VERSION
+>> PART #saltytaro-test :done testing
+>> JOIN
+>> JOIN saltytaro-test
+<< :eon.ny.us.dal.net 421 SaltyTaro @+typing=active :Unknown command
+<< :SaltyTaro!~SaltyTaro@5745-7a4e-9e4-e4ff-6a81.dyn.203.0.113.9.au PRIVMSG SaltyTaro :talking to myself
+>> PART #saltytaro-nowhere
+<< :SaltyTaro!~SaltyTaro@5745-7a4e-9e4-e4ff-6a81.dyn.203.0.113.9.au NOTICE SaltyTaro :a notice to myself
+>> TOPIC #saltytaro-nowhere
+<< :SaltyTaro!~SaltyTaro@5745-7a4e-9e4-e4ff-6a81.dyn.203.0.113.9.au PRIVMSG SaltyTaro :VERSION
+>> PRIVMSG saltytaro-nobody :hi
+>> PRIVMSG
+<< :SaltyTaro!~SaltyTaro@5745-7a4e-9e4-e4ff-6a81.dyn.203.0.113.9.au PART #saltytaro-test :done testing
+>> PRIVMSG SaltyTaro
+<< :eon.ny.us.dal.net 461 SaltyTaro JOIN :Not enough parameters
+>> NICK
+<< :eon.ny.us.dal.net 403 SaltyTaro saltytaro-test :No such channel
+>> NICK #bad
+>> NICK NickServ
+<< :eon.ny.us.dal.net 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> MODE NickServ
+<< :eon.ny.us.dal.net 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> SALTYTARO
+<< :eon.ny.us.dal.net 401 SaltyTaro saltytaro-nobody :No such nick/channel
+>> USER SaltyTaro 0 * :again
+>> CAP LIST
+<< :eon.ny.us.dal.net 411 SaltyTaro :No recipient given (PRIVMSG)
+>> PING :salty-1234
+<< :eon.ny.us.dal.net 412 SaltyTaro :No text to send
+>> QUIT :Goodbye
+<< :eon.ny.us.dal.net 431 SaltyTaro :No nickname given
+<< :eon.ny.us.dal.net 432 SaltyTaro #bad :Erroneous Nickname

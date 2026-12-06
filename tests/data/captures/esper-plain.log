@@ -1,0 +1,236 @@
+>> CAP LS 302
+>> NICK SaltyTaro
+>> USER SaltyTaro 0 * :Salty IRC Client
+<< :calamity.esper.net NOTICE * :*** Looking up your hostname...
+<< :calamity.esper.net NOTICE * :*** Checking Ident
+<< :calamity.esper.net NOTICE * :*** Found your hostname
+<< :calamity.esper.net NOTICE * :*** No Ident response
+<< :calamity.esper.net CAP * LS :account-notify away-notify cap-notify chghost extended-join multi-prefix sasl tls userhost-in-names
+>> CAP END
+<< PING :CA731680
+>> PONG :CA731680
+<< :calamity.esper.net 001 SaltyTaro :Welcome to the EsperNet Internet Relay Chat Network SaltyTaro
+<< :calamity.esper.net 002 SaltyTaro :Your host is calamity.esper.net[139.99.136.176/6697], running version charybdis-3.5.3
+<< :calamity.esper.net 003 SaltyTaro :This server was created Fri Apr 25 2025 at 21:51:37 UTC
+<< :calamity.esper.net 004 SaltyTaro calamity.esper.net charybdis-3.5.3 DQRSZagiloswz CFILPQTbcefgijklmnopqrstvz bkloveqjfI
+<< :calamity.esper.net 005 SaltyTaro KNOCK ETRACE MONITOR=100 WHOX FNC CPRIVMSG CNOTICE SAFELIST ELIST=CTU CHANTYPES=# EXCEPTS INVEX :are supported by this server
+<< :calamity.esper.net 005 SaltyTaro CHANMODES=eIbq,k,flj,CFLPQTcgimnprstz CHANLIMIT=#:50 PREFIX=(ov)@+ MAXLIST=bqeI:100 MODES=4 NETWORK=EsperNet STATUSMSG=@+ CALLERID=g CASEMAPPING=rfc1459 NICKLEN=24 MAXNICKLEN=30 CHANNELLEN=50 :are supported by this server
+<< :calamity.esper.net 005 SaltyTaro TOPICLEN=390 DEAF=D TARGMAX=NAMES:1,LIST:1,KICK:1,WHOIS:1,PRIVMSG:4,NOTICE:4,ACCEPT:,MONITOR: EXTBAN=$,acjorsxz CLIENTVER=3.0 :are supported by this server
+<< :calamity.esper.net 251 SaltyTaro :There are 5 users and 1386 invisible on 5 servers
+<< :calamity.esper.net 252 SaltyTaro 6 :IRC Operators online
+<< :calamity.esper.net 254 SaltyTaro 1685 :channels formed
+<< :calamity.esper.net 255 SaltyTaro :I have 82 clients and 1 servers
+<< :calamity.esper.net 265 SaltyTaro 82 82 :Current local users 82, max 82
+<< :calamity.esper.net 266 SaltyTaro 1391 1391 :Current global users 1391, max 1391
+<< :calamity.esper.net 250 SaltyTaro :Highest connection count: 83 (82 clients) (91 connections received)
+<< :calamity.esper.net 375 SaltyTaro :- calamity.esper.net Message of the Day - 
+<< :calamity.esper.net 372 SaltyTaro :-                         G'DAY MATE!
+<< :calamity.esper.net 372 SaltyTaro :-               _____     __           _ __
+<< :calamity.esper.net 372 SaltyTaro :-              / ___/__ _/ /__ ___ _  (_) /___ __
+<< :calamity.esper.net 372 SaltyTaro :-             / /__/ _ `/ / _ `/  ' \/ / __/ // /
+<< :calamity.esper.net 372 SaltyTaro :-             \___/\_,_/_/\_,_/_/_/_/_/\__/\_, /
+<< :calamity.esper.net 372 SaltyTaro :-                                         /___/
+<< :calamity.esper.net 372 SaltyTaro :-   
+<< :calamity.esper.net 372 SaltyTaro :-               Host: calamity.esper.net
+<< :calamity.esper.net 372 SaltyTaro :-              Admin: RyanKnack
+<< :calamity.esper.net 372 SaltyTaro :-           Location: Sydney, Australia
+<< :calamity.esper.net 372 SaltyTaro :-  Ports (IPv4/IPv6): 5555, 6666 .. 6669, 6697 (TLS), 7000
+<< :calamity.esper.net 372 SaltyTaro :-   
+<< :calamity.esper.net 372 SaltyTaro :-                        ________________
+<< :calamity.esper.net 372 SaltyTaro :-                   ____/ (  (    )   )  \___
+<< :calamity.esper.net 372 SaltyTaro :-                  /( (  (  )   _    ))  )   )\
+<< :calamity.esper.net 372 SaltyTaro :-                ((     (   )(    )  )   (   )  )
+<< :calamity.esper.net 372 SaltyTaro :-              ((/  ( _(   )   (   _) ) (  () )  )
+<< :calamity.esper.net 372 SaltyTaro :-             ( (  ( (_)   ((    (   )  .((_ ) .  )_
+<< :calamity.esper.net 372 SaltyTaro :-            ( (  )    (      (  )    )   ) . ) (   )
+<< :calamity.esper.net 372 SaltyTaro :-           (  (   (  (   ) (  _  ( _) ).  ) . ) ) ( )
+<< :calamity.esper.net 372 SaltyTaro :-           ( (  (   ) (  )   (  ))     ) _)(   )  )  )
+<< :calamity.esper.net 372 SaltyTaro :-          ( (  ( \ ) (    (_  ( ) ( )  )   ) )  )) ( )
+<< :calamity.esper.net 372 SaltyTaro :-           (  (   (  (   (_ ( ) ( _    )  ) (  )  )   )
+<< :calamity.esper.net 372 SaltyTaro :-          ( (  ( (  (  )     (_  )  ) )  _)   ) _( ( )
+<< :calamity.esper.net 372 SaltyTaro :-           ((  (   )(    (     _    )   _) _(_ (  (_ )
+<< :calamity.esper.net 372 SaltyTaro :-            (_((__(_(__(( ( ( |  ) ) ) )_))__))_)___)
+<< :calamity.esper.net 372 SaltyTaro :-            ((__)        \\||lll|l||///          \_))
+<< :calamity.esper.net 372 SaltyTaro :-                     (   /(/ (  )  ) )\   )
+<< :calamity.esper.net 372 SaltyTaro :-                   (    ( ( ( | | ) ) )\   )
+<< :calamity.esper.net 372 SaltyTaro :-                    (   /(| / ( )) ) ) )) )
+<< :calamity.esper.net 372 SaltyTaro :-                  (     ( ((((_(|)_)))))     )
+<< :calamity.esper.net 372 SaltyTaro :-                   (      ||\(|(|)|/||     )
+<< :calamity.esper.net 372 SaltyTaro :-                 (        |(||(||)||||        )
+<< :calamity.esper.net 372 SaltyTaro :-                   (     //|/l|||)|\\ \     )
+<< :calamity.esper.net 372 SaltyTaro :-                 (/ / //  /|//||||\\  \ \  \ _)
+<< :calamity.esper.net 372 SaltyTaro :-   
+<< :calamity.esper.net 372 SaltyTaro :-                      * TERMS OF SERVICE *
+<< :calamity.esper.net 372 SaltyTaro :-   
+<< :calamity.esper.net 372 SaltyTaro :-  Your use of this network constitutes an agreement to abide
+<< :calamity.esper.net 372 SaltyTaro :-  by the rules presented in the EsperNet charter and consent
+<< :calamity.esper.net 372 SaltyTaro :-  to a port scan, to detect open proxies and otherwise
+<< :calamity.esper.net 372 SaltyTaro :-  compromised systems.           https://esper.net/charter.php
+<< :calamity.esper.net 372 SaltyTaro :-   
+<< :calamity.esper.net 372 SaltyTaro :-  Properly configured bots are permitted, but are required to
+<< :calamity.esper.net 372 SaltyTaro :-  follow the same rules as users. Please refer to our bot
+<< :calamity.esper.net 372 SaltyTaro :-  policy document for more information about configuration
+<< :calamity.esper.net 372 SaltyTaro :-  requirements and suggestions.     https://esper.net/bots.php
+<< :calamity.esper.net 372 SaltyTaro :-  
+<< :calamity.esper.net 372 SaltyTaro :-  And remember mate, no woppin' the wallabies!
+<< :calamity.esper.net 372 SaltyTaro :-  
+<< :calamity.esper.net 372 SaltyTaro :-                      * HELP CHANNELS *
+<< :calamity.esper.net 372 SaltyTaro :-   
+<< :calamity.esper.net 372 SaltyTaro :-          #help: General IRC help
+<< :calamity.esper.net 372 SaltyTaro :-    #dragonweyr: For issues requiring EsperNet staff
+<< :calamity.esper.net 372 SaltyTaro :-   
+<< :calamity.esper.net 372 SaltyTaro :-  Welcome to EsperNet. We hope you're ready... you won't be surviving this calamity!
+<< :calamity.esper.net 372 SaltyTaro :-  
+<< :calamity.esper.net 376 SaltyTaro :End of /MOTD command.
+<< :SaltyTaro MODE SaltyTaro :+Zi
+>> VERSION
+<< :calamity.esper.net 351 SaltyTaro charybdis-3.5.3(20190627-dfaac48). calamity.esper.net :eHIKMpSZ6 TS6ow 5CA
+<< :calamity.esper.net 005 SaltyTaro KNOCK ETRACE MONITOR=100 WHOX FNC CPRIVMSG CNOTICE SAFELIST ELIST=CTU CHANTYPES=# EXCEPTS INVEX :are supported by this server
+<< :calamity.esper.net 005 SaltyTaro CHANMODES=eIbq,k,flj,CFLPQTcgimnprstz CHANLIMIT=#:50 PREFIX=(ov)@+ MAXLIST=bqeI:100 MODES=4 NETWORK=EsperNet STATUSMSG=@+ CALLERID=g CASEMAPPING=rfc1459 NICKLEN=24 MAXNICKLEN=30 CHANNELLEN=50 :are supported by this server
+<< :calamity.esper.net 005 SaltyTaro TOPICLEN=390 DEAF=D TARGMAX=NAMES:1,LIST:1,KICK:1,WHOIS:1,PRIVMSG:4,NOTICE:4,ACCEPT:,MONITOR: EXTBAN=$,acjorsxz CLIENTVER=3.0 :are supported by this server
+>> TIME
+<< :calamity.esper.net 391 SaltyTaro calamity.esper.net :Sunday December 6 2026 -- 01:45:47 +00:00
+>> ADMIN
+<< :calamity.esper.net 256 SaltyTaro calamity.esper.net :Administrative info
+<< :calamity.esper.net 257 SaltyTaro :The EsperNet IRC Network - calamity.esper.net
+<< :calamity.esper.net 258 SaltyTaro :Server Administrator - RyanKnack <ryanknack@esper.net>
+<< :calamity.esper.net 259 SaltyTaro :<support@esper.net>
+>> LUSERS
+<< :calamity.esper.net 251 SaltyTaro :There are 5 users and 1386 invisible on 5 servers
+<< :calamity.esper.net 252 SaltyTaro 6 :IRC Operators online
+<< :calamity.esper.net 254 SaltyTaro 1685 :channels formed
+<< :calamity.esper.net 255 SaltyTaro :I have 82 clients and 1 servers
+<< :calamity.esper.net 265 SaltyTaro 82 82 :Current local users 82, max 82
+<< :calamity.esper.net 266 SaltyTaro 1391 1391 :Current global users 1391, max 1391
+<< :calamity.esper.net 250 SaltyTaro :Highest connection count: 83 (82 clients) (91 connections received)
+>> LINKS
+<< :calamity.esper.net 364 SaltyTaro services.esper.net calamity.esper.net :1 EsperNet Network Services
+<< :calamity.esper.net 364 SaltyTaro anarchy.esper.net calamity.esper.net :1 Destroy All White Permanents (Gravelines, France)
+<< :calamity.esper.net 364 SaltyTaro swepipe.esper.net calamity.esper.net :1 Internet is fun.
+<< :calamity.esper.net 364 SaltyTaro calamity.esper.net calamity.esper.net :0 Throw some shrimp on the barbie! (Sydney, AU)
+<< :calamity.esper.net 365 SaltyTaro * :End of /LINKS list.
+>> HELP
+<< :calamity.esper.net 704 SaltyTaro index :Help topics available to users:
+<< :calamity.esper.net 705 SaltyTaro index : 
+<< :calamity.esper.net 705 SaltyTaro index :ACCEPT          ADMIN           AWAY            CHALLENGE
+<< :calamity.esper.net 705 SaltyTaro index :CHANTRACE       CMODE           CNOTICE         CPRIVMSG
+<< :calamity.esper.net 705 SaltyTaro index :CREDITS         ERROR           EXTBAN          HELP
+<< :calamity.esper.net 705 SaltyTaro index :INDEX           INFO            INVITE          ISON
+<< :calamity.esper.net 705 SaltyTaro index :JOIN            KICK            KNOCK           LINKS
+<< :calamity.esper.net 705 SaltyTaro index :LIST            LUSERS          MAP             MONITOR
+<< :calamity.esper.net 705 SaltyTaro index :MOTD            NAMES           NICK            NOTICE
+<< :calamity.esper.net 705 SaltyTaro index :OPER            PART            PASS            PING
+<< :calamity.esper.net 705 SaltyTaro index :PONG            PRIVMSG         QUIT            STATS
+<< :calamity.esper.net 705 SaltyTaro index :TIME            TOPIC           TRACE           UMODE
+<< :calamity.esper.net 705 SaltyTaro index :USER            USERHOST        USERS           VERSION
+<< :calamity.esper.net 705 SaltyTaro index :WHO             WHOIS           WHOWAS
+<< :calamity.esper.net 706 SaltyTaro index :End of /HELP.
+>> WHOIS SaltyTaro
+<< :calamity.esper.net 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :calamity.esper.net 312 SaltyTaro SaltyTaro calamity.esper.net :Throw some shrimp on the barbie! (Sydney, AU)
+<< :calamity.esper.net 671 SaltyTaro SaltyTaro :is using a secure connection [TLSv1.3, TLS_AES_256_GCM_SHA384]
+<< :calamity.esper.net 317 SaltyTaro SaltyTaro 14 1796521535 :seconds idle, signon time
+<< :calamity.esper.net 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS SaltyTaro SaltyTaro
+<< :calamity.esper.net 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :calamity.esper.net 312 SaltyTaro SaltyTaro calamity.esper.net :Throw some shrimp on the barbie! (Sydney, AU)
+<< :calamity.esper.net 671 SaltyTaro SaltyTaro :is using a secure connection [TLSv1.3, TLS_AES_256_GCM_SHA384]
+<< :calamity.esper.net 317 SaltyTaro SaltyTaro 15 1796521535 :seconds idle, signon time
+<< :calamity.esper.net 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS NickServ
+<< :calamity.esper.net 311 SaltyTaro NickServ NickServ services.esper.net * :Nickname Services
+<< :calamity.esper.net 312 SaltyTaro NickServ services.esper.net :EsperNet Network Services
+<< :calamity.esper.net 313 SaltyTaro NickServ :is a Network Service
+<< :calamity.esper.net 318 SaltyTaro NickServ :End of /WHOIS list.
+>> WHOIS saltytaro-nobody
+<< :calamity.esper.net 401 SaltyTaro saltytaro-nobody :No such nick/channel
+<< :calamity.esper.net 318 SaltyTaro saltytaro-nobody :End of /WHOIS list.
+>> WHOWAS saltytaro-nobody
+<< :calamity.esper.net 406 SaltyTaro saltytaro-nobody :There was no such nickname
+<< :calamity.esper.net 369 SaltyTaro saltytaro-nobody :End of WHOWAS
+>> WHO SaltyTaro
+<< :calamity.esper.net 352 SaltyTaro * ~SaltyTaro 203.0.113.9 calamity.esper.net SaltyTaro H :0 Salty IRC Client
+<< :calamity.esper.net 315 SaltyTaro SaltyTaro :End of /WHO list.
+>> USERHOST SaltyTaro
+<< :calamity.esper.net 302 SaltyTaro :SaltyTaro=+~SaltyTaro@203.0.113.9 
+>> ISON SaltyTaro NickServ saltytaro-nobody
+<< :calamity.esper.net 303 SaltyTaro :SaltyTaro NickServ 
+>> MODE SaltyTaro
+<< :calamity.esper.net 221 SaltyTaro +Zi
+>> AWAY :back soon
+<< :calamity.esper.net 306 SaltyTaro :You have been marked as being away
+>> AWAY
+<< :calamity.esper.net 305 SaltyTaro :You are no longer marked as being away
+>> JOIN #saltytaro-test
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 JOIN #saltytaro-test
+<< :calamity.esper.net MODE #saltytaro-test +nt
+<< :calamity.esper.net 353 SaltyTaro = #saltytaro-test :@SaltyTaro
+<< :calamity.esper.net 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> MODE #saltytaro-test
+<< :calamity.esper.net 324 SaltyTaro #saltytaro-test +nt
+<< :calamity.esper.net 329 SaltyTaro #saltytaro-test 1796521571
+>> MODE #saltytaro-test +b
+<< :calamity.esper.net 368 SaltyTaro #saltytaro-test :End of Channel Ban List
+>> TOPIC #saltytaro-test :Testing a home-made IRC client
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 TOPIC #saltytaro-test :Testing a home-made IRC client
+>> TOPIC #saltytaro-test
+<< :calamity.esper.net 332 SaltyTaro #saltytaro-test :Testing a home-made IRC client
+<< :calamity.esper.net 333 SaltyTaro #saltytaro-test SaltyTaro!~SaltyTaro@203.0.113.9 1796521576
+>> NAMES #saltytaro-test
+<< :calamity.esper.net 353 SaltyTaro = #saltytaro-test :@SaltyTaro
+<< :calamity.esper.net 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> WHO #saltytaro-test
+<< :calamity.esper.net 352 SaltyTaro #saltytaro-test ~SaltyTaro 203.0.113.9 calamity.esper.net SaltyTaro H@ :0 Salty IRC Client
+<< :calamity.esper.net 315 SaltyTaro #saltytaro-test :End of /WHO list.
+>> LIST #saltytaro-test
+<< :calamity.esper.net NOTICE SaltyTaro :/LIST requires services login
+<< :calamity.esper.net 263 SaltyTaro LIST :This command could not be completed because it has been used recently, and is rate-limited.
+<< :calamity.esper.net 322 SaltyTaro #list_requires_registration 0 :DO NOT JOIN THIS CHANNEL; YOU MUST REGISTER WITH NICKSERV TO LIST CHANNELS.
+<< :calamity.esper.net 323 SaltyTaro :End of /LIST
+>> PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+>> PRIVMSG #saltytaro-test :ACTION waves
+>> NOTICE #saltytaro-test :a notice to the channel
+>> PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line 
+>> @+typing=active TAGMSG #saltytaro-test
+<< :calamity.esper.net 421 SaltyTaro @+typing=active :Unknown command
+>> PRIVMSG SaltyTaro :talking to myself
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :talking to myself
+>> NOTICE SaltyTaro :a notice to myself
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 NOTICE SaltyTaro :a notice to myself
+>> PRIVMSG SaltyTaro :VERSION
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :VERSION
+>> PART #saltytaro-test :done testing
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PART #saltytaro-test :done testing
+>> JOIN
+<< :calamity.esper.net 461 SaltyTaro JOIN :Not enough parameters
+>> JOIN saltytaro-test
+<< :calamity.esper.net 403 SaltyTaro saltytaro-test :No such channel
+>> PART #saltytaro-nowhere
+<< :calamity.esper.net 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> TOPIC #saltytaro-nowhere
+<< :calamity.esper.net 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> PRIVMSG saltytaro-nobody :hi
+<< :calamity.esper.net 401 SaltyTaro saltytaro-nobody :No such nick/channel
+>> PRIVMSG
+<< :calamity.esper.net 411 SaltyTaro :No recipient given (PRIVMSG)
+>> PRIVMSG SaltyTaro
+<< :calamity.esper.net 412 SaltyTaro :No text to send
+>> NICK
+<< :calamity.esper.net 431 SaltyTaro :No nickname given
+>> NICK #bad
+<< :calamity.esper.net 432 SaltyTaro #bad :Erroneous Nickname
+>> NICK NickServ
+<< :calamity.esper.net 432 SaltyTaro NickServ :Erroneous Nickname
+>> MODE NickServ
+<< :calamity.esper.net 502 SaltyTaro :Can't change mode for other users
+>> SALTYTARO
+<< :calamity.esper.net 421 SaltyTaro SALTYTARO :Unknown command
+>> USER SaltyTaro 0 * :again
+<< :calamity.esper.net 462 SaltyTaro :You may not reregister
+>> CAP LIST
+<< :calamity.esper.net CAP SaltyTaro LIST :
+>> PING :salty-1234
+<< :calamity.esper.net PONG calamity.esper.net :salty-1234
+>> QUIT :Goodbye
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 QUIT :Client Quit
+<< ERROR :Closing Link: 203.0.113.9 (Client Quit)

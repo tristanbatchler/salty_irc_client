@@ -1,0 +1,249 @@
+>> CAP LS 302
+>> NICK SaltyTaro
+>> USER SaltyTaro 0 * :Salty IRC Client
+<< :testnet.inspircd.org NOTICE * :*** Raw I/O logging is enabled on this server. All messages, passwords, and commands are being recorded.
+<< :testnet.inspircd.org NOTICE * :*** Looking up your username...
+<< :testnet.inspircd.org NOTICE * :*** Looking up your hostname...
+<< :testnet.inspircd.org CAP * LS :account-notify account-tag away-notify batch cap-notify chghost draft/oper-tag echo-message extended-join extended-monitor inspircd.org/poison inspircd.org/stats-tags invite-notify labeled-response message-tags multi-prefix no-implicit-names sasl=ANONYMOUS,EXTERNAL,PLAIN server-time setname standard-replies sts=duration=31557600,preload userhost-in-names
+>> CAP REQ :account-notify account-tag away-notify batch cap-notify chghost echo-message extended-join invite-notify labeled-response message-tags multi-prefix server-time setname userhost-in-names
+<< PING :DErdg98575bBjJvN
+>> PONG :DErdg98575bBjJvN
+<< :testnet.inspircd.org CAP SaltyTaro ACK :account-notify account-tag away-notify batch cap-notify chghost echo-message extended-join invite-notify labeled-response message-tags multi-prefix server-time setname userhost-in-names
+>> CAP END
+<< @time=2026-12-06T01:47:07.731Z :testnet.inspircd.org NOTICE SaltyTaro :*** Found your hostname (203.0.113.9)
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org NOTICE SaltyTaro :*** Ident lookup timed out; using ~SaltyTaro instead.
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 001 SaltyTaro :Welcome to the InspIRCd Testnet IRC Network SaltyTaro!~SaltyTaro@203.0.113.9
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 002 SaltyTaro :Your host is testnet.inspircd.org, running version InspIRCd-5
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 003 SaltyTaro :This server was created on 25 Nov 2026 at 10:53:00 GMT
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 004 SaltyTaro testnet.inspircd.org InspIRCd-5 BDHILNRSTWcdgikoswxz ABCDEFHIJKLMNOPQRSTUXYZabcdefghijklmnopqstuvwz :BEFHIJLXYZabdefghjkloqvw
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 005 SaltyTaro ACCEPT=30 ACCOUNTEXTBAN=account,R AWAYLEN=200 BOT=B CALLERID=g CASEMAPPING=ascii CHANLIMIT=#:50 CHANMODES=IXYZbegw,k,BEFHJLdfjl,ACDKMNOPQRSTUcimnpstuz CHANNELLEN=60 CHANTYPES=# CHARSET=utf8 ELIST=CMNTU :are supported by this server
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 005 SaltyTaro ESILENCE=CcdiNnPpTtx EXCEPTS=e EXTBAN=,ABCGNOQRSTUabcdjmnorsuwz HOSTLEN=64 ICON=https://www.inspircd.org/assets/icon.png?size\x3D{size} INVEX=I KEYLEN=32 KICKLEN=300 LINELEN=512 MAXLIST=I:100,X:100,b:100,e:100,g:100,w:100 MODES=20 MONITOR=30 :are supported by this server
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 005 SaltyTaro NAMELEN=130 NETWORK=InspIRCd\x20Testnet NICKLEN=30 PREFIX=(qaohv)~&@%+ REMOVE SAFELIST SAFERATE SECURELIST=0 SILENCE=32 STATUSMSG=~&@%+ TARGMAX=ACCEPT:5,JOIN:5,KICK:5,NAMES:5,NOTICE:5,PART:5,PRIVMSG:5,TAGMSG:5,WHOIS:5 TOPICLEN=330 :are supported by this server
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 005 SaltyTaro USERLEN=10 USERMODES=,,s,BDHILNRSTWcdgikowxz UTF8ONLY WATCH=30 WHOX :are supported by this server
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 251 SaltyTaro :There are 7 users and 17 invisible on 2 servers
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 252 SaltyTaro 8 :operator(s) online
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 253 SaltyTaro 1 :unknown connections
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 254 SaltyTaro 8 :channels formed
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 255 SaltyTaro :I have 17 clients and 1 servers
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 265 SaltyTaro :Current local users: 17  Max: 18
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 266 SaltyTaro :Current global users: 24  Max: 25
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 250 SaltyTaro :Highest connection count: 19 (18 clients) (49 connections received)
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 375 SaltyTaro :testnet.inspircd.org message of the day:
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro : _____                        _____   _____    _____      _
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :|_   _|                      |_   _| |  __ \  / ____|    | |
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :  | |    _ __    ___   _ __    | |   | |__) || |       __| |
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :  | |   | '_ \  / __| | '_ \   | |   |  _  / | |      / _` |
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro : _| |_  | | | | \__ \ | |_) | _| |_  | | \ \ | |____ | (_| |
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :|_____| |_| |_| |___/ | .__/ |_____| |_|  \_\ \_____| \__,_|
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro : _____________________| |__________________________________
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :|_____________________|_|__________________________________|
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro : 
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :       /\     /\
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      {  `---'  }  WELCOME TO THE 13I04N07S08P03I10R12C06D TEST NETWORK
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      {  O   O  }
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      ~~>  V  <~~    This server is operated by Sadie 🐈
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :       \  \|/  /        Hosted in Limburg, Germany 🇩🇪
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :        `-----'____
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :        /     \    \_
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :       {       }\  )_\_   _
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :       |  \_/  |/ /  \_\_/ )
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :        \__/  /(_/     \__/
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :          (__/
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro : 
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      ┏━━━━━━━━━━━━┫ SERVER LISTENERS ┣━━━━━━━━━━━━━┓
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      ┃                                             ┃
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      ┃ IRC PORTS:                                  ┃
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      ┃                                             ┃
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      ┃    6667 - plain text (STS only)             ┃
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      ┃    6697 - TLS                               ┃
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      ┃    8067 - plain text WebSocket (STS only)   ┃
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      ┃    8097 - WebSocket over TLS                ┃
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      ┃                                             ┃
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      ┃ OTHER PORTS:                                ┃
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      ┃                                             ┃
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      ┃    6443 - HTTP over TLS (test:test)         ┃
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      ┃                                             ┃
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 372 SaltyTaro :      ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 376 SaltyTaro :End of message of the day.
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org PRIVMSG SaltyTaro :*** Raw I/O logging is enabled on this server. All messages, passwords, and commands are being recorded.
+<< @time=2026-12-06T01:47:09.414Z :SaltyTaro!~SaltyTaro@203.0.113.9 CHGHOST ~SaltyTaro :z7kkalwd.203.0.113.9.au
+<< @time=2026-12-06T01:47:09.414Z :testnet.inspircd.org 396 SaltyTaro z7kkalwd.203.0.113.9.au :is now your displayed host
+<< @time=2026-12-06T01:47:09.414Z :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au MODE SaltyTaro :+ciwx
+>> VERSION
+<< @time=2026-12-06T01:47:14.610Z :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au JOIN #testnet * :Salty IRC Client
+<< @time=2026-12-06T01:47:14.610Z :testnet.inspircd.org 332 SaltyTaro #testnet :Welcome to the Anope and InspIRCd test network. Currently running InspIRCd git master and Anope 2.1 git. Report any issues at https://github.com/inspircd/testnet-configs/issues.
+<< @time=2026-12-06T01:47:14.610Z :testnet.inspircd.org 333 SaltyTaro #testnet Sadie :1773280112
+<< @time=2026-12-06T01:47:14.610Z :testnet.inspircd.org 353 SaltyTaro = #testnet :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au steffen!~steffen@w4jqtyzh.eu Limnoria!~limnoria@45cf5c3z.wanadoo.fr satmd!~satmd@satmd.users.testnet.inspircd.org genius3000!quasselcor@e3jjlb3j.solutions PeGaSuS!PeGaSuS@pegasus.users.testnet.inspircd.org val!~val-@xwtschwl.wanadoo.fr tmberg!tmberg@tmberg.users.testnet.inspircd.org tydel!tydel@tydel.users.testnet.inspircd.org Gokturk!~Gokturk@vps-3642dadb.vps.ovh.net Andrio!~Andrio@andrio.users.testnet.inspircd.org
+<< @time=2026-12-06T01:47:14.610Z :testnet.inspircd.org 353 SaltyTaro = #testnet :kurt-19!~IRC@gofxxlbg.g4jfz3ak.4l2vntil.ip &@Sadie!sadie@inspircd.org &@ChanServ!services@services.inspircd.org NullPointer!~NullPTR@pegasus.users.testnet.inspircd.org Koragg!sid268081@koragg.users.testnet.inspircd.org siniStar!siniStar@sinistar.users.testnet.inspircd.org
+<< @time=2026-12-06T01:47:14.610Z :testnet.inspircd.org 366 SaltyTaro #testnet :End of /NAMES list.
+<< @time=2026-12-06T01:47:14.613Z;msgid=597~1795603980~63;inspircd.org/service;bot :ChanServ!services@services.inspircd.org NOTICE #testnet :Welcome to the Anope and InspIRCd test network. Most people in this channel are idle so you're unlikely to get a fast response. If you have any questions please ask them in #inspircd.dev or #anope-devel on Teranova. Thanks! <3
+<< @time=2026-12-06T01:47:14.613Z :testnet.inspircd.org 328 SaltyTaro #testnet :https://testnet.inspircd.org/
+<< @time=2026-12-06T01:47:14.684Z :testnet.inspircd.org 351 SaltyTaro InspIRCd-5. testnet.inspircd.org :
+<< @time=2026-12-06T01:47:14.684Z :testnet.inspircd.org 005 SaltyTaro ACCEPT=30 ACCOUNTEXTBAN=account,R AWAYLEN=200 BOT=B CALLERID=g CASEMAPPING=ascii CHANLIMIT=#:50 CHANMODES=IXYZbegw,k,BEFHJLdfjl,ACDKMNOPQRSTUcimnpstuz CHANNELLEN=60 CHANTYPES=# CHARSET=utf8 ELIST=CMNTU :are supported by this server
+<< @time=2026-12-06T01:47:14.684Z :testnet.inspircd.org 005 SaltyTaro ESILENCE=CcdiNnPpTtx EXCEPTS=e EXTBAN=,ABCGNOQRSTUabcdjmnorsuwz HOSTLEN=64 ICON=https://www.inspircd.org/assets/icon.png?size\x3D{size} INVEX=I KEYLEN=32 KICKLEN=300 LINELEN=512 MAXLIST=I:100,X:100,b:100,e:100,g:100,w:100 MODES=20 MONITOR=30 :are supported by this server
+<< @time=2026-12-06T01:47:14.684Z :testnet.inspircd.org 005 SaltyTaro NAMELEN=130 NETWORK=InspIRCd\x20Testnet NICKLEN=30 PREFIX=(qaohv)~&@%+ REMOVE SAFELIST SAFERATE SECURELIST=0 SILENCE=32 STATUSMSG=~&@%+ TARGMAX=ACCEPT:5,JOIN:5,KICK:5,NAMES:5,NOTICE:5,PART:5,PRIVMSG:5,TAGMSG:5,WHOIS:5 TOPICLEN=330 :are supported by this server
+<< @time=2026-12-06T01:47:14.684Z :testnet.inspircd.org 005 SaltyTaro USERLEN=10 USERMODES=,,s,BDHILNRSTWcdgikowxz UTF8ONLY WATCH=30 WHOX :are supported by this server
+>> TIME
+<< @time=2026-12-06T01:47:16.184Z :testnet.inspircd.org 391 SaltyTaro testnet.inspircd.org :Sunday, 06 December 2026 @ 01:47:16 GMT (1796521636)
+>> ADMIN
+<< @time=2026-12-06T01:47:17.688Z :testnet.inspircd.org 256 SaltyTaro testnet.inspircd.org :Administrative info
+<< @time=2026-12-06T01:47:17.688Z :testnet.inspircd.org 257 SaltyTaro :Sadie Powell
+<< @time=2026-12-06T01:47:17.688Z :testnet.inspircd.org 258 SaltyTaro :Core Developer
+<< @time=2026-12-06T01:47:17.688Z :testnet.inspircd.org 259 SaltyTaro :sadie@witchery.services
+>> LUSERS
+<< @time=2026-12-06T01:47:19.192Z :testnet.inspircd.org 251 SaltyTaro :There are 7 users and 18 invisible on 2 servers
+<< @time=2026-12-06T01:47:19.192Z :testnet.inspircd.org 252 SaltyTaro 8 :operator(s) online
+<< @time=2026-12-06T01:47:19.192Z :testnet.inspircd.org 254 SaltyTaro 8 :channels formed
+<< @time=2026-12-06T01:47:19.192Z :testnet.inspircd.org 255 SaltyTaro :I have 18 clients and 1 servers
+<< @time=2026-12-06T01:47:19.192Z :testnet.inspircd.org 265 SaltyTaro :Current local users: 18  Max: 18
+<< @time=2026-12-06T01:47:19.192Z :testnet.inspircd.org 266 SaltyTaro :Current global users: 25  Max: 25
+<< @time=2026-12-06T01:47:19.192Z :testnet.inspircd.org 250 SaltyTaro :Highest connection count: 19 (18 clients) (50 connections received)
+>> LINKS
+<< @time=2026-12-06T01:47:20.692Z :testnet.inspircd.org 364 SaltyTaro services.inspircd.org sadie.testnet.inspircd.org :1 Anope IRC Services
+<< @time=2026-12-06T01:47:20.692Z :testnet.inspircd.org 364 SaltyTaro sadie.testnet.inspircd.org sadie.testnet.inspircd.org :0 InspIRCd Test Network
+<< @time=2026-12-06T01:47:20.692Z :testnet.inspircd.org 365 SaltyTaro * :End of /LINKS list.
+>> HELP
+<< @time=2026-12-06T01:47:22.192Z :testnet.inspircd.org 704 SaltyTaro start :InspIRCd Help System
+<< @time=2026-12-06T01:47:22.192Z :testnet.inspircd.org 705 SaltyTaro start : 
+<< @time=2026-12-06T01:47:22.192Z :testnet.inspircd.org 705 SaltyTaro start :This system provides help for commands and modes.
+<< @time=2026-12-06T01:47:22.192Z :testnet.inspircd.org 705 SaltyTaro start :Specify your question or a command name as the
+<< @time=2026-12-06T01:47:22.192Z :testnet.inspircd.org 705 SaltyTaro start :parameter for this command.
+<< @time=2026-12-06T01:47:22.192Z :testnet.inspircd.org 705 SaltyTaro start : 
+<< @time=2026-12-06T01:47:22.192Z :testnet.inspircd.org 705 SaltyTaro start :/HELP CUSER    -      To see a list of user commands
+<< @time=2026-12-06T01:47:22.192Z :testnet.inspircd.org 705 SaltyTaro start :/HELP COPER    -      To see a list of oper commands
+<< @time=2026-12-06T01:47:22.192Z :testnet.inspircd.org 705 SaltyTaro start :/HELP UMODES   -      To see a list of user modes
+<< @time=2026-12-06T01:47:22.192Z :testnet.inspircd.org 705 SaltyTaro start :/HELP CHMODES  -      To see a list of channel modes
+<< @time=2026-12-06T01:47:22.192Z :testnet.inspircd.org 705 SaltyTaro start :/HELP SNOMASKS -      To see a list of oper snotice masks
+<< @time=2026-12-06T01:47:22.192Z :testnet.inspircd.org 705 SaltyTaro start :/HELP EXTBANS  -      To see a list of extended bans
+<< @time=2026-12-06T01:47:22.192Z :testnet.inspircd.org 705 SaltyTaro start :/HELP INDEX    -      To see a list of help topics
+<< @time=2026-12-06T01:47:22.192Z :testnet.inspircd.org 706 SaltyTaro start :End of /HELP.
+>> WHOIS SaltyTaro
+<< @time=2026-12-06T01:47:23.692Z :testnet.inspircd.org 311 SaltyTaro SaltyTaro ~SaltyTaro z7kkalwd.203.0.113.9.au * :Salty IRC Client
+<< @time=2026-12-06T01:47:23.692Z :testnet.inspircd.org 338 SaltyTaro SaltyTaro ~SaltyTaro@203.0.113.9 203.0.113.9 :is connecting from
+<< @time=2026-12-06T01:47:23.692Z :testnet.inspircd.org 319 SaltyTaro SaltyTaro :#testnet 
+<< @time=2026-12-06T01:47:23.692Z :testnet.inspircd.org 312 SaltyTaro SaltyTaro sadie.testnet.inspircd.org :InspIRCd Test Network
+<< @time=2026-12-06T01:47:23.692Z :testnet.inspircd.org 379 SaltyTaro SaltyTaro :is using modes +iwxc
+<< @time=2026-12-06T01:47:23.692Z :testnet.inspircd.org 344 SaltyTaro SaltyTaro * :is connecting from an unknown country
+<< @time=2026-12-06T01:47:23.692Z :testnet.inspircd.org 671 SaltyTaro SaltyTaro :is using a secure connection
+<< @time=2026-12-06T01:47:23.692Z :testnet.inspircd.org 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS SaltyTaro SaltyTaro
+<< @time=2026-12-06T01:47:25.196Z :testnet.inspircd.org 311 SaltyTaro SaltyTaro ~SaltyTaro z7kkalwd.203.0.113.9.au * :Salty IRC Client
+<< @time=2026-12-06T01:47:25.196Z :testnet.inspircd.org 338 SaltyTaro SaltyTaro ~SaltyTaro@203.0.113.9 203.0.113.9 :is connecting from
+<< @time=2026-12-06T01:47:25.196Z :testnet.inspircd.org 319 SaltyTaro SaltyTaro :#testnet 
+<< @time=2026-12-06T01:47:25.196Z :testnet.inspircd.org 312 SaltyTaro SaltyTaro sadie.testnet.inspircd.org :InspIRCd Test Network
+<< @time=2026-12-06T01:47:25.196Z :testnet.inspircd.org 379 SaltyTaro SaltyTaro :is using modes +iwxc
+<< @time=2026-12-06T01:47:25.196Z :testnet.inspircd.org 344 SaltyTaro SaltyTaro * :is connecting from an unknown country
+<< @time=2026-12-06T01:47:25.196Z :testnet.inspircd.org 671 SaltyTaro SaltyTaro :is using a secure connection
+<< @time=2026-12-06T01:47:25.196Z :testnet.inspircd.org 317 SaltyTaro SaltyTaro 16 1796521624 :seconds idle, signon time
+<< @time=2026-12-06T01:47:25.196Z :testnet.inspircd.org 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS NickServ
+<< @time=2026-12-06T01:47:26.696Z :testnet.inspircd.org 311 SaltyTaro NickServ services services.inspircd.org * :Nickname Registration Service
+<< @time=2026-12-06T01:47:26.696Z :testnet.inspircd.org 312 SaltyTaro NickServ testnet.inspircd.org :InspIRCd Testnet
+<< @time=2026-12-06T01:47:26.696Z :testnet.inspircd.org 313 SaltyTaro NickServ :is a service
+<< @time=2026-12-06T01:47:26.696Z :testnet.inspircd.org 335 SaltyTaro NickServ :is a bot
+<< @time=2026-12-06T01:47:26.696Z :testnet.inspircd.org 318 SaltyTaro NickServ :End of /WHOIS list.
+>> WHOIS saltytaro-nobody
+<< @time=2026-12-06T01:47:28.198Z :testnet.inspircd.org 401 SaltyTaro saltytaro-nobody :No such nick
+<< @time=2026-12-06T01:47:28.198Z :testnet.inspircd.org 318 SaltyTaro saltytaro-nobody :End of /WHOIS list.
+>> WHOWAS saltytaro-nobody
+<< @time=2026-12-06T01:47:29.704Z :testnet.inspircd.org 406 SaltyTaro saltytaro-nobody :There was no such nickname
+<< @time=2026-12-06T01:47:29.704Z :testnet.inspircd.org 369 SaltyTaro saltytaro-nobody :End of WHOWAS
+>> WHO SaltyTaro
+<< @time=2026-12-06T01:47:31.204Z :testnet.inspircd.org 352 SaltyTaro #testnet ~SaltyTaro z7kkalwd.203.0.113.9.au testnet.inspircd.org SaltyTaro Hs :0 Salty IRC Client
+<< @time=2026-12-06T01:47:31.204Z :testnet.inspircd.org 315 SaltyTaro SaltyTaro :End of /WHO list.
+>> USERHOST SaltyTaro
+<< @time=2026-12-06T01:47:32.728Z :testnet.inspircd.org 302 SaltyTaro :SaltyTaro=+~SaltyTaro@203.0.113.9 
+>> ISON SaltyTaro NickServ saltytaro-nobody
+<< @time=2026-12-06T01:47:34.208Z :testnet.inspircd.org 303 SaltyTaro :SaltyTaro NickServ
+>> MODE SaltyTaro
+<< @time=2026-12-06T01:47:35.708Z :testnet.inspircd.org 221 SaltyTaro :+iwxc
+>> AWAY :back soon
+<< @time=2026-12-06T01:47:37.212Z :testnet.inspircd.org 306 SaltyTaro :You have been marked as being away
+>> AWAY
+<< @time=2026-12-06T01:47:38.712Z :testnet.inspircd.org 305 SaltyTaro :You are no longer marked as being away
+>> JOIN #saltytaro-test
+<< @time=2026-12-06T01:47:40.216Z :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au JOIN #saltytaro-test * :Salty IRC Client
+<< @time=2026-12-06T01:47:40.216Z :testnet.inspircd.org 353 SaltyTaro @ #saltytaro-test :~&@%+SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au
+<< @time=2026-12-06T01:47:40.216Z :testnet.inspircd.org 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> MODE #saltytaro-test
+<< @time=2026-12-06T01:47:41.716Z :testnet.inspircd.org 324 SaltyTaro #saltytaro-test :+tsn
+<< @time=2026-12-06T01:47:41.716Z :testnet.inspircd.org 329 SaltyTaro #saltytaro-test :1796521660
+>> MODE #saltytaro-test +b
+<< @time=2026-12-06T01:47:43.216Z :testnet.inspircd.org 368 SaltyTaro #saltytaro-test :Channel ban list is empty.
+>> TOPIC #saltytaro-test :Testing a home-made IRC client
+<< @time=2026-12-06T01:47:44.720Z :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au TOPIC #saltytaro-test :Testing a home-made IRC client
+>> TOPIC #saltytaro-test
+<< @time=2026-12-06T01:47:46.220Z :testnet.inspircd.org 332 SaltyTaro #saltytaro-test :Testing a home-made IRC client
+<< @time=2026-12-06T01:47:46.220Z :testnet.inspircd.org 333 SaltyTaro #saltytaro-test SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au :1796521664
+>> NAMES #saltytaro-test
+<< @time=2026-12-06T01:47:47.724Z :testnet.inspircd.org 353 SaltyTaro @ #saltytaro-test :~&@%+SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au
+<< @time=2026-12-06T01:47:47.724Z :testnet.inspircd.org 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> WHO #saltytaro-test
+<< @time=2026-12-06T01:47:49.224Z :testnet.inspircd.org 352 SaltyTaro #saltytaro-test ~SaltyTaro z7kkalwd.203.0.113.9.au testnet.inspircd.org SaltyTaro H~&@%+s :0 Salty IRC Client
+<< @time=2026-12-06T01:47:49.224Z :testnet.inspircd.org 315 SaltyTaro #saltytaro-test :End of /WHO list.
+>> LIST #saltytaro-test
+<< @time=2026-12-06T01:47:50.728Z :testnet.inspircd.org NOTICE SaltyTaro :*** You must be logged into an account to view the channel list.
+<< @time=2026-12-06T01:47:50.728Z :testnet.inspircd.org 321 SaltyTaro Channel :Users Name
+<< @time=2026-12-06T01:47:50.728Z :testnet.inspircd.org 322 SaltyTaro #TGqeVxfYJqO16ptizMoJUPgMQ4y6wG28WkR1jKoxkTzb86NLwyK2In 15 :Fake channel for confusing spambots
+<< @time=2026-12-06T01:47:50.728Z :testnet.inspircd.org 322 SaltyTaro #Eapah3zxgcRZrAGea0DVdeTFvLRGxkS5A0AVVQ 17 :Fake channel for confusing spambots
+<< @time=2026-12-06T01:47:50.728Z :testnet.inspircd.org 322 SaltyTaro #y8cjGMcODaZltfCLNZ55vbo7M81vv0tTTCD0k15OFy 25 :Fake channel for confusing spambots
+<< @time=2026-12-06T01:47:50.728Z :testnet.inspircd.org 322 SaltyTaro #ZiTGSapyCPA1oCQ5Q 8 :Fake channel for confusing spambots
+<< @time=2026-12-06T01:47:50.728Z :testnet.inspircd.org 322 SaltyTaro #ASHJ4ta7TIam4ZypJALLMRIND6fDTrZiriU8lhUli7kD2cG1r9lKW3ssV 18 :Fake channel for confusing spambots
+<< @time=2026-12-06T01:47:50.728Z :testnet.inspircd.org 323 SaltyTaro :End of channel list.
+>> PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+<< @time=2026-12-06T01:47:52.228Z;msgid=597~1795603980~64;inspircd.org/echo :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+>> PRIVMSG #saltytaro-test :ACTION waves
+<< @time=2026-12-06T01:47:53.728Z;msgid=597~1795603980~65;inspircd.org/echo :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au PRIVMSG #saltytaro-test :ACTION waves
+>> NOTICE #saltytaro-test :a notice to the channel
+<< @time=2026-12-06T01:47:55.232Z;msgid=597~1795603980~66;inspircd.org/echo :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au NOTICE #saltytaro-test :a notice to the channel
+>> PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line 
+<< @time=2026-12-06T01:47:56.732Z;msgid=597~1795603980~67;inspircd.org/echo :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line lon
+>> @+typing=active TAGMSG #saltytaro-test
+<< @time=2026-12-06T01:47:58.232Z;msgid=597~1795603980~68;inspircd.org/echo;+typing=active :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au TAGMSG :#saltytaro-test
+>> PRIVMSG SaltyTaro :talking to myself
+<< @time=2026-12-06T01:47:59.736Z;msgid=597~1795603980~69 :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au PRIVMSG SaltyTaro :talking to myself
+<< @time=2026-12-06T01:47:59.736Z;msgid=597~1795603980~69;inspircd.org/echo :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au PRIVMSG SaltyTaro :talking to myself
+>> NOTICE SaltyTaro :a notice to myself
+<< @time=2026-12-06T01:48:01.236Z;msgid=597~1795603980~70 :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au NOTICE SaltyTaro :a notice to myself
+<< @time=2026-12-06T01:48:01.236Z;msgid=597~1795603980~70;inspircd.org/echo :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au NOTICE SaltyTaro :a notice to myself
+>> PRIVMSG SaltyTaro :VERSION
+<< @time=2026-12-06T01:48:02.736Z;msgid=597~1795603980~71 :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au PRIVMSG SaltyTaro :VERSION
+<< @time=2026-12-06T01:48:02.736Z;msgid=597~1795603980~71;inspircd.org/echo :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au PRIVMSG SaltyTaro :VERSION
+>> PART #saltytaro-test :done testing
+<< @time=2026-12-06T01:48:04.240Z :SaltyTaro!~SaltyTaro@z7kkalwd.203.0.113.9.au PART #saltytaro-test :"done testing"
+>> JOIN
+<< @time=2026-12-06T01:48:05.756Z :testnet.inspircd.org 461 SaltyTaro JOIN :Not enough parameters.
+<< @time=2026-12-06T01:48:05.756Z :testnet.inspircd.org 650 SaltyTaro JOIN :<channel>[,<channel>]+ [<key>[,<key>]+]
+>> JOIN saltytaro-test
+<< @time=2026-12-06T01:48:07.244Z :testnet.inspircd.org 476 SaltyTaro saltytaro-test :Invalid channel name
+>> PART #saltytaro-nowhere
+<< @time=2026-12-06T01:48:08.744Z :testnet.inspircd.org 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> TOPIC #saltytaro-nowhere
+<< @time=2026-12-06T01:48:10.248Z :testnet.inspircd.org 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> PRIVMSG saltytaro-nobody :hi
+<< @time=2026-12-06T01:48:11.748Z :testnet.inspircd.org 401 SaltyTaro saltytaro-nobody :No such nick
+>> PRIVMSG
+<< @time=2026-12-06T01:48:13.248Z :testnet.inspircd.org 461 SaltyTaro PRIVMSG :Not enough parameters.
+<< @time=2026-12-06T01:48:13.248Z :testnet.inspircd.org 650 SaltyTaro PRIVMSG :<target>[,<target>]+ :<message>
+>> PRIVMSG SaltyTaro
+<< @time=2026-12-06T01:48:14.752Z :testnet.inspircd.org 461 SaltyTaro PRIVMSG :Not enough parameters.
+<< @time=2026-12-06T01:48:14.752Z :testnet.inspircd.org 650 SaltyTaro PRIVMSG :<target>[,<target>]+ :<message>
+>> NICK
+<< @time=2026-12-06T01:48:16.252Z :testnet.inspircd.org 461 SaltyTaro NICK :Not enough parameters.
+<< @time=2026-12-06T01:48:16.252Z :testnet.inspircd.org 650 SaltyTaro NICK :<newnick>
+>> NICK #bad
+<< @time=2026-12-06T01:48:17.756Z :testnet.inspircd.org 432 SaltyTaro #bad :Erroneous Nickname
+>> NICK NickServ
+<< @time=2026-12-06T01:48:19.256Z :testnet.inspircd.org 432 SaltyTaro NickServ :Invalid nickname: Reserved for a network service
+>> MODE NickServ
+>> SALTYTARO
+<< @time=2026-12-06T01:48:22.260Z :testnet.inspircd.org 502 SaltyTaro :Can't view modes for other users
+<< @time=2026-12-06T01:48:23.261Z :testnet.inspircd.org 421 SaltyTaro SALTYTARO :Unknown command
+>> USER SaltyTaro 0 * :again
+>> CAP LIST
+<< @time=2026-12-06T01:48:25.264Z :testnet.inspircd.org 462 SaltyTaro :You may not resend the USER command
+<< @time=2026-12-06T01:48:26.302Z :testnet.inspircd.org CAP SaltyTaro LIST :account-notify account-tag away-notify batch cap-notify chghost echo-message extended-join invite-notify labeled-response message-tags multi-prefix server-time setname userhost-in-names
+>> PING :salty-1234
+<< @time=2026-12-06T01:48:27.765Z :testnet.inspircd.org PONG testnet.inspircd.org :salty-1234
+>> QUIT :Goodbye
+<< @time=2026-12-06T01:48:28.309Z ERROR :Closing link: (~SaltyTaro@203.0.113.9) [Quit: Goodbye]

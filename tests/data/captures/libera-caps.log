@@ -1,0 +1,204 @@
+>> CAP LS 302
+>> NICK SaltyTaro
+>> USER SaltyTaro 0 * :Salty IRC Client
+<< :tantalum.libera.chat NOTICE * :*** Checking Ident
+<< :tantalum.libera.chat NOTICE * :*** Looking up your hostname...
+<< :tantalum.libera.chat NOTICE * :*** Your hostname is invalid; ignoring hostname
+<< :tantalum.libera.chat NOTICE * :*** No Ident response
+<< :tantalum.libera.chat CAP * LS :account-notify away-notify batch chghost extended-join multi-prefix sasl=ECDSA-NIST256P-CHALLENGE,EXTERNAL,PLAIN,SCRAM-SHA-512 tls account-tag cap-notify echo-message invite-notify labeled-response message-tags no-implicit-names server-time solanum.chat/identify-msg solanum.chat/oper solanum.chat/realhost
+>> CAP REQ :account-notify account-tag away-notify batch cap-notify chghost echo-message extended-join invite-notify labeled-response message-tags multi-prefix server-time
+<< :tantalum.libera.chat CAP SaltyTaro ACK :account-notify account-tag away-notify batch cap-notify chghost echo-message extended-join invite-notify labeled-response message-tags multi-prefix server-time
+>> CAP END
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 001 SaltyTaro :Welcome to the Libera.Chat Internet Relay Chat Network SaltyTaro
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 002 SaltyTaro :Your host is tantalum.libera.chat[93.158.237.2/6697], running version solanum-1.0-dev
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 003 SaltyTaro :This server was created Fri Nov 13 2026 at 07:28:59 UTC
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 004 SaltyTaro tantalum.libera.chat solanum-1.0-dev BDGIMQRSZaghiopsuwz BCFILMPQRSTbcefgijklmnopqrstuvz bkloveqjfI
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 005 SaltyTaro ETRACE KNOCK SAFELIST ELIST=CMNTU MONITOR=100 FNC WHOX CALLERID=g ACCOUNTEXTBAN=a BOT=B CHANTYPES=# EXCEPTS :are supported by this server
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 005 SaltyTaro INVEX CHANMODES=eIbq,k,flj,BCFLMPQRSTcgimnprstuz CHANLIMIT=#:250 PREFIX=(ov)@+ MAXLIST=bqeI:100 MODES=4 NETWORK=Libera.Chat STATUSMSG=@+ CASEMAPPING=rfc1459 NICKLEN=16 MAXNICKLEN=16 CHANNELLEN=50 :are supported by this server
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 005 SaltyTaro TOPICLEN=390 DEAF=D TARGMAX=NAMES:1,LIST:1,KICK:1,WHOIS:1,PRIVMSG:4,NOTICE:4,ACCEPT:,MONITOR: EXTBAN=$,agjrxz CLIENTTAGDENY=*,-channel-context,-typing :are supported by this server
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 251 SaltyTaro :There are 55 users and 30220 invisible on 30 servers
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 252 SaltyTaro 34 :IRC Operators online
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 253 SaltyTaro 56 :unknown connection(s)
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 254 SaltyTaro 22336 :channels formed
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 255 SaltyTaro :I have 2151 clients and 1 servers
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 265 SaltyTaro 2151 2527 :Current local users 2151, max 2527
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 266 SaltyTaro 30275 32146 :Current global users 30275, max 32146
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 250 SaltyTaro :Highest connection count: 2528 (2527 clients) (83117 connections received)
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 375 SaltyTaro :- tantalum.libera.chat Message of the Day - 
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 372 SaltyTaro :- This server provided by Hyperfilter (https://hyperfilter.com)
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 372 SaltyTaro :-  
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 372 SaltyTaro :-  
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 372 SaltyTaro :- Welcome to Libera Chat, the IRC network for
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 372 SaltyTaro :- free & open-source software and peer directed projects.
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 372 SaltyTaro :-  
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 372 SaltyTaro :- Use of Libera Chat is governed by our network policies.
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 372 SaltyTaro :-  
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 372 SaltyTaro :- To reduce network abuses we perform open proxy checks
+<< @time=2026-12-06T01:47:14.666Z :tantalum.libera.chat 372 SaltyTaro :- on hosts at connection time.
+<< @time=2026-12-06T01:47:14.667Z :tantalum.libera.chat 372 SaltyTaro :-  
+<< @time=2026-12-06T01:47:14.667Z :tantalum.libera.chat 372 SaltyTaro :- Please visit us in #libera for questions and support.
+<< @time=2026-12-06T01:47:14.667Z :tantalum.libera.chat 372 SaltyTaro :-  
+<< @time=2026-12-06T01:47:14.667Z :tantalum.libera.chat 372 SaltyTaro :- Website and documentation:  https://libera.chat
+<< @time=2026-12-06T01:47:14.667Z :tantalum.libera.chat 372 SaltyTaro :- Webchat:                    https://web.libera.chat
+<< @time=2026-12-06T01:47:14.667Z :tantalum.libera.chat 372 SaltyTaro :- Network policies:           https://libera.chat/policies
+<< @time=2026-12-06T01:47:14.667Z :tantalum.libera.chat 372 SaltyTaro :- Email:                      support@libera.chat
+<< @time=2026-12-06T01:47:14.667Z :tantalum.libera.chat 376 SaltyTaro :End of /MOTD command.
+<< @time=2026-12-06T01:47:14.667Z :SaltyTaro MODE SaltyTaro :+Ziw
+>> VERSION
+<< @time=2026-12-06T01:47:20.010Z :tantalum.libera.chat 351 SaltyTaro solanum-1.0-dev(20261107-92afd034). tantalum.libera.chat :eIKMpS6 TS6ow
+<< @time=2026-12-06T01:47:20.010Z :tantalum.libera.chat 005 SaltyTaro ETRACE KNOCK SAFELIST ELIST=CMNTU MONITOR=100 FNC WHOX CALLERID=g ACCOUNTEXTBAN=a BOT=B CHANTYPES=# EXCEPTS :are supported by this server
+<< @time=2026-12-06T01:47:20.010Z :tantalum.libera.chat 005 SaltyTaro INVEX CHANMODES=eIbq,k,flj,BCFLMPQRSTcgimnprstuz CHANLIMIT=#:250 PREFIX=(ov)@+ MAXLIST=bqeI:100 MODES=4 NETWORK=Libera.Chat STATUSMSG=@+ CASEMAPPING=rfc1459 NICKLEN=16 MAXNICKLEN=16 CHANNELLEN=50 :are supported by this server
+<< @time=2026-12-06T01:47:20.010Z :tantalum.libera.chat 005 SaltyTaro TOPICLEN=390 DEAF=D TARGMAX=NAMES:1,LIST:1,KICK:1,WHOIS:1,PRIVMSG:4,NOTICE:4,ACCEPT:,MONITOR: EXTBAN=$,agjrxz CLIENTTAGDENY=*,-channel-context,-typing :are supported by this server
+>> TIME
+<< @time=2026-12-06T01:47:21.450Z :tantalum.libera.chat 391 SaltyTaro tantalum.libera.chat :Sunday December 6 2026 -- 01:47:21 +00:00
+>> ADMIN
+<< @time=2026-12-06T01:47:22.954Z :tantalum.libera.chat 256 SaltyTaro tantalum.libera.chat :Administrative info
+<< @time=2026-12-06T01:47:22.954Z :tantalum.libera.chat 257 SaltyTaro :You're using Libera Chat! For assistance, please '/stats p' and message someone on the list
+<< @time=2026-12-06T01:47:22.954Z :tantalum.libera.chat 258 SaltyTaro :For further assistance, please see https://libera.chat/, or email
+<< @time=2026-12-06T01:47:22.954Z :tantalum.libera.chat 259 SaltyTaro :support@libera.chat
+>> LUSERS
+<< @time=2026-12-06T01:47:24.455Z :tantalum.libera.chat 251 SaltyTaro :There are 55 users and 30218 invisible on 30 servers
+<< @time=2026-12-06T01:47:24.455Z :tantalum.libera.chat 252 SaltyTaro 34 :IRC Operators online
+<< @time=2026-12-06T01:47:24.455Z :tantalum.libera.chat 253 SaltyTaro 47 :unknown connection(s)
+<< @time=2026-12-06T01:47:24.455Z :tantalum.libera.chat 254 SaltyTaro 22335 :channels formed
+<< @time=2026-12-06T01:47:24.455Z :tantalum.libera.chat 255 SaltyTaro :I have 2151 clients and 1 servers
+<< @time=2026-12-06T01:47:24.455Z :tantalum.libera.chat 265 SaltyTaro 2151 2527 :Current local users 2151, max 2527
+<< @time=2026-12-06T01:47:24.455Z :tantalum.libera.chat 266 SaltyTaro 30273 32146 :Current global users 30273, max 32146
+<< @time=2026-12-06T01:47:24.455Z :tantalum.libera.chat 250 SaltyTaro :Highest connection count: 2528 (2527 clients) (83117 connections received)
+>> LINKS
+<< @time=2026-12-06T01:47:25.958Z :tantalum.libera.chat 364 SaltyTaro services. tantalum.libera.chat :1 Atheme IRC Services
+<< @time=2026-12-06T01:47:25.958Z :tantalum.libera.chat 364 SaltyTaro tantalum.libera.chat tantalum.libera.chat :0 Amsterdam, NL
+<< @time=2026-12-06T01:47:25.958Z :tantalum.libera.chat 365 SaltyTaro * :End of /LINKS list.
+>> HELP
+<< @time=2026-12-06T01:47:27.458Z :tantalum.libera.chat 704 SaltyTaro index :Help topics available to users:
+<< @time=2026-12-06T01:47:27.458Z :tantalum.libera.chat 705 SaltyTaro index : 
+<< @time=2026-12-06T01:47:27.458Z :tantalum.libera.chat 705 SaltyTaro index :ACCEPT          ADMIN           AWAY            BATCH
+<< @time=2026-12-06T01:47:27.458Z :tantalum.libera.chat 705 SaltyTaro index :CHALLENGE       CHANTRACE       CMODE           CREDITS
+<< @time=2026-12-06T01:47:27.458Z :tantalum.libera.chat 705 SaltyTaro index :ERROR           EXTBAN          FINDFORWARDS    HELP
+<< @time=2026-12-06T01:47:27.458Z :tantalum.libera.chat 705 SaltyTaro index :INFO            INVITE          ISON            JOIN
+<< @time=2026-12-06T01:47:27.458Z :tantalum.libera.chat 705 SaltyTaro index :KICK            KNOCK           LINKS           LIST
+<< @time=2026-12-06T01:47:27.458Z :tantalum.libera.chat 705 SaltyTaro index :LUSERS          MAP             MONITOR         MOTD
+<< @time=2026-12-06T01:47:27.458Z :tantalum.libera.chat 705 SaltyTaro index :NAMES           NICK            NOTICE          OPER
+<< @time=2026-12-06T01:47:27.458Z :tantalum.libera.chat 705 SaltyTaro index :PART            PASS            PING            PONG
+<< @time=2026-12-06T01:47:27.458Z :tantalum.libera.chat 705 SaltyTaro index :PRIVMSG         QUIT            STATS           TAGMSG
+<< @time=2026-12-06T01:47:27.458Z :tantalum.libera.chat 705 SaltyTaro index :TIME            TOPIC           TRACE           UMODE
+<< @time=2026-12-06T01:47:27.458Z :tantalum.libera.chat 705 SaltyTaro index :USER            USERHOST        USERS           VERSION
+<< @time=2026-12-06T01:47:27.458Z :tantalum.libera.chat 705 SaltyTaro index :WHO             WHOIS           WHOWAS
+<< @time=2026-12-06T01:47:27.458Z :tantalum.libera.chat 706 SaltyTaro index :End of /HELP.
+>> WHOIS SaltyTaro
+<< @time=2026-12-06T01:47:28.963Z :tantalum.libera.chat 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< @time=2026-12-06T01:47:28.963Z :tantalum.libera.chat 312 SaltyTaro SaltyTaro tantalum.libera.chat :Amsterdam, NL
+<< @time=2026-12-06T01:47:28.963Z :tantalum.libera.chat 671 SaltyTaro SaltyTaro :is using a secure connection [TLSv1.3, TLS_AES_256_GCM_SHA384]
+<< @time=2026-12-06T01:47:28.963Z :tantalum.libera.chat 338 SaltyTaro SaltyTaro 203.0.113.9 :actually using host
+<< @time=2026-12-06T01:47:28.963Z :tantalum.libera.chat 317 SaltyTaro SaltyTaro 14 1796521634 :seconds idle, signon time
+<< @time=2026-12-06T01:47:28.963Z :tantalum.libera.chat 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS SaltyTaro SaltyTaro
+<< @time=2026-12-06T01:47:30.462Z :tantalum.libera.chat 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< @time=2026-12-06T01:47:30.462Z :tantalum.libera.chat 312 SaltyTaro SaltyTaro tantalum.libera.chat :Amsterdam, NL
+<< @time=2026-12-06T01:47:30.462Z :tantalum.libera.chat 671 SaltyTaro SaltyTaro :is using a secure connection [TLSv1.3, TLS_AES_256_GCM_SHA384]
+<< @time=2026-12-06T01:47:30.462Z :tantalum.libera.chat 338 SaltyTaro SaltyTaro 203.0.113.9 :actually using host
+<< @time=2026-12-06T01:47:30.462Z :tantalum.libera.chat 317 SaltyTaro SaltyTaro 16 1796521634 :seconds idle, signon time
+<< @time=2026-12-06T01:47:30.462Z :tantalum.libera.chat 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS NickServ
+<< @time=2026-12-06T01:47:31.966Z :tantalum.libera.chat 311 SaltyTaro NickServ NickServ services.libera.chat * :Nickname Services
+<< @time=2026-12-06T01:47:31.966Z :tantalum.libera.chat 312 SaltyTaro NickServ services. :Atheme IRC Services
+<< @time=2026-12-06T01:47:31.966Z :tantalum.libera.chat 313 SaltyTaro NickServ :is a Network Service
+<< @time=2026-12-06T01:47:31.966Z :tantalum.libera.chat 318 SaltyTaro NickServ :End of /WHOIS list.
+>> WHOIS saltytaro-nobody
+<< @time=2026-12-06T01:47:33.466Z :tantalum.libera.chat 401 SaltyTaro saltytaro-nobody :No such nick/channel
+<< @time=2026-12-06T01:47:33.466Z :tantalum.libera.chat 318 SaltyTaro saltytaro-nobody :End of /WHOIS list.
+>> WHOWAS saltytaro-nobody
+<< @time=2026-12-06T01:47:34.966Z :tantalum.libera.chat 406 SaltyTaro saltytaro-nobody :There was no such nickname
+<< @time=2026-12-06T01:47:34.966Z :tantalum.libera.chat 369 SaltyTaro saltytaro-nobody :End of WHOWAS
+>> WHO SaltyTaro
+<< @time=2026-12-06T01:47:36.470Z :tantalum.libera.chat 352 SaltyTaro * ~SaltyTaro 203.0.113.9 tantalum.libera.chat SaltyTaro H :0 Salty IRC Client
+<< @time=2026-12-06T01:47:36.471Z :tantalum.libera.chat 315 SaltyTaro SaltyTaro :End of /WHO list.
+>> USERHOST SaltyTaro
+<< @time=2026-12-06T01:47:37.970Z :tantalum.libera.chat 302 SaltyTaro :SaltyTaro=+~SaltyTaro@203.0.113.9 
+>> ISON SaltyTaro NickServ saltytaro-nobody
+<< @time=2026-12-06T01:47:39.474Z :tantalum.libera.chat 303 SaltyTaro :SaltyTaro NickServ 
+>> MODE SaltyTaro
+<< @time=2026-12-06T01:47:40.978Z :tantalum.libera.chat 221 SaltyTaro +Ziw
+>> AWAY :back soon
+<< @time=2026-12-06T01:47:42.478Z :tantalum.libera.chat 306 SaltyTaro :You have been marked as being away
+>> AWAY
+<< @time=2026-12-06T01:47:43.978Z :tantalum.libera.chat 305 SaltyTaro :You are no longer marked as being away
+>> JOIN #saltytaro-test
+<< @time=2026-12-06T01:47:45.478Z :SaltyTaro!~SaltyTaro@203.0.113.9 JOIN #saltytaro-test * :Salty IRC Client
+<< @time=2026-12-06T01:47:45.478Z :tantalum.libera.chat MODE #saltytaro-test +Cnst
+<< @time=2026-12-06T01:47:45.478Z :tantalum.libera.chat 353 SaltyTaro @ #saltytaro-test :@SaltyTaro
+<< @time=2026-12-06T01:47:45.478Z :tantalum.libera.chat 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> MODE #saltytaro-test
+<< @time=2026-12-06T01:47:46.982Z :tantalum.libera.chat 324 SaltyTaro #saltytaro-test +Cnst
+<< @time=2026-12-06T01:47:46.982Z :tantalum.libera.chat 329 SaltyTaro #saltytaro-test 1796521665
+>> MODE #saltytaro-test +b
+<< @time=2026-12-06T01:47:48.482Z :tantalum.libera.chat 368 SaltyTaro #saltytaro-test :End of Channel Ban List
+>> TOPIC #saltytaro-test :Testing a home-made IRC client
+<< @time=2026-12-06T01:47:49.986Z :SaltyTaro!~SaltyTaro@203.0.113.9 TOPIC #saltytaro-test :Testing a home-made IRC client
+>> TOPIC #saltytaro-test
+<< @time=2026-12-06T01:47:51.486Z :tantalum.libera.chat 332 SaltyTaro #saltytaro-test :Testing a home-made IRC client
+<< @time=2026-12-06T01:47:51.486Z :tantalum.libera.chat 333 SaltyTaro #saltytaro-test SaltyTaro!~SaltyTaro@203.0.113.9 1796521669
+>> NAMES #saltytaro-test
+<< @time=2026-12-06T01:47:52.986Z :tantalum.libera.chat 353 SaltyTaro @ #saltytaro-test :@SaltyTaro
+<< @time=2026-12-06T01:47:52.986Z :tantalum.libera.chat 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> WHO #saltytaro-test
+<< @time=2026-12-06T01:47:54.490Z :tantalum.libera.chat 352 SaltyTaro #saltytaro-test ~SaltyTaro 203.0.113.9 tantalum.libera.chat SaltyTaro H@ :0 Salty IRC Client
+<< @time=2026-12-06T01:47:54.490Z :tantalum.libera.chat 315 SaltyTaro #saltytaro-test :End of /WHO list.
+>> LIST #saltytaro-test
+<< @time=2026-12-06T01:47:55.990Z :tantalum.libera.chat 321 SaltyTaro Channel :Users  Name
+<< @time=2026-12-06T01:47:55.990Z :tantalum.libera.chat 322 SaltyTaro #saltytaro-test 1 :Testing a home-made IRC client
+<< @time=2026-12-06T01:47:55.990Z :tantalum.libera.chat 323 SaltyTaro :End of /LIST
+>> PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+<< @msgid=11796521677494014760073AAGHIVI3NhbHR5dGFyby10ZXN0;time=2026-12-06T01:47:57.494Z :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+>> PRIVMSG #saltytaro-test :ACTION waves
+<< @msgid=11796521678994017549073AAGHIVI3NhbHR5dGFyby10ZXN0;time=2026-12-06T01:47:58.994Z :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG #saltytaro-test :ACTION waves
+>> NOTICE #saltytaro-test :a notice to the channel
+<< @msgid=11796521680494011548073AAGHIVI3NhbHR5dGFyby10ZXN0;time=2026-12-06T01:48:00.494Z :SaltyTaro!~SaltyTaro@203.0.113.9 NOTICE #saltytaro-test :a notice to the channel
+>> PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line 
+<< @msgid=11796521681998030024073AAGHIVI3NhbHR5dGFyby10ZXN0;time=2026-12-06T01:48:01.998Z :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line l
+>> @+typing=active TAGMSG #saltytaro-test
+<< @msgid=11796521683518006207073AAGHIVI3NhbHR5dGFyby10ZXN0;time=2026-12-06T01:48:03.518Z;+typing=active :SaltyTaro!~SaltyTaro@203.0.113.9 TAGMSG #saltytaro-test
+>> PRIVMSG SaltyTaro :talking to myself
+<< @msgid=11796521685002025174073AAGHIV;time=2026-12-06T01:48:05.002Z :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :talking to myself
+<< @msgid=11796521685002025174073AAGHIV;time=2026-12-06T01:48:05.002Z :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :talking to myself
+>> NOTICE SaltyTaro :a notice to myself
+<< @msgid=11796521686502015514073AAGHIV;time=2026-12-06T01:48:06.502Z :SaltyTaro!~SaltyTaro@203.0.113.9 NOTICE SaltyTaro :a notice to myself
+<< @msgid=11796521686502015514073AAGHIV;time=2026-12-06T01:48:06.502Z :SaltyTaro!~SaltyTaro@203.0.113.9 NOTICE SaltyTaro :a notice to myself
+>> PRIVMSG SaltyTaro :VERSION
+<< @msgid=11796521688006028770073AAGHIV;time=2026-12-06T01:48:08.006Z :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :VERSION
+<< @msgid=11796521688006028770073AAGHIV;time=2026-12-06T01:48:08.006Z :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :VERSION
+>> PART #saltytaro-test :done testing
+<< @time=2026-12-06T01:48:09.506Z :SaltyTaro!~SaltyTaro@203.0.113.9 PART #saltytaro-test :done testing
+>> JOIN
+<< @time=2026-12-06T01:48:11.006Z :tantalum.libera.chat 461 SaltyTaro JOIN :Not enough parameters
+>> JOIN saltytaro-test
+<< @time=2026-12-06T01:48:12.506Z :tantalum.libera.chat 403 SaltyTaro saltytaro-test :No such channel
+>> PART #saltytaro-nowhere
+<< @time=2026-12-06T01:48:14.011Z :tantalum.libera.chat 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> TOPIC #saltytaro-nowhere
+<< @time=2026-12-06T01:48:15.510Z :tantalum.libera.chat 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> PRIVMSG saltytaro-nobody :hi
+<< @time=2026-12-06T01:48:17.014Z :tantalum.libera.chat 401 SaltyTaro saltytaro-nobody :No such nick/channel
+>> PRIVMSG
+<< @time=2026-12-06T01:48:18.514Z :tantalum.libera.chat 411 SaltyTaro :No recipient given (PRIVMSG)
+>> PRIVMSG SaltyTaro
+<< @time=2026-12-06T01:48:20.018Z :tantalum.libera.chat 412 SaltyTaro :No text to send
+>> NICK
+<< @time=2026-12-06T01:48:21.518Z :tantalum.libera.chat 431 SaltyTaro :No nickname given
+>> NICK #bad
+<< @time=2026-12-06T01:48:23.022Z :tantalum.libera.chat 432 SaltyTaro #bad :Erroneous Nickname
+>> NICK NickServ
+<< @time=2026-12-06T01:48:24.522Z :tantalum.libera.chat 432 SaltyTaro NickServ :Erroneous Nickname
+>> MODE NickServ
+<< @time=2026-12-06T01:48:26.038Z :tantalum.libera.chat 502 SaltyTaro :Can't change mode for other users
+>> SALTYTARO
+<< @time=2026-12-06T01:48:27.542Z :tantalum.libera.chat 421 SaltyTaro SALTYTARO :Unknown command
+>> USER SaltyTaro 0 * :again
+<< @time=2026-12-06T01:48:29.030Z :tantalum.libera.chat 462 SaltyTaro :You are already connected and cannot handshake again
+>> CAP LIST
+<< @time=2026-12-06T01:48:30.530Z :tantalum.libera.chat CAP SaltyTaro LIST :account-notify away-notify batch chghost extended-join multi-prefix account-tag cap-notify echo-message invite-notify labeled-response message-tags server-time
+>> PING :salty-1234
+<< @time=2026-12-06T01:48:32.034Z :tantalum.libera.chat PONG tantalum.libera.chat :salty-1234
+>> QUIT :Goodbye
+<< @time=2026-12-06T01:48:33.534Z :SaltyTaro!~SaltyTaro@203.0.113.9 QUIT :Client Quit
+<< @time=2026-12-06T01:48:33.534Z ERROR :Closing Link: 203.0.113.9 (Client Quit)

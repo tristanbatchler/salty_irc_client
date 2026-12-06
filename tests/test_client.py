@@ -7,9 +7,16 @@ How a typed line or a received message is shown is this client's own design,
 not a protocol rule; those tests say so in their docstrings.
 """
 
+import unicodedata
+
 import pytest
 
-from salty_irc_client.client import format_message, input_to_message, joined_channel
+from salty_irc_client.client import (
+    format_message,
+    input_to_message,
+    joined_channel,
+    strip_formatting,
+)
 from salty_irc_client.command_ids import IrcNumeric
 from salty_irc_client.message import IrcMessage
 
@@ -94,12 +101,37 @@ def test_lines_that_send_nothing(line: str, channel: str | None) -> None:
             ":dan-!d@localhost QUIT :Quit: Bye for now!",
             "- dan- quit (Quit: Bye for now!)",
         ),
+        (":dan-!d@localhost QUIT", "- dan- quit"),
     ],
 )
 def test_format_spec_examples(line: str, shown: str) -> None:
     """Spec examples, from the PRIVMSG, JOIN, PART and QUIT sections. Each
     shown line keeps what the spec's comment says the message means, e.g.
-    "Message from dan to the channel #coolpeople".
+    "Message from dan to the channel #coolpeople". The last is the QUIT
+    example without its reason, which is optional (`Parameters: [<reason>]`).
+    """
+    assert format_message(IrcMessage.decode(line + "\r\n")) == shown
+
+
+@pytest.mark.parametrize(
+    ("line", "shown"),
+    [
+        (
+            ":calamity.esper.net NOTICE * :*** Looking up your hostname...",
+            "* * [calamity.esper.net] *** Looking up your hostname...",
+        ),
+        (
+            "NOTICE AUTH :*** Processing connection to irc.Prison.NET",
+            "* AUTH [server] *** Processing connection to irc.Prison.NET",
+        ),
+    ],
+)
+def test_format_real_notices(line: str, shown: str) -> None:
+    """Real lines from EsperNet and EFnet (tests/data/captures). Spec, NOTICE:
+    `Parameters: <target> <text to be sent>`. Spec, Source: "If the source is
+    missing from a message, it's is assumed to have originated from the
+    client/server on the other end of the connection", so a NOTICE without
+    one is shown as from the server. Design: notices start with `*`.
     """
     assert format_message(IrcMessage.decode(line + "\r\n")) == shown
 
@@ -158,6 +190,16 @@ def test_format_numerics(line: str, numeric: IrcNumeric, rest: str) -> None:
     )
 
 
+def test_format_numeric_with_only_the_client() -> None:
+    """Design: a numeric with nothing after `<client>` shows just its name.
+    RPL_WELCOME's format is `"<client> :Welcome to the <networkname> Network,
+    <nick>[!<user>@<host>]"`; this one leaves the text out.
+    """
+    assert format_message(IrcMessage.decode(":irc.example.com 001 dan\r\n")) == (
+        f"* {IrcNumeric.RPL_WELCOME.name}"
+    )
+
+
 def test_format_numeric_not_in_spec_shows_the_line() -> None:
     """Design: a numeric the spec doesn't list is shown as its raw line, since
     there's no name to give it. `250` isn't in the spec's Numerics section;
@@ -196,3 +238,99 @@ def test_joined_channel(line: str, nick: str, channel: str | None) -> None:
     a failed `/join saltytaro-test`.
     """
     assert joined_channel(IrcMessage.decode(line + "\r\n"), nick) == channel
+
+
+# ---------------------------------------------------------------------------
+# Formatting codes and control characters are never shown
+# ---------------------------------------------------------------------------
+
+
+def has_control_characters(text: str) -> bool:
+    for char in text:
+        if unicodedata.category(char) == "Cc":
+            return True
+    return False
+
+
+BOLD = "\x02"
+COLOR = "\x03"
+ITALICS = "\x1d"
+RESET = "\x0f"
+
+
+@pytest.mark.parametrize(
+    ("code", "shown"),
+    [
+        (
+            f"I love {COLOR}3IRC! {COLOR}It is the {COLOR}7best protocol ever!",
+            "I love IRC! It is the best protocol ever!",
+        ),
+        (
+            f"This is a {ITALICS}{COLOR}13,9cool {COLOR}message",
+            "This is a cool message",
+        ),
+        (
+            f"IRC {BOLD}is {COLOR}4,12so {COLOR}great{RESET}!",
+            "IRC is so great!",
+        ),
+        (
+            f"Rules: Don't spam 5{COLOR}13,8,6{COLOR},7,8, and especially not "
+            + f"{BOLD}9{BOLD}{ITALICS}!",
+            "Rules: Don't spam 5,6,7,8, and especially not 9!",
+        ),
+    ],
+)
+def test_strip_formatting_spec_examples(code: str, shown: str) -> None:
+    """IRC Formatting (https://modern.ircdocs.horse/formatting), Examples: "the
+    color formatting character (0x03) is displayed as C, the bold character
+    (0x02) is displayed as B, the italics character (0x1D) is displayed as I,
+    and the reset character (0x0F) is displayed as O." Each code here is the
+    spec's, with those letters swapped back for the characters, and `shown`
+    is the spec's "Output". Design: the client doesn't display formatting,
+    which the spec allows: "Simply not display the formatting."
+    """
+    assert strip_formatting(code) == shown
+
+
+@pytest.mark.parametrize(
+    ("code", "shown"),
+    [
+        ("\x0399,99a", "a"),
+        ("\x03123", "3"),
+        ("\x03,1", ",1"),
+        ("\x04FF0000red", "red"),
+        ("\x04FF0000,00FF00both", "both"),
+        (
+            "\x11mono\x11 \x16reverse\x16 \x1fline\x1f \x1estrike\x1e",
+            "mono reverse line strike",
+        ),
+    ],
+)
+def test_strip_formatting_forms(code: str, shown: str) -> None:
+    """IRC Formatting, Forms of Color Codes: `<COLOR>` is "one or two ASCII
+    digits", and "If there are two ASCII digits available where a <COLOR> is
+    allowed, then two characters MUST always be read for it" (so `123` is
+    colour 12, then "3"). `<CODE>,` means "display the , character as text".
+    Hex colour (0x04) keeps "these same rules" with six hex digits. 0x11
+    (monospace), 0x16 (reverse), 0x1F (underline) and 0x1E (strikethrough) are
+    the other formatting characters.
+    """
+    assert strip_formatting(code) == shown
+
+
+def test_strip_formatting_drops_terminal_escapes() -> None:
+    """Design: control characters that aren't formatting, such as ESC (0x1B),
+    which starts a terminal escape sequence, are never printed, so no one can
+    change the user's terminal by sending a message.
+    """
+    assert strip_formatting("\x1b[31mred\x1b[0m") == "[31mred[0m"
+
+
+def test_format_real_italics_line() -> None:
+    """A real MOTD line from the Ergo testnet (tests/data/captures/ergo-plain.log)
+    that uses italics (0x1D) and reset (0x0F).
+    """
+    line = ":testnet.ergo.chat 372 SaltyTaro :- - this is \x1ditalics text\x0f.\r\n"
+    assert format_message(IrcMessage.decode(line)) == (
+        "* RPL_MOTD: - - this is italics text."
+    )

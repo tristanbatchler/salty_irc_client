@@ -1,6 +1,8 @@
 import asyncio
 import os
+import re
 import sys
+import unicodedata
 from collections.abc import Sequence
 from dataclasses import dataclass, fields
 from typing import get_type_hints
@@ -11,10 +13,14 @@ from salty_irc_client.message import (
     IrcMessage,
     IrcParameters,
 )
-from salty_irc_client.net import Connection
+from salty_irc_client.net import Connection, decode_line
 
 QUIT_REASON = "Goodbye"
 HELP = "Commands: /join #channel, /quit. Join a channel before sending messages."
+COLOR_CODE = r"\x03(?:[0-9]{1,2}(?:,[0-9]{1,2})?)?"
+HEX_COLOR_CODE = r"\x04(?:[0-9A-Fa-f]{6}(?:,[0-9A-Fa-f]{6})?)?"
+TOGGLE_CODES = r"[\x02\x0f\x11\x16\x1d\x1e\x1f]"
+FORMATTING_REGEX = re.compile(f"{COLOR_CODE}|{HEX_COLOR_CODE}|{TOGGLE_CODES}")
 
 
 @dataclass
@@ -50,11 +56,24 @@ def format_numeric(numeric: IrcNumeric, parts: list[str]) -> str:
     return f"* {numeric.name}: {middle}: {details[-1]}"
 
 
+def strip_formatting(text: str) -> str:
+    text = FORMATTING_REGEX.sub("", text)
+    shown = ""
+    for char in text:
+        if unicodedata.category(char) != "Cc":
+            shown += char
+    return shown
+
+
 def format_message(message: IrcMessage) -> str:
+    return strip_formatting(describe_message(message))
+
+
+def describe_message(message: IrcMessage) -> str:
     command = message.command.command
     parts = message.parameters.values
 
-    name = ""
+    name = "server"
     if message.source is not None and message.source.nick is not None:
         name = message.source.nick
     elif message.source is not None and message.source.server is not None:
@@ -175,18 +194,26 @@ async def stay_connected(connection: Connection, state: ChatState) -> None:
             state.channel = channel
 
 
-async def open_keyboard() -> asyncio.StreamReader:
+async def open_keyboard() -> tuple[asyncio.StreamReader, asyncio.ReadTransport]:
     keyboard = asyncio.StreamReader()
     loop = asyncio.get_running_loop()
-    _ = await loop.connect_read_pipe(
+    transport, _ = await loop.connect_read_pipe(
         lambda: asyncio.StreamReaderProtocol(keyboard), sys.stdin
     )
-    return keyboard
+    return keyboard, transport
 
 
 async def read_keyboard(connection: Connection, state: ChatState) -> None:
-    keyboard = await open_keyboard()
+    keyboard, transport = await open_keyboard()
+    try:
+        await send_typed_lines(connection, state, keyboard)
+    finally:
+        transport.close()
 
+
+async def send_typed_lines(
+    connection: Connection, state: ChatState, keyboard: asyncio.StreamReader
+) -> None:
     while True:
         data = await keyboard.readline()
         if not data:
@@ -195,7 +222,7 @@ async def read_keyboard(connection: Connection, state: ChatState) -> None:
             )
             return
 
-        line = data.decode("utf-8").strip()
+        line = decode_line(data).strip()
         try:
             message = input_to_message(line, state.channel)
         except ValueError as exc:
@@ -259,6 +286,8 @@ def main() -> None:
         asyncio.run(run(config))
     except KeyboardInterrupt:
         pass
+    except OSError as exc:
+        print(f"Connection failed: {exc}")
     finally:
         if not sys.stdin.closed:
             os.set_blocking(sys.stdin.fileno(), True)

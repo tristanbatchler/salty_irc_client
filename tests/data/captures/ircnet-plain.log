@@ -1,0 +1,304 @@
+>> CAP LS 302
+>> NICK SaltyTaro
+>> USER SaltyTaro 0 * :Salty IRC Client
+<< :sasl.irc.atw.hu 020 * :Please wait while we process your connection.
+<< :sasl.irc.atw.hu CAP * LS :extended-join ircnet.com/extended-join multi-prefix sasl invite-notify 
+>> CAP END
+<< :sasl.irc.atw.hu 001 SaltyTaro :Welcome to the Internet Relay Network SaltyTaro!~SaltyTaro@203.0.113.9
+<< :sasl.irc.atw.hu 002 SaltyTaro :Your host is sasl.irc.atw.hu, running version 2.12.0-pre(0a65170)
+<< :sasl.irc.atw.hu 003 SaltyTaro :This server was created Tue Jun 16 2026 at 14:43:55 CEST
+<< :sasl.irc.atw.hu 004 SaltyTaro sasl.irc.atw.hu 2.12.0-pre(0a65170) aoOirw abeiIklmnoOpqrRstv
+<< :sasl.irc.atw.hu 005 SaltyTaro RFC2812 PREFIX=(ov)@+ CHANTYPES=#&!+ MODES=3 CHANLIMIT=#&!+:60 NICKLEN=15 TOPICLEN=255 KICKLEN=255 MAXLIST=beIR:64 CHANNELLEN=50 IDCHAN=!:5 CHANMODES=beIR,k,l,imnpstaqr :are supported by this server
+<< :sasl.irc.atw.hu 005 SaltyTaro PENALTY FNC WHOX EXCEPTS=e INVEX=I CASEMAPPING=ascii NETWORK=IRCnet :are supported by this server
+<< :sasl.irc.atw.hu 042 SaltyTaro 348SAL0B7 :your unique ID
+<< :sasl.irc.atw.hu 251 SaltyTaro :There are 15628 users and 4 services on 29 servers
+<< :sasl.irc.atw.hu 252 SaltyTaro 58 :operators online
+<< :sasl.irc.atw.hu 253 SaltyTaro 12 :unknown connections
+<< :sasl.irc.atw.hu 254 SaltyTaro 9093 :channels formed
+<< :sasl.irc.atw.hu 255 SaltyTaro :I have 1039 users, 2 services and 1 servers
+<< :sasl.irc.atw.hu 265 SaltyTaro 1039 1758 :Current local users 1039, max 1758
+<< :sasl.irc.atw.hu 266 SaltyTaro 15628 19628 :Current global users 15628, max 19628
+<< :sasl.irc.atw.hu 375 SaltyTaro :- sasl.irc.atw.hu Message of the Day - 
+<< :sasl.irc.atw.hu 372 SaltyTaro :- 21/9/2026 8:28
+<< :sasl.irc.atw.hu 372 SaltyTaro :- ============================================================================
+<< :sasl.irc.atw.hu 372 SaltyTaro :- _________________       __ ________      _____                        _____
+<< :sasl.irc.atw.hu 372 SaltyTaro :- ___    |__  __/_ |     / / ____  _/________  /__________________________  /_
+<< :sasl.irc.atw.hu 372 SaltyTaro :- __  /| |_  /  __ | /| / /   __  / __  __ \  __/  _ \_  ___/_  __ \  _ \  __/
+<< :sasl.irc.atw.hu 372 SaltyTaro :- _  ___ |  /   __ |/ |/ /   __/ /  _  / / / /_ /  __/  /   _  / / /  __/ /_
+<< :sasl.irc.atw.hu 372 SaltyTaro :- /_/  |_/_/    ____/|__/   /___/  /_/ /_/\__/ \___//_/  /_/ /_/\___/\__/ Kft.
+<< :sasl.irc.atw.hu 372 SaltyTaro :- 
+<< :sasl.irc.atw.hu 372 SaltyTaro :-                               sasl.irc.atw.hu
+<< :sasl.irc.atw.hu 372 SaltyTaro :- 
+<< :sasl.irc.atw.hu 372 SaltyTaro :-       Open to all users on IPv4/IPv6 ports 6667, 6679/6697 (SSL/TLS)
+<< :sasl.irc.atw.hu 372 SaltyTaro :- ============================================================================
+<< :sasl.irc.atw.hu 372 SaltyTaro :- 
+<< :sasl.irc.atw.hu 372 SaltyTaro :-       ,-.                                .                 *
+<< :sasl.irc.atw.hu 372 SaltyTaro :-      / \  `.  __..-,O          *
+<< :sasl.irc.atw.hu 372 SaltyTaro :-     :   \ --''_..-'.'                         .                  *
+<< :sasl.irc.atw.hu 372 SaltyTaro :-     |    . .-' `. '.              .
+<< :sasl.irc.atw.hu 372 SaltyTaro :-     :     .     .`.'                                      *
+<< :sasl.irc.atw.hu 372 SaltyTaro :-      \     `.  /  ..                        .
+<< :sasl.irc.atw.hu 372 SaltyTaro :-       \      `.   ' .      *                                  .
+<< :sasl.irc.atw.hu 372 SaltyTaro :-        `,       `.   \                              *
+<< :sasl.irc.atw.hu 372 SaltyTaro :-       ,|,`.        `-.             .
+<< :sasl.irc.atw.hu 372 SaltyTaro :-      '.||  ``-...__..-`                                     *
+<< :sasl.irc.atw.hu 372 SaltyTaro :-       |  |               Network Services & Hosting Infrastructure Provider
+<< :sasl.irc.atw.hu 372 SaltyTaro :-       |__|                         Hosted by ATW Internet Kft.
+<< :sasl.irc.atw.hu 372 SaltyTaro :-       /||\                        .           *
+<< :sasl.irc.atw.hu 372 SaltyTaro :-  __//__||__\\__                         https://atw.hu/
+<< :sasl.irc.atw.hu 372 SaltyTaro :- '--------------'                                   *
+<< :sasl.irc.atw.hu 372 SaltyTaro :- ============================================================================
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -  SERVER / NETWORK DETAILS
+<< :sasl.irc.atw.hu 372 SaltyTaro :- - --------------------------------------------------------------------------
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -   Admins        : mxl
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -   Support       : #atw
+<< :sasl.irc.atw.hu 372 SaltyTaro :- 
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -   Server name   : sasl.irc.atw.hu
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -   Provider      : ATW Internet Kft.
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -   Location      : Budapest, Hungary
+<< :sasl.irc.atw.hu 372 SaltyTaro :- 
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -   IPv4 & IPv6   : supported
+<< :sasl.irc.atw.hu 372 SaltyTaro :- ============================================================================
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -  SIGNAL MAP
+<< :sasl.irc.atw.hu 372 SaltyTaro :- - --------------------------------------------------------------------------
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -   /join #atw     : server channel (low-noise)
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -   /join #ircnet  : semi-official channel of IRCnet
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -   /join #help    : oldest help channel on IRC
+<< :sasl.irc.atw.hu 372 SaltyTaro :- ============================================================================
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -  LINKS
+<< :sasl.irc.atw.hu 372 SaltyTaro :- - --------------------------------------------------------------------------
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -   IRCnet              : https://www.ircnet.com
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -   Server/Channel list : https://www.ircnet.info
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -   Webchat             : https://www.ircnet.chat
+<< :sasl.irc.atw.hu 372 SaltyTaro :- ============================================================================
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -        Please use identd or SASL to help us fight drones and spam.
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -         All other connections will be scanned and may be banned.
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -              Respect others and enjoy your stay on IRCnet.
+<< :sasl.irc.atw.hu 372 SaltyTaro :- ============================================================================
+<< :sasl.irc.atw.hu 372 SaltyTaro :- -  End of /MOTD
+<< :sasl.irc.atw.hu 376 SaltyTaro :End of MOTD command.
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :Your connection is secure (SSL/TLS).
+>> VERSION
+<< :sasl.irc.atw.hu 351 SaltyTaro 2.12.0-pre(0a65170) sasl.irc.atw.hu 348S :aEFJlMpQRsTu6
+>> TIME
+<< :sasl.irc.atw.hu 391 SaltyTaro sasl.irc.atw.hu :Sunday December 6 2026 -- 03:13 +01:00
+>> ADMIN
+<< :sasl.irc.atw.hu 256 SaltyTaro :Administrative info about sasl.irc.atw.hu
+<< :sasl.irc.atw.hu 257 SaltyTaro :Hungarian Server, Provided by ATW Internet Kft.
+<< :sasl.irc.atw.hu 258 SaltyTaro :info@ircnet.com
+<< :sasl.irc.atw.hu 259 SaltyTaro :Client Server
+>> LUSERS
+<< :sasl.irc.atw.hu 251 SaltyTaro :There are 15628 users and 4 services on 29 servers
+<< :sasl.irc.atw.hu 252 SaltyTaro 58 :operators online
+<< :sasl.irc.atw.hu 253 SaltyTaro 8 :unknown connections
+<< :sasl.irc.atw.hu 254 SaltyTaro 9098 :channels formed
+<< :sasl.irc.atw.hu 255 SaltyTaro :I have 1039 users, 2 services and 1 servers
+<< :sasl.irc.atw.hu 265 SaltyTaro 1039 1758 :Current local users 1039, max 1758
+<< :sasl.irc.atw.hu 266 SaltyTaro 15628 19628 :Current global users 15628, max 19628
+>> LINKS
+<< :sasl.irc.atw.hu 364 SaltyTaro *.pl *.nl :3 616H Hub server, Poland
+<< :sasl.irc.atw.hu 364 SaltyTaro *.ee *.nl :3 233H IRCnet.ee
+<< :sasl.irc.atw.hu 364 SaltyTaro *.at *.de :6 040H Austria
+<< :sasl.irc.atw.hu 364 SaltyTaro *.de hub.us.ircnet.com :4 276B Freie Universitaet Berlin, Germany
+<< :sasl.irc.atw.hu 364 SaltyTaro *.cz *.fi :5 203F Czech Republic, Prague, CVUT-FEL, Department of C
+<< :sasl.irc.atw.hu 364 SaltyTaro *.fi hub.uk :4 2469 Tampere Region, Finland
+<< :sasl.irc.atw.hu 364 SaltyTaro ircnet.hostsailor.com hub.us.ircnet.com :4 642H HostSailor Ltd www.hostsailor.com
+<< :sasl.irc.atw.hu 364 SaltyTaro *.jp hub.us.ircnet.com :4 392L NHN Techorus(TM) DATAHOTEL section
+<< :sasl.irc.atw.hu 364 SaltyTaro *.no hub.us.ircnet.com :4 578U Universitas Osloensis
+<< :sasl.irc.atw.hu 364 SaltyTaro irc.ircnet.ca hub.us.ircnet.com :4 124I SASL-open server, Canada
+<< :sasl.irc.atw.hu 364 SaltyTaro jupe.ircnet.com hub.us.ircnet.com :4 0PNY JUPE server
+<< :sasl.irc.atw.hu 364 SaltyTaro hub.us.ircnet.com *.nl :3 840H US Hub
+<< :sasl.irc.atw.hu 364 SaltyTaro *.si *.nl :3 705A ARNES IRC Server
+<< :sasl.irc.atw.hu 364 SaltyTaro irc.spadhausen.com *.nl :3 0PNI Italian Open Server, Provided by Spadhausen
+<< :sasl.irc.atw.hu 364 SaltyTaro irc.psychz.net *.nl :3 0PNP US Open Server, Provided by Psychz Networks
+<< :sasl.irc.atw.hu 364 SaltyTaro *.it *.nl :3 380A Milano, Italy
+<< :sasl.irc.atw.hu 364 SaltyTaro ircnet.tempest.net *.nl :3 0PNQ US Open Server, Provided by Tempest Hosting
+<< :sasl.irc.atw.hu 364 SaltyTaro tngnet.ircnet.io *.nl :3 0PND European Open Server, Provided by TNGNET.com
+<< :sasl.irc.atw.hu 364 SaltyTaro irc.nlnog.net hub.uk :4 0PNN NLNOG, Amsterdam, Netherlands
+<< :sasl.irc.atw.hu 364 SaltyTaro irc.swepipe.net *.se :5 0PNS SUNET, Stockholm, Sweden
+<< :sasl.irc.atw.hu 364 SaltyTaro *.dotsrc.org *.se :5 208B DotSrc.org, Denmark
+<< :sasl.irc.atw.hu 364 SaltyTaro *.se hub.uk :4 752H Kingdom of Sweden
+<< :sasl.irc.atw.hu 364 SaltyTaro *.be hub.uk :4 0PNC EU Open Server, By Clue Consulting, Belgium
+<< :sasl.irc.atw.hu 364 SaltyTaro hub.uk *.nl :3 826H UK Hub
+<< :sasl.irc.atw.hu 364 SaltyTaro *.nl atw.irc.hu :2 528J SNT at University of Twente, The Netherlands
+<< :sasl.irc.atw.hu 364 SaltyTaro irc.atw-inter.net atw.irc.hu :2 0PNA EU Open Server, Provided by ATW Internet Kft.
+<< :sasl.irc.atw.hu 364 SaltyTaro ssl.atw.irc.hu atw.irc.hu :2 348L ATW
+<< :sasl.irc.atw.hu 364 SaltyTaro atw.irc.hu sasl.irc.atw.hu :1 348A ATW
+<< :sasl.irc.atw.hu 364 SaltyTaro sasl.irc.atw.hu sasl.irc.atw.hu :0 348S ATW
+<< :sasl.irc.atw.hu 365 SaltyTaro * :End of LINKS list.
+>> HELP
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :PRIVMSG
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :NJOIN
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :JOIN
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :MODE
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :UNICK
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :NICK
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :PART
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :QUIT
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :NOTICE
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :KICK
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :SERVER
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :SMASK
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :TRACE
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :TOPIC
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :INVITE
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :INVITED
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :WALLOPS
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :PING
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :PONG
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :ERROR
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :KILL
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :SAVE
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :USER
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :CAP
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :AUTHENTICATE
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :SASL
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :AWAY
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :UMODE
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :ISON
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :SQUIT
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :WHOIS
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :WHO
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :WHOWAS
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :LIST
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :NAMES
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :USERHOST
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :PASS
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :LUSERS
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :TIME
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :OPER
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :CONNECT
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :VERSION
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :STATS
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :LINKS
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :ADMIN
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :USERS
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :SUMMON
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :HELP
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :INFO
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :MOTD
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :CLOSE
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :SERVICE
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :EOB
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :EOBACK
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :ENCAP
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :SDIE
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :SERVSET
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :SQUERY
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :SERVLIST
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :HAZH
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :DNS
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :REHASH
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :RESTART
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :DIE
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :SET
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :MAP
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :POST
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :TKLINE
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :UNTKLINE
+<< :sasl.irc.atw.hu NOTICE SaltyTaro :ETRACE
+>> WHOIS SaltyTaro
+<< :sasl.irc.atw.hu 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :sasl.irc.atw.hu 312 SaltyTaro SaltyTaro sasl.irc.atw.hu :ATW
+<< :sasl.irc.atw.hu 320 SaltyTaro SaltyTaro :is a Secure Connection (SSL/TLS)
+<< :sasl.irc.atw.hu 317 SaltyTaro SaltyTaro 29 1796523172 :seconds idle, signon time
+<< :sasl.irc.atw.hu 318 SaltyTaro SaltyTaro :End of WHOIS list.
+>> WHOIS SaltyTaro SaltyTaro
+<< :sasl.irc.atw.hu 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :sasl.irc.atw.hu 312 SaltyTaro SaltyTaro sasl.irc.atw.hu :ATW
+<< :sasl.irc.atw.hu 320 SaltyTaro SaltyTaro :is a Secure Connection (SSL/TLS)
+<< :sasl.irc.atw.hu 317 SaltyTaro SaltyTaro 34 1796523172 :seconds idle, signon time
+<< :sasl.irc.atw.hu 318 SaltyTaro SaltyTaro :End of WHOIS list.
+>> WHOIS NickServ
+<< :sasl.irc.atw.hu 311 SaltyTaro NICKSERV hubi rozpierdol.one.pl * :Unknown
+<< :sasl.irc.atw.hu 319 SaltyTaro NICKSERV :#szczecin +#kawa 
+<< :sasl.irc.atw.hu 312 SaltyTaro NICKSERV *.nl :SNT at University of Twente, The Netherlands
+<< :sasl.irc.atw.hu 318 SaltyTaro NickServ :End of WHOIS list.
+>> WHOIS saltytaro-nobody
+<< :sasl.irc.atw.hu 401 SaltyTaro saltytaro-nobody :No such nick/channel
+<< :sasl.irc.atw.hu 318 SaltyTaro saltytaro-nobody :End of WHOIS list.
+>> WHOWAS saltytaro-nobody
+<< :sasl.irc.atw.hu 406 SaltyTaro saltytaro-nobod :There was no such nickname
+<< :sasl.irc.atw.hu 369 SaltyTaro saltytaro-nobod :End of WHOWAS
+>> WHO SaltyTaro
+<< :sasl.irc.atw.hu 352 SaltyTaro * ~SaltyTaro 203.0.113.9 sasl.irc.atw.hu SaltyTaro H :0 348S Salty IRC Client
+<< :sasl.irc.atw.hu 315 SaltyTaro SaltyTaro :End of WHO list.
+>> USERHOST SaltyTaro
+<< :sasl.irc.atw.hu 302 SaltyTaro :SaltyTaro=+~SaltyTaro@203.0.113.9
+>> ISON SaltyTaro NickServ saltytaro-nobody
+<< :sasl.irc.atw.hu 303 SaltyTaro :SaltyTaro NICKSERV 
+>> MODE SaltyTaro
+<< :sasl.irc.atw.hu 221 SaltyTaro +
+>> AWAY :back soon
+<< :sasl.irc.atw.hu 306 SaltyTaro :You have been marked as being away
+>> AWAY
+<< :sasl.irc.atw.hu 305 SaltyTaro :You are no longer marked as being away
+>> JOIN #saltytaro-test
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 JOIN :#saltytaro-test
+<< :sasl.irc.atw.hu 353 SaltyTaro = #saltytaro-test :@SaltyTaro 
+<< :sasl.irc.atw.hu 366 SaltyTaro #saltytaro-test :End of NAMES list.
+>> MODE #saltytaro-test
+<< :sasl.irc.atw.hu 324 SaltyTaro #saltytaro-test + 
+>> MODE #saltytaro-test +b
+<< :sasl.irc.atw.hu 368 SaltyTaro #saltytaro-test :End of Channel Ban List
+>> TOPIC #saltytaro-test :Testing a home-made IRC client
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 TOPIC #saltytaro-test :Testing a home-made IRC client
+>> TOPIC #saltytaro-test
+<< :sasl.irc.atw.hu 332 SaltyTaro #saltytaro-test :Testing a home-made IRC client
+<< :sasl.irc.atw.hu 333 SaltyTaro #saltytaro-test SaltyTaro!~SaltyTaro@203.0.113.9 1796523289
+>> NAMES #saltytaro-test
+<< :sasl.irc.atw.hu 353 SaltyTaro = #saltytaro-test :@SaltyTaro 
+<< :sasl.irc.atw.hu 366 SaltyTaro #saltytaro-test :End of NAMES list.
+>> WHO #saltytaro-test
+<< :sasl.irc.atw.hu 352 SaltyTaro #saltytaro-test ~SaltyTaro 203.0.113.9 sasl.irc.atw.hu SaltyTaro H@ :0 348S Salty IRC Client
+<< :sasl.irc.atw.hu 315 SaltyTaro #saltytaro-test :End of WHO list.
+>> LIST #saltytaro-test
+<< :sasl.irc.atw.hu 322 SaltyTaro #saltytaro-test 1 :Testing a home-made IRC client
+<< :sasl.irc.atw.hu 323 SaltyTaro :End of LIST
+>> PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+>> PRIVMSG #saltytaro-test :ACTION waves
+>> NOTICE #saltytaro-test :a notice to the channel
+>> PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line 
+>> @+typing=active TAGMSG #saltytaro-test
+<< :sasl.irc.atw.hu 421 SaltyTaro @+typing=active :Unknown command
+>> PRIVMSG SaltyTaro :talking to myself
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :talking to myself
+>> NOTICE SaltyTaro :a notice to myself
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 NOTICE SaltyTaro :a notice to myself
+>> PRIVMSG SaltyTaro :VERSION
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :VERSION
+>> PART #saltytaro-test :done testing
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PART #saltytaro-test :done testing
+>> JOIN
+<< :sasl.irc.atw.hu 461 SaltyTaro JOIN :Not enough parameters
+>> JOIN saltytaro-test
+<< :sasl.irc.atw.hu 403 SaltyTaro saltytaro-test :No such channel
+>> PART #saltytaro-nowhere
+<< :sasl.irc.atw.hu 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> TOPIC #saltytaro-nowhere
+<< :sasl.irc.atw.hu 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> PRIVMSG saltytaro-nobody :hi
+<< :sasl.irc.atw.hu 401 SaltyTaro saltytaro-nobody :No such nick/channel
+>> PRIVMSG
+<< :sasl.irc.atw.hu 461 SaltyTaro PRIVMSG :Not enough parameters
+>> PRIVMSG SaltyTaro
+<< :sasl.irc.atw.hu 461 SaltyTaro PRIVMSG :Not enough parameters
+>> NICK
+<< :sasl.irc.atw.hu 461 SaltyTaro NICK :Not enough parameters
+>> NICK #bad
+<< :sasl.irc.atw.hu 432 SaltyTaro #bad :Erroneous Nickname
+>> NICK NickServ
+<< :sasl.irc.atw.hu 433 SaltyTaro NickServ :Nickname is already in use.
+>> MODE NickServ
+<< :sasl.irc.atw.hu 502 SaltyTaro :Can't change mode for other users
+>> SALTYTARO
+<< :sasl.irc.atw.hu 421 SaltyTaro SALTYTARO :Unknown command
+>> USER SaltyTaro 0 * :again
+<< :sasl.irc.atw.hu 462 SaltyTaro :Unauthorized command (already registered)
+>> CAP LIST
+<< :sasl.irc.atw.hu CAP SaltyTaro LIST :
+>> PING :salty-1234
+<< :sasl.irc.atw.hu PONG sasl.irc.atw.hu :salty-1234
+>> QUIT :Goodbye
+<< ERROR :Closing Link: SaltyTaro[~SaltyTaro@203.0.113.9] ("Goodbye")

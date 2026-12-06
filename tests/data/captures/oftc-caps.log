@@ -1,0 +1,228 @@
+>> CAP LS 302
+>> NICK SaltyTaro
+>> USER SaltyTaro 0 * :Salty IRC Client
+<< :nucleus.oftc.net NOTICE AUTH :*** Looking up your hostname...
+<< :nucleus.oftc.net NOTICE AUTH :*** Checking Ident
+<< :nucleus.oftc.net NOTICE AUTH :*** Found your hostname
+<< :nucleus.oftc.net NOTICE AUTH :*** No Ident response
+<< :nucleus.oftc.net CAP * LS :multi-prefix
+>> CAP REQ :multi-prefix
+<< :nucleus.oftc.net CAP SaltyTaro ACK :multi-prefix
+>> CAP END
+<< :nucleus.oftc.net NOTICE SaltyTaro :*** Connected securely via TLSv1.3 TLS_AES_256_GCM_SHA384-256
+<< :nucleus.oftc.net 001 SaltyTaro :Welcome to the OFTC Internet Relay Chat Network SaltyTaro
+<< :nucleus.oftc.net 002 SaltyTaro :Your host is nucleus.oftc.net[163.61.26.35/6697], running version hybrid-7.2.2+oftc1.7.3
+<< :nucleus.oftc.net 003 SaltyTaro :This server was created Nov  1 2023 at 10:11:10
+<< :nucleus.oftc.net 004 SaltyTaro nucleus.oftc.net hybrid-7.2.2+oftc1.7.3 CDGPRSabcdfgijklnorsuwxyz bciklmnopstvzeIMRS bkloveI
+<< :nucleus.oftc.net 005 SaltyTaro CALLERID CASEMAPPING=rfc1459 DEAF=D KICKLEN=160 MODES=4 NICKLEN=30 PREFIX=(ov)@+ STATUSMSG=@+ TOPICLEN=391 NETWORK=OFTC MAXLIST=beI:100 MAXTARGETS=1 CHANTYPES=# :are supported by this server
+<< :nucleus.oftc.net 005 SaltyTaro CHANLIMIT=#:250 CHANNELLEN=50 CHANMODES=eIqb,k,l,cimnpstzMRS KNOCK AWAYLEN=160 ELIST=CMNTU SAFELIST EXCEPTS=e INVEX=I :are supported by this server
+<< :nucleus.oftc.net 042 SaltyTaro 8A4AAALYD :your unique ID
+<< :nucleus.oftc.net 251 SaltyTaro :There are 25 users and 13816 invisible on 17 servers
+<< :nucleus.oftc.net 252 SaltyTaro 20 :IRC Operators online
+<< :nucleus.oftc.net 254 SaltyTaro 3913 :channels formed
+<< :nucleus.oftc.net 255 SaltyTaro :I have 178 clients and 1 servers
+<< :nucleus.oftc.net 265 SaltyTaro :Current local users: 178  Max: 189
+<< :nucleus.oftc.net 266 SaltyTaro :Current global users: 13841  Max: 16290
+<< :nucleus.oftc.net 250 SaltyTaro :Highest connection count: 190 (189 clients) (15124 connections received)
+<< :nucleus.oftc.net 375 SaltyTaro :- nucleus.oftc.net Message of the Day - 
+<< :nucleus.oftc.net 372 SaltyTaro :-   O
+<< :nucleus.oftc.net 372 SaltyTaro :-    \   The Open and Free
+<< :nucleus.oftc.net 372 SaltyTaro :-     O  Technology Community
+<< :nucleus.oftc.net 372 SaltyTaro :-    /|  https://www.oftc.net
+<< :nucleus.oftc.net 372 SaltyTaro :- O-O O
+<< :nucleus.oftc.net 372 SaltyTaro :- 
+<< :nucleus.oftc.net 372 SaltyTaro :- Welcome to the OFTC IRC Network.
+<< :nucleus.oftc.net 372 SaltyTaro :- 
+<< :nucleus.oftc.net 372 SaltyTaro :- The Open and Free Technology Community was founded at the
+<< :nucleus.oftc.net 372 SaltyTaro :- end of 2001 by a group of experienced members of the Open
+<< :nucleus.oftc.net 372 SaltyTaro :- Source and Free Software communities; it is aimed at
+<< :nucleus.oftc.net 372 SaltyTaro :- providing these communities with better communication,
+<< :nucleus.oftc.net 372 SaltyTaro :- development, and support infrastructure. Our goal is to
+<< :nucleus.oftc.net 372 SaltyTaro :- provide stable services to members of the community in any
+<< :nucleus.oftc.net 372 SaltyTaro :- part of the world, while listening closely to their needs
+<< :nucleus.oftc.net 372 SaltyTaro :- and desires.
+<< :nucleus.oftc.net 372 SaltyTaro :- 
+<< :nucleus.oftc.net 372 SaltyTaro :- We are not a general purpose chat platform, but a topical
+<< :nucleus.oftc.net 372 SaltyTaro :- network intent on providing the open source and free
+<< :nucleus.oftc.net 372 SaltyTaro :- software communities a means to cooperate and communicate.
+<< :nucleus.oftc.net 372 SaltyTaro :- As such, illegal and off-topic activity, such as warez
+<< :nucleus.oftc.net 372 SaltyTaro :- trading, will result in being barred from access.
+<< :nucleus.oftc.net 372 SaltyTaro :- 
+<< :nucleus.oftc.net 372 SaltyTaro :- OFTC honors your privacy. To operate the network, we store
+<< :nucleus.oftc.net 372 SaltyTaro :- and process information about IRC connections, nicknames,
+<< :nucleus.oftc.net 372 SaltyTaro :- and channels. Our Privacy Policy explains what we do with
+<< :nucleus.oftc.net 372 SaltyTaro :- that data, and what your rights are. By connecting, you
+<< :nucleus.oftc.net 372 SaltyTaro :- accept these terms: https://www.oftc.net/Privacy_Policy/
+<< :nucleus.oftc.net 372 SaltyTaro :- 
+<< :nucleus.oftc.net 372 SaltyTaro :- If you require assistance with using the OFTC IRC network,
+<< :nucleus.oftc.net 372 SaltyTaro :- stop by in channel #oftc, or email support@oftc.net with
+<< :nucleus.oftc.net 372 SaltyTaro :- details. For help with non-IRC questions please refer to
+<< :nucleus.oftc.net 372 SaltyTaro :- the respective channels and project homepages.
+<< :nucleus.oftc.net 372 SaltyTaro :- 
+<< :nucleus.oftc.net 372 SaltyTaro :- Thanks and enjoy your stay! The OFTC team.
+<< :nucleus.oftc.net 376 SaltyTaro :End of /MOTD command.
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 MODE SaltyTaro :+i
+<< :CTCPServ!services@services.oftc.net PRIVMSG SaltyTaro :VERSION
+>> VERSION
+<< :nucleus.oftc.net 351 SaltyTaro hybrid-7.2.2+oftc1.7.3(oftc-hybrid-1.7.3-70-g36f04316). nucleus.oftc.net :egIqKMZ6 TS6ow
+<< :nucleus.oftc.net 005 SaltyTaro CALLERID CASEMAPPING=rfc1459 DEAF=D KICKLEN=160 MODES=4 NICKLEN=30 PREFIX=(ov)@+ STATUSMSG=@+ TOPICLEN=391 NETWORK=OFTC MAXLIST=beI:100 MAXTARGETS=1 CHANTYPES=# :are supported by this server
+<< :nucleus.oftc.net 005 SaltyTaro CHANLIMIT=#:250 CHANNELLEN=50 CHANMODES=eIqb,k,l,cimnpstzMRS KNOCK AWAYLEN=160 ELIST=CMNTU SAFELIST EXCEPTS=e INVEX=I :are supported by this server
+>> TIME
+<< :nucleus.oftc.net 391 SaltyTaro nucleus.oftc.net :Sunday December 6 2026 -- 01:47:29 +00:00
+>> ADMIN
+<< :nucleus.oftc.net 256 SaltyTaro :Administrative info about nucleus.oftc.net
+<< :nucleus.oftc.net 257 SaltyTaro :OFTC Infrastructure
+<< :nucleus.oftc.net 258 SaltyTaro :Infrastructure Administration
+<< :nucleus.oftc.net 259 SaltyTaro :<infrastructure@oftc.net>
+>> LUSERS
+<< :nucleus.oftc.net 251 SaltyTaro :There are 25 users and 13816 invisible on 17 servers
+<< :nucleus.oftc.net 252 SaltyTaro 20 :IRC Operators online
+<< :nucleus.oftc.net 254 SaltyTaro 3913 :channels formed
+<< :nucleus.oftc.net 255 SaltyTaro :I have 178 clients and 1 servers
+<< :nucleus.oftc.net 265 SaltyTaro :Current local users: 178  Max: 189
+<< :nucleus.oftc.net 266 SaltyTaro :Current global users: 13841  Max: 16290
+<< :nucleus.oftc.net 250 SaltyTaro :Highest connection count: 190 (189 clients) (15124 connections received)
+>> LINKS
+<< :nucleus.oftc.net 364 SaltyTaro nucleus.oftc.net nucleus.oftc.net :0 Brisbane, Australia
+<< :nucleus.oftc.net 364 SaltyTaro graviton.oftc.net nucleus.oftc.net :1 Vancouver, BC, Canada
+<< :nucleus.oftc.net 364 SaltyTaro larich.oftc.net nucleus.oftc.net :1 Corvallis, OR, USA
+<< :nucleus.oftc.net 364 SaltyTaro charm.oftc.net nucleus.oftc.net :1 Fremont, CA, USA
+<< :nucleus.oftc.net 364 SaltyTaro charon.oftc.net nucleus.oftc.net :1 London, United Kingdom
+<< :nucleus.oftc.net 364 SaltyTaro services.oftc.net nucleus.oftc.net :1 OFTC IRC services
+<< :nucleus.oftc.net 364 SaltyTaro liquid.oftc.net nucleus.oftc.net :1 Stockholm, Sweden
+<< :nucleus.oftc.net 364 SaltyTaro helix.oftc.net nucleus.oftc.net :1 Umeå, Sweden
+<< :nucleus.oftc.net 364 SaltyTaro kinetic.oftc.net nucleus.oftc.net :1 London, United Kingdom
+<< :nucleus.oftc.net 364 SaltyTaro coulomb.oftc.net nucleus.oftc.net :1 London, United Kingdom
+<< :nucleus.oftc.net 364 SaltyTaro reticulum.oftc.net nucleus.oftc.net :1 Berlin, Germany
+<< :nucleus.oftc.net 364 SaltyTaro reflection.oftc.net nucleus.oftc.net :1 Montréal, Quebec, Canada
+<< :nucleus.oftc.net 364 SaltyTaro quantum.oftc.net nucleus.oftc.net :1 Vancouver, Canada
+<< :nucleus.oftc.net 364 SaltyTaro resistance.oftc.net nucleus.oftc.net :1 Dallas, TX, USA
+<< :nucleus.oftc.net 364 SaltyTaro weber.oftc.net nucleus.oftc.net :1 Newark, NJ, USA
+<< :nucleus.oftc.net 364 SaltyTaro synthon.oftc.net nucleus.oftc.net :1 MA, USA
+<< :nucleus.oftc.net 364 SaltyTaro singleton.oftc.net nucleus.oftc.net :1 Singapore
+<< :nucleus.oftc.net 365 SaltyTaro * :End of /LINKS list.
+>> HELP
+<< :nucleus.oftc.net 704 SaltyTaro index :Help topics available to users:
+<< :nucleus.oftc.net 705 SaltyTaro index :
+<< :nucleus.oftc.net 705 SaltyTaro index :ACCEPT          ADMIN           AWAY            CHALLENGE
+<< :nucleus.oftc.net 705 SaltyTaro index :CMODE           ERROR           HELP            INFO
+<< :nucleus.oftc.net 705 SaltyTaro index :INVITE          ISON            JOIN            KICK
+<< :nucleus.oftc.net 705 SaltyTaro index :KNOCK           LINKS           LIST            LUSERS
+<< :nucleus.oftc.net 705 SaltyTaro index :MAP             MOTD            NAMES           NICK
+<< :nucleus.oftc.net 705 SaltyTaro index :NOTICE          OPER            PART            PASS
+<< :nucleus.oftc.net 705 SaltyTaro index :PING            PONG            PRIVMSG         QUIT
+<< :nucleus.oftc.net 705 SaltyTaro index :STATS           TIME            TOPIC           UMODE
+<< :nucleus.oftc.net 705 SaltyTaro index :USER            USERHOST        USERS           VERSION
+<< :nucleus.oftc.net 705 SaltyTaro index :WHO             WHOIS           WHOWAS
+<< :nucleus.oftc.net 705 SaltyTaro index :
+<< :nucleus.oftc.net 706 SaltyTaro index :End of /HELP.
+>> WHOIS SaltyTaro
+<< :nucleus.oftc.net 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :nucleus.oftc.net 312 SaltyTaro SaltyTaro nucleus.oftc.net :Brisbane, Australia
+<< :nucleus.oftc.net 338 SaltyTaro SaltyTaro 203.0.113.9 :actually using host
+<< :nucleus.oftc.net 275 SaltyTaro SaltyTaro :is connected via SSL (secure link)
+<< :nucleus.oftc.net 317 SaltyTaro SaltyTaro 14 1796521643 :seconds idle, signon time
+<< :nucleus.oftc.net 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS SaltyTaro SaltyTaro
+<< :nucleus.oftc.net 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :nucleus.oftc.net 312 SaltyTaro SaltyTaro nucleus.oftc.net :Brisbane, Australia
+<< :nucleus.oftc.net 338 SaltyTaro SaltyTaro 203.0.113.9 :actually using host
+<< :nucleus.oftc.net 275 SaltyTaro SaltyTaro :is connected via SSL (secure link)
+<< :nucleus.oftc.net 317 SaltyTaro SaltyTaro 15 1796521643 :seconds idle, signon time
+<< :nucleus.oftc.net 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS NickServ
+<< :nucleus.oftc.net 311 SaltyTaro NickServ services services.oftc.net * :NickServ
+<< :nucleus.oftc.net 312 SaltyTaro NickServ services.oftc.net :OFTC IRC services
+<< :nucleus.oftc.net 309 SaltyTaro NickServ :is a Network Service
+<< :nucleus.oftc.net 338 SaltyTaro NickServ 255.255.255.255 :actually using host
+<< :nucleus.oftc.net 318 SaltyTaro NickServ :End of /WHOIS list.
+>> WHOIS saltytaro-nobody
+<< :nucleus.oftc.net 401 SaltyTaro saltytaro-nobody :No such nick/channel
+<< :nucleus.oftc.net 318 SaltyTaro saltytaro-nobody :End of /WHOIS list.
+>> WHOWAS saltytaro-nobody
+<< :nucleus.oftc.net 406 SaltyTaro saltytaro-nobody :There was no such nickname
+<< :nucleus.oftc.net 369 SaltyTaro saltytaro-nobody :End of WHOWAS
+>> WHO SaltyTaro
+<< :nucleus.oftc.net 352 SaltyTaro * ~SaltyTaro 203.0.113.9 nucleus.oftc.net SaltyTaro H :0 Salty IRC Client
+<< :nucleus.oftc.net 315 SaltyTaro SaltyTaro :End of /WHO list.
+>> USERHOST SaltyTaro
+<< :nucleus.oftc.net 302 SaltyTaro :SaltyTaro=+~SaltyTaro@203.0.113.9 
+>> ISON SaltyTaro NickServ saltytaro-nobody
+<< :nucleus.oftc.net 303 SaltyTaro :SaltyTaro NickServ 
+>> MODE SaltyTaro
+<< :nucleus.oftc.net 221 SaltyTaro +i
+>> AWAY :back soon
+<< :nucleus.oftc.net 306 SaltyTaro :You have been marked as being away
+>> AWAY
+<< :nucleus.oftc.net 305 SaltyTaro :You are no longer marked as being away
+>> JOIN #saltytaro-test
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 JOIN :#saltytaro-test
+<< :nucleus.oftc.net MODE #saltytaro-test +nt
+<< :nucleus.oftc.net 353 SaltyTaro = #saltytaro-test :@SaltyTaro
+<< :nucleus.oftc.net 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> MODE #saltytaro-test
+<< :nucleus.oftc.net 324 SaltyTaro #saltytaro-test +nt 
+<< :nucleus.oftc.net 329 SaltyTaro #saltytaro-test 1796521673
+>> MODE #saltytaro-test +b
+<< :nucleus.oftc.net 368 SaltyTaro #saltytaro-test :End of Channel Ban List
+>> TOPIC #saltytaro-test :Testing a home-made IRC client
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 TOPIC #saltytaro-test :Testing a home-made IRC client
+>> TOPIC #saltytaro-test
+<< :nucleus.oftc.net 332 SaltyTaro #saltytaro-test :Testing a home-made IRC client
+<< :nucleus.oftc.net 333 SaltyTaro #saltytaro-test SaltyTaro!~SaltyTaro@203.0.113.9 1796521678
+>> NAMES #saltytaro-test
+<< :nucleus.oftc.net 353 SaltyTaro = #saltytaro-test :@SaltyTaro
+<< :nucleus.oftc.net 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> WHO #saltytaro-test
+<< :nucleus.oftc.net 352 SaltyTaro #saltytaro-test ~SaltyTaro 203.0.113.9 nucleus.oftc.net SaltyTaro H@ :0 Salty IRC Client
+<< :nucleus.oftc.net 315 SaltyTaro #saltytaro-test :End of /WHO list.
+>> LIST #saltytaro-test
+<< :nucleus.oftc.net 321 SaltyTaro Channel :Users  Name
+<< :nucleus.oftc.net 322 SaltyTaro #saltytaro-test 1 :Testing a home-made IRC client
+<< :nucleus.oftc.net 323 SaltyTaro :End of /LIST
+>> PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+>> PRIVMSG #saltytaro-test :ACTION waves
+>> NOTICE #saltytaro-test :a notice to the channel
+>> PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line 
+>> @+typing=active TAGMSG #saltytaro-test
+<< :nucleus.oftc.net 421 SaltyTaro @+typing=active :Unknown command
+>> PRIVMSG SaltyTaro :talking to myself
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :talking to myself
+>> NOTICE SaltyTaro :a notice to myself
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 NOTICE SaltyTaro :a notice to myself
+>> PRIVMSG SaltyTaro :VERSION
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :VERSION
+>> PART #saltytaro-test :done testing
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PART #saltytaro-test
+>> JOIN
+<< :nucleus.oftc.net 461 SaltyTaro JOIN :Not enough parameters
+>> JOIN saltytaro-test
+<< :nucleus.oftc.net 479 SaltyTaro saltytaro-test :Illegal channel name
+>> PART #saltytaro-nowhere
+<< :nucleus.oftc.net 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> TOPIC #saltytaro-nowhere
+<< :nucleus.oftc.net 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> PRIVMSG saltytaro-nobody :hi
+<< :nucleus.oftc.net 401 SaltyTaro saltytaro-nobody :No such nick/channel
+>> PRIVMSG
+<< :nucleus.oftc.net 461 SaltyTaro PRIVMSG :Not enough parameters
+>> PRIVMSG SaltyTaro
+<< :nucleus.oftc.net 412 SaltyTaro :No text to send
+>> NICK
+<< :nucleus.oftc.net 461 SaltyTaro NICK :Not enough parameters
+>> NICK #bad
+<< :nucleus.oftc.net 432 SaltyTaro #bad :Erroneous Nickname
+>> NICK NickServ
+<< :nucleus.oftc.net 432 SaltyTaro NickServ :Erroneous Nickname
+>> MODE NickServ
+<< :nucleus.oftc.net 502 SaltyTaro :Can't change mode for other users
+>> SALTYTARO
+<< :nucleus.oftc.net 421 SaltyTaro SALTYTARO :Unknown command
+>> USER SaltyTaro 0 * :again
+<< :nucleus.oftc.net 462 SaltyTaro :You may not reregister
+>> CAP LIST
+<< :nucleus.oftc.net CAP SaltyTaro LIST :multi-prefix
+>> PING :salty-1234
+<< :nucleus.oftc.net PONG nucleus.oftc.net :salty-1234
+>> QUIT :Goodbye
+<< ERROR :Closing Link: 203.0.113.9 ()

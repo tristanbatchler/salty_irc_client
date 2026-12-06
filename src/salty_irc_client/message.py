@@ -35,16 +35,30 @@ class IrcTagKey(TextCodec):
     vendor: str | None = None
 
     _PREFIX: ClassVar[str] = "+"
+    _FORBIDDEN_CHARS: ClassVar[set[str]] = {"\0", "\r", "\n", " ", ";", "="}
 
     def __post_init__(self):
-        if not re.fullmatch(r"[a-z0-9-]+", self.identifier, re.IGNORECASE | re.ASCII):
+        if any(char in self._FORBIDDEN_CHARS for char in self.identifier):
             raise ValueError(
-                "tag key name must be one or more ASCII letters, digits or hyphens"
+                "tag key name must not contain NUL, CR, LF, space, ';' or '='"
             )
+
+        if "/" in self.identifier:
+            raise ValueError("tag key name must not contain '/'")
+
+        if self.vendor is not None and any(
+            char in self._FORBIDDEN_CHARS for char in self.vendor
+        ):
+            raise ValueError(
+                "tag vendor must not contain NUL, CR, LF, space, ';' or '='"
+            )
+
+        if not self.include_prefix and self.encode().startswith(self._PREFIX):
+            raise ValueError("tag key can only start with '+' if include_prefix is set")
 
     @override
     def encode(self) -> str:
-        return f"{self._PREFIX * self.include_prefix}{self.vendor + '/' if self.vendor else ''}{self.identifier}"
+        return f"{self._PREFIX * self.include_prefix}{self.vendor + '/' if self.vendor is not None else ''}{self.identifier}"
 
     @override
     @classmethod
@@ -109,7 +123,7 @@ class IrcTag(TextCodec):
 
     @override
     def encode(self) -> str:
-        if not self.value:
+        if self.value is None:
             return f"{self.key}"
 
         return f"{self.key}={self._escaped_value}"
@@ -154,17 +168,19 @@ class IrcTags(TextCodec):
 class IrcCommand(TextCodec):
     """```
     command         ::=  letter* / 3digit
-    ```"""
+    ```
+    "The command must either be a valid IRC command or a numeric", so it
+    can't be empty."""
 
     command: str
     _COMMAND_REGEX: ClassVar[Pattern[str]] = re.compile(
-        r"(?:[A-Za-z]*|[0-9]{3})", re.ASCII
+        r"(?:[A-Za-z]+|[0-9]{3})", re.ASCII
     )
 
     def __post_init__(self):
         if not re.fullmatch(self._COMMAND_REGEX, self.command):
             raise ValueError(
-                "command must be a sequence of letters, or a 3-digit numeric code"
+                "command must be one or more letters, or a 3-digit numeric code"
             )
 
     @override
@@ -278,6 +294,7 @@ class IrcSource(TextCodec):
     host: str | None = None
 
     _FORBIDDEN_USER_CHARS: ClassVar[set[str]] = {"\0", "\r", "\n", " "}
+    _FORBIDDEN_SERVER_CHARS: ClassVar[set[str]] = {"!", "@"} | _FORBIDDEN_USER_CHARS
     _FORBIDDEN_NICK_CHARS: ClassVar[set[str]] = {
         " ",
         ",",
@@ -301,10 +318,7 @@ class IrcSource(TextCodec):
         if not (has_server ^ has_nick):
             raise ValueError("source must have either a server or a nick, not both")
 
-        has_user_and_or_host_info = self.user not in (None, "") or self.host not in (
-            None,
-            "",
-        )
+        has_user_and_or_host_info = self.user is not None or self.host is not None
         if not has_nick and has_user_and_or_host_info:
             raise ValueError("source can only have a user or host if it has a nick")
 
@@ -328,8 +342,19 @@ class IrcSource(TextCodec):
                     "nick must not start with a channel type or membership prefix"
                 )
 
+        if self.server and any(
+            char in self._FORBIDDEN_SERVER_CHARS for char in self.server
+        ):
+            raise ValueError("server must not contain NUL, CR, LF, space, '!' or '@'")
+
         if self.user and any(char in self._FORBIDDEN_USER_CHARS for char in self.user):
             raise ValueError("user must not contain NUL, CR, LF or space")
+
+        if self.user and "@" in self.user:
+            raise ValueError("user must not contain '@'")
+
+        if self.host and any(char in self._FORBIDDEN_USER_CHARS for char in self.host):
+            raise ValueError("host must not contain NUL, CR, LF or space")
 
     @override
     def encode(self) -> str:
@@ -339,8 +364,8 @@ class IrcSource(TextCodec):
         assert self.nick is not None, "source does not contain either server or nick"
         return (
             (f"{self.nick}")
-            + (f"!{self.user}" if self.user else "")
-            + (f"@{self.host}" if self.host else "")
+            + (f"!{self.user}" if self.user is not None else "")
+            + (f"@{self.host}" if self.host is not None else "")
         )
 
     @override
@@ -410,6 +435,8 @@ class IrcMessage(TextCodec):
         return cls(
             command=IrcCommand.decode(encoded_command),
             parameters=IrcParameters.decode(encoded_params),
-            source=IrcSource.decode(encoded_source) if encoded_source else None,
-            tags=IrcTags.decode(encoded_tags) if encoded_tags else None,
+            source=IrcSource.decode(encoded_source)
+            if encoded_source is not None
+            else None,
+            tags=IrcTags.decode(encoded_tags) if encoded_tags is not None else None,
         )

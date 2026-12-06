@@ -1,0 +1,219 @@
+>> CAP LS 302
+>> NICK SaltyTaro
+>> USER SaltyTaro 0 * :Salty IRC Client
+<< :zoidberg.hackint.org NOTICE * :*** Checking Ident
+<< :zoidberg.hackint.org NOTICE * :*** Looking up your hostname...
+<< :zoidberg.hackint.org NOTICE * :*** Found your hostname: 203.0.113.9
+<< :zoidberg.hackint.org NOTICE * :*** No Ident response
+<< :zoidberg.hackint.org CAP * LS :account-notify away-notify batch chghost extended-join multi-prefix sasl=PLAIN,AUTHCOOKIE,EXTERNAL,ECDSA-NIST256P-CHALLENGE tls userhost-in-names account-tag cap-notify echo-message labeled-response message-tags no-implicit-names server-time
+>> CAP REQ :account-notify account-tag away-notify batch cap-notify chghost echo-message extended-join labeled-response message-tags multi-prefix server-time userhost-in-names
+<< PING :19A578F1
+>> PONG :19A578F1
+<< :zoidberg.hackint.org CAP SaltyTaro ACK :account-notify account-tag away-notify batch cap-notify chghost echo-message extended-join labeled-response message-tags multi-prefix server-time userhost-in-names
+>> CAP END
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 001 SaltyTaro :Welcome to the hackint Internet Relay Chat Network SaltyTaro
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 002 SaltyTaro :Your host is zoidberg.hackint.org[0.0.0.0/6697], running version solanum-1.0-dev
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 003 SaltyTaro :This server was created Sun Oct 18 2026 at 14:27:07 UTC
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 004 SaltyTaro zoidberg.hackint.org solanum-1.0-dev DGMQRSZagioswxz CFILPQbcefgijklmnopqrstvz bkloveqjfI
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 005 SaltyTaro ETRACE KNOCK SAFELIST ELIST=CMNTU MONITOR=100 FNC WHOX CALLERID=g ACCOUNTEXTBAN=a CHANTYPES=# EXCEPTS INVEX :are supported by this server
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 005 SaltyTaro CHANMODES=eIbq,k,flj,CFLPQcgimnprstz CHANLIMIT=#:256 PREFIX=(ov)@+ MAXLIST=bqeI:100 MODES=4 NETWORK=hackint STATUSMSG=@+ CASEMAPPING=rfc1459 NICKLEN=31 MAXNICKLEN=31 CHANNELLEN=50 TOPICLEN=390 :are supported by this server
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 005 SaltyTaro DEAF=D TARGMAX=NAMES:1,LIST:1,KICK:1,WHOIS:1,PRIVMSG:4,NOTICE:4,ACCEPT:,MONITOR: EXTBAN=$,acjorx CLIENTTAGDENY=*,-typing,-reply,-channel-context :are supported by this server
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 251 SaltyTaro :There are 7 users and 5320 invisible on 9 servers
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 252 SaltyTaro 7 :IRC Operators online
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 254 SaltyTaro 1974 :channels formed
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 255 SaltyTaro :I have 1101 clients and 1 servers
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 265 SaltyTaro 1101 1884 :Current local users 1101, max 1884
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 266 SaltyTaro 5327 5694 :Current global users 5327, max 5694
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 250 SaltyTaro :Highest connection count: 1885 (1884 clients) (23830 connections received)
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 375 SaltyTaro :- zoidberg.hackint.org Message of the Day - 
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :-                   __               __
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :-                  / /_  ____ ______/ /__
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :-                 / __ \/ __ `/ ___/ //_/
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :-                / / / / /_/ / /__/ ,<           __
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :-               /_/ /_/\__,_/\___/_/|_| (*)___  / /_
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :-                                      / / __ \/ __/
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :-                                     / / / / / /_
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :-              https://hackint.org   /_/_/ /_/\__/
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :-              https://hackint.eu
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- ======================================================================
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :-  
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- Welcome to the European part of the hackint IRC Network! Hackint is a
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- communications  network  for  the  hacker community of the world.
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- This is the other half the world making a connection between friends
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- and like-minded people all over the world. You are in Helsinki, Finland.
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- This Server is run by major.
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :-  
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- Please check out our website, https://hackint.org, for up to date
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- information about hackint. Highly recommended reading is our FAQ,
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- which can be found at https://www.hackint.org/faq.html
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- For IRC related support, visit #hackint.
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :-  
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- We would like to remind you that unauthorized public logging of
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- channels on this network is prohibited.  Public channel logging should
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- only take place where the channel owner(s) have requested this and all
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- users of the channel are made aware of it.
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :-  
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- hackint runs an open proxy scanner. Your use of the network indicates
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- your acceptance of this policy.
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :-  
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- This server, its staff and the people hosting it are not responsible
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- for the content that passes through this server.
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :-  
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 372 SaltyTaro :- Thank you for using hackint!
+<< @time=2026-12-06T01:47:13.818Z :zoidberg.hackint.org 376 SaltyTaro :End of /MOTD command.
+<< @time=2026-12-06T01:47:13.818Z :SaltyTaro MODE SaltyTaro :+Zi
+>> VERSION
+<< @time=2026-12-06T01:47:19.111Z :zoidberg.hackint.org 351 SaltyTaro solanum-1.0-dev(20261018-78682874). zoidberg.hackint.org :eIKMpS6 TS6ow
+<< @time=2026-12-06T01:47:19.111Z :zoidberg.hackint.org 005 SaltyTaro ETRACE KNOCK SAFELIST ELIST=CMNTU MONITOR=100 FNC WHOX CALLERID=g ACCOUNTEXTBAN=a CHANTYPES=# EXCEPTS INVEX :are supported by this server
+<< @time=2026-12-06T01:47:19.111Z :zoidberg.hackint.org 005 SaltyTaro CHANMODES=eIbq,k,flj,CFLPQcgimnprstz CHANLIMIT=#:256 PREFIX=(ov)@+ MAXLIST=bqeI:100 MODES=4 NETWORK=hackint STATUSMSG=@+ CASEMAPPING=rfc1459 NICKLEN=31 MAXNICKLEN=31 CHANNELLEN=50 TOPICLEN=390 :are supported by this server
+<< @time=2026-12-06T01:47:19.111Z :zoidberg.hackint.org 005 SaltyTaro DEAF=D TARGMAX=NAMES:1,LIST:1,KICK:1,WHOIS:1,PRIVMSG:4,NOTICE:4,ACCEPT:,MONITOR: EXTBAN=$,acjorx CLIENTTAGDENY=*,-typing,-reply,-channel-context :are supported by this server
+>> TIME
+<< @time=2026-12-06T01:47:20.611Z :zoidberg.hackint.org 391 SaltyTaro zoidberg.hackint.org :Sunday December 6 2026 -- 01:47:20 +00:00
+>> ADMIN
+<< @time=2026-12-06T01:47:22.111Z :zoidberg.hackint.org 256 SaltyTaro zoidberg.hackint.org :Administrative info
+<< @time=2026-12-06T01:47:22.111Z :zoidberg.hackint.org 257 SaltyTaro :major
+<< @time=2026-12-06T01:47:22.111Z :zoidberg.hackint.org 258 SaltyTaro :Ask in #hackint
+<< @time=2026-12-06T01:47:22.111Z :zoidberg.hackint.org 259 SaltyTaro :staff@hackint.org
+>> LUSERS
+<< @time=2026-12-06T01:47:23.615Z :zoidberg.hackint.org 251 SaltyTaro :There are 7 users and 5320 invisible on 9 servers
+<< @time=2026-12-06T01:47:23.615Z :zoidberg.hackint.org 252 SaltyTaro 7 :IRC Operators online
+<< @time=2026-12-06T01:47:23.615Z :zoidberg.hackint.org 253 SaltyTaro 1 :unknown connection(s)
+<< @time=2026-12-06T01:47:23.615Z :zoidberg.hackint.org 254 SaltyTaro 1974 :channels formed
+<< @time=2026-12-06T01:47:23.615Z :zoidberg.hackint.org 255 SaltyTaro :I have 1101 clients and 1 servers
+<< @time=2026-12-06T01:47:23.615Z :zoidberg.hackint.org 265 SaltyTaro 1101 1884 :Current local users 1101, max 1884
+<< @time=2026-12-06T01:47:23.615Z :zoidberg.hackint.org 266 SaltyTaro 5327 5694 :Current global users 5327, max 5694
+<< @time=2026-12-06T01:47:23.615Z :zoidberg.hackint.org 250 SaltyTaro :Highest connection count: 1885 (1884 clients) (23830 connections received)
+>> LINKS
+<< @time=2026-12-06T01:47:25.123Z :zoidberg.hackint.org 364 SaltyTaro zoidberg.hackint.org zoidberg.hackint.org :0 The HackINT irc network
+<< @time=2026-12-06T01:47:25.123Z :zoidberg.hackint.org 365 SaltyTaro * :End of /LINKS list.
+>> HELP
+<< @time=2026-12-06T01:47:26.619Z :zoidberg.hackint.org 704 SaltyTaro index :Help topics available to users:
+<< @time=2026-12-06T01:47:26.619Z :zoidberg.hackint.org 705 SaltyTaro index : 
+<< @time=2026-12-06T01:47:26.619Z :zoidberg.hackint.org 705 SaltyTaro index :ACCEPT          ADMIN           AWAY            BATCH
+<< @time=2026-12-06T01:47:26.619Z :zoidberg.hackint.org 705 SaltyTaro index :CHALLENGE       CHANTRACE       CMODE           CREDITS
+<< @time=2026-12-06T01:47:26.619Z :zoidberg.hackint.org 705 SaltyTaro index :ERROR           EXTBAN          HELP            INDEX
+<< @time=2026-12-06T01:47:26.619Z :zoidberg.hackint.org 705 SaltyTaro index :INFO            INVITE          ISON            JOIN
+<< @time=2026-12-06T01:47:26.619Z :zoidberg.hackint.org 705 SaltyTaro index :KICK            KNOCK           LINKS           LIST
+<< @time=2026-12-06T01:47:26.619Z :zoidberg.hackint.org 705 SaltyTaro index :LUSERS          MAP             MONITOR         MOTD
+<< @time=2026-12-06T01:47:26.619Z :zoidberg.hackint.org 705 SaltyTaro index :NAMES           NICK            NOTICE          OPER
+<< @time=2026-12-06T01:47:26.619Z :zoidberg.hackint.org 705 SaltyTaro index :PART            PASS            PING            PONG
+<< @time=2026-12-06T01:47:26.619Z :zoidberg.hackint.org 705 SaltyTaro index :PRIVMSG         QUIT            STATS           TAGMSG
+<< @time=2026-12-06T01:47:26.619Z :zoidberg.hackint.org 705 SaltyTaro index :TIME            TOPIC           TRACE           UMODE
+<< @time=2026-12-06T01:47:26.619Z :zoidberg.hackint.org 705 SaltyTaro index :USER            USERHOST        USERS           VERSION
+<< @time=2026-12-06T01:47:26.619Z :zoidberg.hackint.org 705 SaltyTaro index :WHO             WHOIS           WHOWAS
+<< @time=2026-12-06T01:47:26.619Z :zoidberg.hackint.org 706 SaltyTaro index :End of /HELP.
+>> WHOIS SaltyTaro
+<< @time=2026-12-06T01:47:28.119Z :zoidberg.hackint.org 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< @time=2026-12-06T01:47:28.119Z :zoidberg.hackint.org 312 SaltyTaro SaltyTaro zoidberg.hackint.org :The HackINT irc network
+<< @time=2026-12-06T01:47:28.119Z :zoidberg.hackint.org 671 SaltyTaro SaltyTaro :is using a secure connection [TLSv1.3, TLS_AES_256_GCM_SHA384]
+<< @time=2026-12-06T01:47:28.119Z :zoidberg.hackint.org 317 SaltyTaro SaltyTaro 15 1796521633 :seconds idle, signon time
+<< @time=2026-12-06T01:47:28.119Z :zoidberg.hackint.org 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS SaltyTaro SaltyTaro
+<< @time=2026-12-06T01:47:29.623Z :zoidberg.hackint.org 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< @time=2026-12-06T01:47:29.623Z :zoidberg.hackint.org 312 SaltyTaro SaltyTaro zoidberg.hackint.org :The HackINT irc network
+<< @time=2026-12-06T01:47:29.623Z :zoidberg.hackint.org 671 SaltyTaro SaltyTaro :is using a secure connection [TLSv1.3, TLS_AES_256_GCM_SHA384]
+<< @time=2026-12-06T01:47:29.623Z :zoidberg.hackint.org 317 SaltyTaro SaltyTaro 16 1796521633 :seconds idle, signon time
+<< @time=2026-12-06T01:47:29.623Z :zoidberg.hackint.org 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS NickServ
+<< @time=2026-12-06T01:47:31.123Z :zoidberg.hackint.org 311 SaltyTaro NickServ NickServ services.hackint.org * :Nickname Services
+<< @time=2026-12-06T01:47:31.123Z :zoidberg.hackint.org 312 SaltyTaro NickServ services.hackint.org :Atheme IRC Services
+<< @time=2026-12-06T01:47:31.123Z :zoidberg.hackint.org 313 SaltyTaro NickServ :is a Network Service
+<< @time=2026-12-06T01:47:31.123Z :zoidberg.hackint.org 318 SaltyTaro NickServ :End of /WHOIS list.
+>> WHOIS saltytaro-nobody
+<< @time=2026-12-06T01:47:32.623Z :zoidberg.hackint.org 401 SaltyTaro saltytaro-nobody :No such nick/channel
+<< @time=2026-12-06T01:47:32.623Z :zoidberg.hackint.org 318 SaltyTaro saltytaro-nobody :End of /WHOIS list.
+>> WHOWAS saltytaro-nobody
+<< @time=2026-12-06T01:47:34.127Z :zoidberg.hackint.org 406 SaltyTaro saltytaro-nobody :There was no such nickname
+<< @time=2026-12-06T01:47:34.127Z :zoidberg.hackint.org 369 SaltyTaro saltytaro-nobody :End of WHOWAS
+>> WHO SaltyTaro
+<< @time=2026-12-06T01:47:35.627Z :zoidberg.hackint.org 352 SaltyTaro * ~SaltyTaro 203.0.113.9 zoidberg.hackint.org SaltyTaro H :0 Salty IRC Client
+<< @time=2026-12-06T01:47:35.627Z :zoidberg.hackint.org 315 SaltyTaro SaltyTaro :End of /WHO list.
+>> USERHOST SaltyTaro
+<< @time=2026-12-06T01:47:37.131Z :zoidberg.hackint.org 302 SaltyTaro :SaltyTaro=+~SaltyTaro@203.0.113.9 
+>> ISON SaltyTaro NickServ saltytaro-nobody
+<< @time=2026-12-06T01:47:38.631Z :zoidberg.hackint.org 303 SaltyTaro :SaltyTaro NickServ 
+>> MODE SaltyTaro
+<< @time=2026-12-06T01:47:40.135Z :zoidberg.hackint.org 221 SaltyTaro +Zi
+>> AWAY :back soon
+<< @time=2026-12-06T01:47:41.635Z :zoidberg.hackint.org 306 SaltyTaro :You have been marked as being away
+>> AWAY
+<< @time=2026-12-06T01:47:43.135Z :zoidberg.hackint.org 305 SaltyTaro :You are no longer marked as being away
+>> JOIN #saltytaro-test
+<< @time=2026-12-06T01:47:44.639Z :SaltyTaro!~SaltyTaro@203.0.113.9 JOIN #saltytaro-test * :Salty IRC Client
+<< @time=2026-12-06T01:47:44.639Z :zoidberg.hackint.org MODE #saltytaro-test +nst
+<< @time=2026-12-06T01:47:44.639Z :zoidberg.hackint.org 353 SaltyTaro @ #saltytaro-test :@SaltyTaro!~SaltyTaro@203.0.113.9
+<< @time=2026-12-06T01:47:44.639Z :zoidberg.hackint.org 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> MODE #saltytaro-test
+<< @time=2026-12-06T01:47:46.139Z :zoidberg.hackint.org 324 SaltyTaro #saltytaro-test +nst
+<< @time=2026-12-06T01:47:46.139Z :zoidberg.hackint.org 329 SaltyTaro #saltytaro-test 1796521664
+>> MODE #saltytaro-test +b
+<< @time=2026-12-06T01:47:47.643Z :zoidberg.hackint.org 368 SaltyTaro #saltytaro-test :End of Channel Ban List
+>> TOPIC #saltytaro-test :Testing a home-made IRC client
+<< @time=2026-12-06T01:47:49.143Z :SaltyTaro!~SaltyTaro@203.0.113.9 TOPIC #saltytaro-test :Testing a home-made IRC client
+>> TOPIC #saltytaro-test
+<< @time=2026-12-06T01:47:50.647Z :zoidberg.hackint.org 332 SaltyTaro #saltytaro-test :Testing a home-made IRC client
+<< @time=2026-12-06T01:47:50.647Z :zoidberg.hackint.org 333 SaltyTaro #saltytaro-test SaltyTaro!~SaltyTaro@203.0.113.9 1796521669
+>> NAMES #saltytaro-test
+<< @time=2026-12-06T01:47:52.147Z :zoidberg.hackint.org 353 SaltyTaro @ #saltytaro-test :@SaltyTaro!~SaltyTaro@203.0.113.9
+<< @time=2026-12-06T01:47:52.147Z :zoidberg.hackint.org 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> WHO #saltytaro-test
+<< @time=2026-12-06T01:47:53.651Z :zoidberg.hackint.org 352 SaltyTaro #saltytaro-test ~SaltyTaro 203.0.113.9 zoidberg.hackint.org SaltyTaro H@ :0 Salty IRC Client
+<< @time=2026-12-06T01:47:53.651Z :zoidberg.hackint.org 315 SaltyTaro #saltytaro-test :End of /WHO list.
+>> LIST #saltytaro-test
+<< @time=2026-12-06T01:47:55.151Z :zoidberg.hackint.org 321 SaltyTaro Channel :Users  Name
+<< @time=2026-12-06T01:47:55.151Z :zoidberg.hackint.org 322 SaltyTaro #saltytaro-test 1 :Testing a home-made IRC client
+<< @time=2026-12-06T01:47:55.151Z :zoidberg.hackint.org 323 SaltyTaro :End of /LIST
+>> PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+<< @msgid=117965216766550130027b9AAFZEVI3NhbHR5dGFyby10ZXN0;time=2026-12-06T01:47:56.655Z :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+>> PRIVMSG #saltytaro-test :ACTION waves
+<< @msgid=117965216781550186927b9AAFZEVI3NhbHR5dGFyby10ZXN0;time=2026-12-06T01:47:58.155Z :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG #saltytaro-test :ACTION waves
+>> NOTICE #saltytaro-test :a notice to the channel
+<< @msgid=117965216796630043847b9AAFZEVI3NhbHR5dGFyby10ZXN0;time=2026-12-06T01:47:59.663Z :SaltyTaro!~SaltyTaro@203.0.113.9 NOTICE #saltytaro-test :a notice to the channel
+>> PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line 
+<< @msgid=117965216811620111207b9AAFZEVI3NhbHR5dGFyby10ZXN0;time=2026-12-06T01:48:01.162Z :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line lon
+>> @+typing=active TAGMSG #saltytaro-test
+<< @msgid=117965216826670155907b9AAFZEVI3NhbHR5dGFyby10ZXN0;time=2026-12-06T01:48:02.667Z;+typing=active :SaltyTaro!~SaltyTaro@203.0.113.9 TAGMSG #saltytaro-test
+>> PRIVMSG SaltyTaro :talking to myself
+<< @msgid=117965216841630002297b9AAFZEV;time=2026-12-06T01:48:04.163Z :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :talking to myself
+<< @msgid=117965216841630002297b9AAFZEV;time=2026-12-06T01:48:04.163Z :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :talking to myself
+>> NOTICE SaltyTaro :a notice to myself
+<< @msgid=117965216856670310627b9AAFZEV;time=2026-12-06T01:48:05.667Z :SaltyTaro!~SaltyTaro@203.0.113.9 NOTICE SaltyTaro :a notice to myself
+<< @msgid=117965216856670310627b9AAFZEV;time=2026-12-06T01:48:05.667Z :SaltyTaro!~SaltyTaro@203.0.113.9 NOTICE SaltyTaro :a notice to myself
+>> PRIVMSG SaltyTaro :VERSION
+<< @msgid=117965216871670179447b9AAFZEV;time=2026-12-06T01:48:07.167Z :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :VERSION
+<< @msgid=117965216871670179447b9AAFZEV;time=2026-12-06T01:48:07.167Z :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :VERSION
+>> PART #saltytaro-test :done testing
+<< @time=2026-12-06T01:48:08.667Z :SaltyTaro!~SaltyTaro@203.0.113.9 PART #saltytaro-test :done testing
+>> JOIN
+<< @time=2026-12-06T01:48:10.171Z :zoidberg.hackint.org 461 SaltyTaro JOIN :Not enough parameters
+>> JOIN saltytaro-test
+<< @time=2026-12-06T01:48:11.671Z :zoidberg.hackint.org 403 SaltyTaro saltytaro-test :No such channel
+>> PART #saltytaro-nowhere
+<< @time=2026-12-06T01:48:13.175Z :zoidberg.hackint.org 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> TOPIC #saltytaro-nowhere
+<< @time=2026-12-06T01:48:14.679Z :zoidberg.hackint.org 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> PRIVMSG saltytaro-nobody :hi
+<< @time=2026-12-06T01:48:16.179Z :zoidberg.hackint.org 401 SaltyTaro saltytaro-nobody :No such nick/channel
+>> PRIVMSG
+<< @time=2026-12-06T01:48:17.679Z :zoidberg.hackint.org 411 SaltyTaro :No recipient given (PRIVMSG)
+>> PRIVMSG SaltyTaro
+<< @time=2026-12-06T01:48:19.179Z :zoidberg.hackint.org 412 SaltyTaro :No text to send
+>> NICK
+<< @time=2026-12-06T01:48:20.683Z :zoidberg.hackint.org 431 SaltyTaro :No nickname given
+>> NICK #bad
+<< @time=2026-12-06T01:48:22.183Z :zoidberg.hackint.org 432 SaltyTaro #bad :Erroneous Nickname
+>> NICK NickServ
+<< @time=2026-12-06T01:48:23.687Z :zoidberg.hackint.org 433 SaltyTaro NickServ :Nickname is already in use.
+>> MODE NickServ
+<< @time=2026-12-06T01:48:25.187Z :zoidberg.hackint.org 502 SaltyTaro :Can't change mode for other users
+>> SALTYTARO
+<< @time=2026-12-06T01:48:26.691Z :zoidberg.hackint.org 421 SaltyTaro SALTYTARO :Unknown command
+>> USER SaltyTaro 0 * :again
+<< @time=2026-12-06T01:48:28.191Z :zoidberg.hackint.org 462 SaltyTaro :You are already connected and cannot handshake again
+>> CAP LIST
+<< @time=2026-12-06T01:48:29.695Z :zoidberg.hackint.org CAP SaltyTaro LIST :account-notify away-notify batch chghost extended-join multi-prefix userhost-in-names account-tag cap-notify echo-message labeled-response message-tags server-time
+>> PING :salty-1234
+<< @time=2026-12-06T01:48:31.195Z :zoidberg.hackint.org PONG zoidberg.hackint.org :salty-1234
+>> QUIT :Goodbye
+<< @time=2026-12-06T01:48:32.703Z :SaltyTaro!~SaltyTaro@203.0.113.9 QUIT :Client Quit
+<< @time=2026-12-06T01:48:32.703Z ERROR :Closing Link: 203.0.113.9 (Client Quit)

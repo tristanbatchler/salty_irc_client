@@ -1,0 +1,232 @@
+>> CAP LS 302
+>> NICK SaltyTaro
+>> USER SaltyTaro 0 * :Salty IRC Client
+<< :irc.losslessone.com NOTICE * :*** Looking up your hostname...
+<< :irc.losslessone.com NOTICE * :*** Checking Ident
+<< :irc.losslessone.com NOTICE * :*** Found your hostname
+<< :irc.losslessone.com NOTICE * :*** No Ident response
+<< :irc.losslessone.com CAP * LS :away-notify chghost invite-notify multi-prefix sasl userhost-in-names
+>> CAP END
+<< PING :2409586712
+>> PONG :2409586712
+<< :irc.losslessone.com NOTICE SaltyTaro :*** Connected securely via TLSv1.3 TLS_AES_256_GCM_SHA384-256
+<< :irc.losslessone.com NOTICE SaltyTaro :*** Your host is masked (Rizon-778D5801.v4.dyn.203.0.113.9.au)
+<< :irc.losslessone.com 001 SaltyTaro :Welcome to the Rizon Internet Relay Chat Network SaltyTaro
+<< :irc.losslessone.com 002 SaltyTaro :Your host is irc.losslessone.com, running version plexus-4(hybrid-8.1.20)
+<< :irc.losslessone.com 003 SaltyTaro :This server was created Mar 19 2022 at 21:25:18
+<< :irc.losslessone.com 004 SaltyTaro irc.losslessone.com plexus-4(hybrid-8.1.20) CDGNRSUWagilopqrswxyz BCIMNORSabcehiklmnopqstvz Iabehkloqv
+<< :irc.losslessone.com 005 SaltyTaro CALLERID CASEMAPPING=rfc1459 DEAF=D KICKLEN=180 MODES=4 PREFIX=(qaohv)~&@%+ STATUSMSG=~&@%+ EXCEPTS=e INVEX=I NICKLEN=30 NETWORK=Rizon MAXLIST=beI:250 MAXTARGETS=4 :are supported by this server
+<< :irc.losslessone.com 005 SaltyTaro CHANTYPES=# CHANLIMIT=#:250 CHANNELLEN=50 TOPICLEN=390 CHANMODES=beI,k,l,BCMNORScimnpstz NAMESX UHNAMES KNOCK WATCH=60 AWAYLEN=180 ELIST=CMNTU SAFELIST :are supported by this server
+<< :irc.losslessone.com 251 SaltyTaro :There are 15 users and 9400 invisible on 18 servers
+<< :irc.losslessone.com 252 SaltyTaro 47 :IRC Operators online
+<< :irc.losslessone.com 253 SaltyTaro 1 :unknown connection(s)
+<< :irc.losslessone.com 254 SaltyTaro 6638 :channels formed
+<< :irc.losslessone.com 255 SaltyTaro :I have 9415 clients and 18 servers
+<< :irc.losslessone.com 265 SaltyTaro :Current local users: 9415  Max: 11088
+<< :irc.losslessone.com 266 SaltyTaro :Current global users: 9415  Max: 11088
+<< :irc.losslessone.com 375 SaltyTaro :- irc.losslessone.com Message of the Day - 
+<< :irc.losslessone.com 372 SaltyTaro :-          11oo                            
+<< :irc.losslessone.com 372 SaltyTaro :- 
+<< :irc.losslessone.com 372 SaltyTaro :- 88d888b. dP d888888b .d8888b. 88d888b. 
+<< :irc.losslessone.com 372 SaltyTaro :- 88'  `88 88    .d8P' 88'  `88 88'  `88 
+<< :irc.losslessone.com 372 SaltyTaro :- 1188       88  .Y8P    88.  .88 88    88 
+<< :irc.losslessone.com 372 SaltyTaro :- 11dP       dP d888888P `88888P' dP    dP
+<< :irc.losslessone.com 372 SaltyTaro :- 
+<< :irc.losslessone.com 372 SaltyTaro :- Rizon Chat Network -- http://rizon.net
+<< :irc.losslessone.com 372 SaltyTaro :- 
+<< :irc.losslessone.com 372 SaltyTaro :- Listening on ports: 6660 - 6669, 7000. SSL: 6697, 9999
+<< :irc.losslessone.com 372 SaltyTaro :- 
+<< :irc.losslessone.com 372 SaltyTaro :- Rules:
+<< :irc.losslessone.com 372 SaltyTaro :- o No spamming or flooding
+<< :irc.losslessone.com 372 SaltyTaro :- o No clones or malicious bots
+<< :irc.losslessone.com 372 SaltyTaro :- o No takeovers
+<< :irc.losslessone.com 372 SaltyTaro :- o No distribution of child pornography
+<< :irc.losslessone.com 372 SaltyTaro :- o Clients must respond to VERSION requests
+<< :irc.losslessone.com 372 SaltyTaro :- o Rizon staff may disconnect clients for any or no reason
+<< :irc.losslessone.com 372 SaltyTaro :- 
+<< :irc.losslessone.com 372 SaltyTaro :- First steps:
+<< :irc.losslessone.com 372 SaltyTaro :- o To register your nick: /msg NickServ HELP
+<< :irc.losslessone.com 372 SaltyTaro :- o To register your channel: /msg ChanServ HELP
+<< :irc.losslessone.com 372 SaltyTaro :- o To get a vHost: /msg HostServ HELP REQUEST
+<< :irc.losslessone.com 372 SaltyTaro :- o For other help with Rizon: /join #help
+<< :irc.losslessone.com 372 SaltyTaro :- 
+<< :irc.losslessone.com 372 SaltyTaro :- Usage of this network is a privilege, not a right. Rizon is a
+<< :irc.losslessone.com 372 SaltyTaro :- transit provider, therefore no person or entity involved with
+<< :irc.losslessone.com 372 SaltyTaro :- *.rizon.net or irc.losslessone.com takes any responsibility for
+<< :irc.losslessone.com 372 SaltyTaro :- users' actions. Absolutely no warranty is expressed or implied.
+<< :irc.losslessone.com 376 SaltyTaro :End of /MOTD command.
+<< :SaltyTaro!~SaltyTaro@Rizon-778D5801.v4.dyn.203.0.113.9.au MODE SaltyTaro :+Six
+<< :Global!service@rizon.net NOTICE SaltyTaro :[Logon News - Dec 16 2013] Own a large/active channel or plan to get one going? Please read http://s.rizon.net/authline
+<< :Global!service@rizon.net NOTICE SaltyTaro :[Logon News - Feb 16 2022] First time on Rizon? Be sure to check out our wiki! https://wiki.rizon.net
+<< :Global!service@rizon.net NOTICE SaltyTaro :[Random News - May 07 2013] Looking for a quotes, trivia, or other extra bots? /msg funserv help
+<< :py-ctcp!ctcp@ctcp-scanner.rizon.net PRIVMSG SaltyTaro :VERSION
+>> VERSION
+<< :irc.losslessone.com 351 SaltyTaro plexus-4(hybrid-8.1.20)(20211115_0-611). irc.losslessone.com :TS6ow
+<< :irc.losslessone.com 005 SaltyTaro CALLERID CASEMAPPING=rfc1459 DEAF=D KICKLEN=180 MODES=4 PREFIX=(qaohv)~&@%+ STATUSMSG=~&@%+ EXCEPTS=e INVEX=I NICKLEN=30 NETWORK=Rizon MAXLIST=beI:250 MAXTARGETS=4 :are supported by this server
+<< :irc.losslessone.com 005 SaltyTaro CHANTYPES=# CHANLIMIT=#:250 CHANNELLEN=50 TOPICLEN=390 CHANMODES=beI,k,l,BCMNORScimnpstz NAMESX UHNAMES KNOCK WATCH=60 AWAYLEN=180 ELIST=CMNTU SAFELIST :are supported by this server
+>> TIME
+<< :irc.losslessone.com 391 SaltyTaro irc.losslessone.com :Sunday December 6 2026 -- 01:45:43 +00:00
+>> ADMIN
+<< :irc.losslessone.com 256 SaltyTaro :Administrative info about irc.losslessone.com
+<< :irc.losslessone.com 257 SaltyTaro :Rizon Routing
+<< :irc.losslessone.com 258 SaltyTaro :Server Administrator
+<< :irc.losslessone.com 259 SaltyTaro :routing@rizon.net
+>> LUSERS
+<< :irc.losslessone.com 251 SaltyTaro :There are 15 users and 9399 invisible on 18 servers
+<< :irc.losslessone.com 252 SaltyTaro 47 :IRC Operators online
+<< :irc.losslessone.com 253 SaltyTaro 2 :unknown connection(s)
+<< :irc.losslessone.com 254 SaltyTaro 6636 :channels formed
+<< :irc.losslessone.com 255 SaltyTaro :I have 9414 clients and 18 servers
+<< :irc.losslessone.com 265 SaltyTaro :Current local users: 9414  Max: 11088
+<< :irc.losslessone.com 266 SaltyTaro :Current global users: 9414  Max: 11088
+>> LINKS
+<< :irc.losslessone.com 364 SaltyTaro irc.losslessone.com irc.losslessone.com :0 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro irc.rizon.life irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro irc.mufff.in irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro rizon.hostsailor.com irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro irc.rizon.club irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro helium.rizon.net irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro lithium.rizon.net irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro irc.rizon.cc irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro irc.tngnet.com irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro irc.xtremeprovider.com irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro irc.rizon.foo irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro rizonbnc.eu.rizon.net irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro irc.uworld.se irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro hydrogen.rizon.net irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro solenoid.rizon.net irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro irc.shells.org irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro magnet.rizon.net irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 364 SaltyTaro irc.rizon.io irc.losslessone.com :1 Rizon Client Server
+<< :irc.losslessone.com 365 SaltyTaro * :End of /LINKS list.
+>> HELP
+<< :irc.losslessone.com 704 SaltyTaro index :Available HELP topics:
+<< :irc.losslessone.com 705 SaltyTaro index :
+<< :irc.losslessone.com 705 SaltyTaro index :ACCEPT          ADMIN           AWAY            CHALLENGE
+<< :irc.losslessone.com 705 SaltyTaro index :CLOSE           CMODE           CONNECT         DIE
+<< :irc.losslessone.com 705 SaltyTaro index :DLINE           ERROR           ETRACE          EXTBAN
+<< :irc.losslessone.com 705 SaltyTaro index :GLINE           GUNGLINE        HASH            HELP
+<< :irc.losslessone.com 705 SaltyTaro index :INFO            INVITE          ISON            JOIN
+<< :irc.losslessone.com 705 SaltyTaro index :KICK            KILL            KLINE           KNOCK
+<< :irc.losslessone.com 705 SaltyTaro index :LINKS           LIST            LOCOPS          LUSERS
+<< :irc.losslessone.com 705 SaltyTaro index :MAP             MODULE          MOTD            NAMES
+<< :irc.losslessone.com 705 SaltyTaro index :NICK            NOTICE          OPER            OPERWALL
+<< :irc.losslessone.com 705 SaltyTaro index :PART            PASS            PING            PONG
+<< :irc.losslessone.com 705 SaltyTaro index :POST            PRIVMSG         QUIT            REHASH
+<< :irc.losslessone.com 705 SaltyTaro index :RESTART         RESV            SET             SHEDDING
+<< :irc.losslessone.com 705 SaltyTaro index :SNOMASK         SQUIT           STATS           TIME
+<< :irc.losslessone.com 705 SaltyTaro index :TOPIC           TRACE           UMODE           UNDLINE
+<< :irc.losslessone.com 705 SaltyTaro index :UNKLINE         UNRESV          UNXLINE         USER
+<< :irc.losslessone.com 705 SaltyTaro index :USERHOST        USERS           VERSION         WALLOPS
+<< :irc.losslessone.com 705 SaltyTaro index :WHO             WHOIS           WHOWAS          XLINE
+<< :irc.losslessone.com 706 SaltyTaro index :End of /HELP.
+>> WHOIS SaltyTaro
+<< :irc.losslessone.com 311 SaltyTaro SaltyTaro ~SaltyTaro Rizon-778D5801.v4.dyn.203.0.113.9.au * :Salty IRC Client
+<< :irc.losslessone.com 312 SaltyTaro SaltyTaro irc.losslessone.com :Rizon Client Server
+<< :irc.losslessone.com 671 SaltyTaro SaltyTaro :is using a secure connection
+<< :irc.losslessone.com 379 SaltyTaro SaltyTaro :is using modes +Six authflags: [none]
+<< :irc.losslessone.com 338 SaltyTaro SaltyTaro :is actually ~SaltyTaro@203.0.113.9 [203.0.113.9]
+<< :irc.losslessone.com 317 SaltyTaro SaltyTaro 14 1796521537 :seconds idle, signon time
+<< :irc.losslessone.com 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS SaltyTaro SaltyTaro
+<< :irc.losslessone.com 311 SaltyTaro SaltyTaro ~SaltyTaro Rizon-778D5801.v4.dyn.203.0.113.9.au * :Salty IRC Client
+<< :irc.losslessone.com 312 SaltyTaro SaltyTaro irc.losslessone.com :Rizon Client Server
+<< :irc.losslessone.com 671 SaltyTaro SaltyTaro :is using a secure connection
+<< :irc.losslessone.com 379 SaltyTaro SaltyTaro :is using modes +Six authflags: [none]
+<< :irc.losslessone.com 338 SaltyTaro SaltyTaro :is actually ~SaltyTaro@203.0.113.9 [203.0.113.9]
+<< :irc.losslessone.com 317 SaltyTaro SaltyTaro 15 1796521537 :seconds idle, signon time
+<< :irc.losslessone.com 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS NickServ
+<< :irc.losslessone.com 311 SaltyTaro NickServ service rizon.net * :Nick Registration Service
+<< :irc.losslessone.com 312 SaltyTaro NickServ *.rizon.net :Where are you?
+<< :irc.losslessone.com 318 SaltyTaro NickServ :End of /WHOIS list.
+>> WHOIS saltytaro-nobody
+<< :irc.losslessone.com 401 SaltyTaro saltytaro-nobody :No such nick/channel
+<< :irc.losslessone.com 318 SaltyTaro saltytaro-nobody :End of /WHOIS list.
+>> WHOWAS saltytaro-nobody
+<< :irc.losslessone.com 406 SaltyTaro saltytaro-nobody :There was no such nickname
+<< :irc.losslessone.com 369 SaltyTaro saltytaro-nobody :End of WHOWAS
+>> WHO SaltyTaro
+<< :irc.losslessone.com 352 SaltyTaro * ~SaltyTaro Rizon-778D5801.v4.dyn.203.0.113.9.au * SaltyTaro H :0 Salty IRC Client
+<< :irc.losslessone.com 315 SaltyTaro SaltyTaro :End of /WHO list.
+>> USERHOST SaltyTaro
+<< :irc.losslessone.com 302 SaltyTaro :SaltyTaro=+~SaltyTaro@203.0.113.9 
+>> ISON SaltyTaro NickServ saltytaro-nobody
+<< :irc.losslessone.com 303 SaltyTaro :SaltyTaro NickServ 
+>> MODE SaltyTaro
+<< :irc.losslessone.com 221 SaltyTaro +Six
+>> AWAY :back soon
+<< :irc.losslessone.com 306 SaltyTaro :You have been marked as being away
+>> AWAY
+<< :irc.losslessone.com 305 SaltyTaro :You are no longer marked as being away
+>> JOIN #saltytaro-test
+<< :SaltyTaro!~SaltyTaro@Rizon-778D5801.v4.dyn.203.0.113.9.au JOIN :#saltytaro-test
+<< :irc.losslessone.com MODE #saltytaro-test +nt
+<< :irc.losslessone.com 353 SaltyTaro = #saltytaro-test :@SaltyTaro
+<< :irc.losslessone.com 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> MODE #saltytaro-test
+<< :irc.losslessone.com 324 SaltyTaro #saltytaro-test +nt 
+<< :irc.losslessone.com 329 SaltyTaro #saltytaro-test 1796521567
+>> MODE #saltytaro-test +b
+<< :irc.losslessone.com 368 SaltyTaro #saltytaro-test :End of Channel Ban List
+>> TOPIC #saltytaro-test :Testing a home-made IRC client
+<< :SaltyTaro!~SaltyTaro@Rizon-778D5801.v4.dyn.203.0.113.9.au TOPIC #saltytaro-test :Testing a home-made IRC client
+>> TOPIC #saltytaro-test
+<< :irc.losslessone.com 332 SaltyTaro #saltytaro-test :Testing a home-made IRC client
+<< :irc.losslessone.com 333 SaltyTaro #saltytaro-test SaltyTaro!~SaltyTaro@Rizon-778D5801.v4.dyn.203.0.113.9.au 1796521572
+>> NAMES #saltytaro-test
+<< :irc.losslessone.com 353 SaltyTaro = #saltytaro-test :@SaltyTaro
+<< :irc.losslessone.com 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> WHO #saltytaro-test
+<< :irc.losslessone.com 352 SaltyTaro #saltytaro-test ~SaltyTaro Rizon-778D5801.v4.dyn.203.0.113.9.au * SaltyTaro H@ :0 Salty IRC Client
+<< :irc.losslessone.com 315 SaltyTaro #saltytaro-test :End of /WHO list.
+>> LIST #saltytaro-test
+<< :irc.losslessone.com 321 SaltyTaro Channel :Users  Name
+<< :irc.losslessone.com 322 SaltyTaro #saltytaro-test 1 :[+nt] Testing a home-made IRC client
+<< :irc.losslessone.com 323 SaltyTaro :End of /LIST
+>> PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+>> PRIVMSG #saltytaro-test :ACTION waves
+>> NOTICE #saltytaro-test :a notice to the channel
+>> PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line 
+>> @+typing=active TAGMSG #saltytaro-test
+<< :irc.losslessone.com 421 SaltyTaro @+typing=active :Unknown command
+>> PRIVMSG SaltyTaro :talking to myself
+<< :SaltyTaro!~SaltyTaro@Rizon-778D5801.v4.dyn.203.0.113.9.au PRIVMSG SaltyTaro :talking to myself
+>> NOTICE SaltyTaro :a notice to myself
+<< :SaltyTaro!~SaltyTaro@Rizon-778D5801.v4.dyn.203.0.113.9.au NOTICE SaltyTaro :a notice to myself
+>> PRIVMSG SaltyTaro :VERSION
+<< :SaltyTaro!~SaltyTaro@Rizon-778D5801.v4.dyn.203.0.113.9.au PRIVMSG SaltyTaro :VERSION
+>> PART #saltytaro-test :done testing
+<< :SaltyTaro!~SaltyTaro@Rizon-778D5801.v4.dyn.203.0.113.9.au PART #saltytaro-test
+>> JOIN
+<< :irc.losslessone.com 461 SaltyTaro JOIN :Not enough parameters
+>> JOIN saltytaro-test
+<< :irc.losslessone.com 479 SaltyTaro saltytaro-test :Illegal channel name
+>> PART #saltytaro-nowhere
+<< :irc.losslessone.com 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> TOPIC #saltytaro-nowhere
+<< :irc.losslessone.com 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> PRIVMSG saltytaro-nobody :hi
+<< :irc.losslessone.com 401 SaltyTaro saltytaro-nobody :No such nick/channel
+>> PRIVMSG
+<< :irc.losslessone.com 411 SaltyTaro :No recipient given (PRIVMSG)
+>> PRIVMSG SaltyTaro
+<< :irc.losslessone.com 412 SaltyTaro :No text to send
+>> NICK
+<< :irc.losslessone.com 431 SaltyTaro :No nickname given
+>> NICK #bad
+<< :irc.losslessone.com 432 SaltyTaro #bad :Erroneous Nickname
+>> NICK NickServ
+<< :irc.losslessone.com 432 SaltyTaro NickServ :Reserved for services
+>> MODE NickServ
+<< :irc.losslessone.com 502 SaltyTaro :Cannot change mode for other users
+>> SALTYTARO
+<< :irc.losslessone.com 421 SaltyTaro SALTYTARO :Unknown command
+>> USER SaltyTaro 0 * :again
+<< :irc.losslessone.com 462 SaltyTaro :You may not reregister
+>> CAP LIST
+<< :irc.losslessone.com CAP SaltyTaro LIST :
+>> PING :salty-1234
+<< :irc.losslessone.com PONG irc.losslessone.com :salty-1234
+>> QUIT :Goodbye
+<< ERROR :Closing Link: 203.0.113.9 ()

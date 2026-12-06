@@ -1,0 +1,191 @@
+>> CAP LS 302
+>> NICK SaltyTaro
+>> USER SaltyTaro 0 * :Salty IRC Client
+<< :testnet.ergo.chat CAP * LS * :account-notify account-tag away-notify batch cap-notify chghost draft/account-registration=before-connect draft/channel-rename draft/chathistory draft/event-playback draft/extended-isupport draft/languages=17,en,~bs,~de,~el,~en-AU,~es,~fi,~fr-FR,~it,~nl,~no,~pl,~pt-BR,~ro,~sq-AL,~tr-TR,~zh-CN draft/message-redaction draft/metadata-2=before-connect,max-subs=100,max-keys=100 draft/metadata-3=before-connect,max-subs=100,max-keys=100 draft/multiline=max-bytes=4096,max-lines=24
+<< :testnet.ergo.chat CAP * LS :draft/persistence draft/pre-away draft/read-marker draft/relaymsg=/ draft/webpush draft/whoami echo-message ergo.chat/nope extended-join extended-monitor invite-notify labeled-response message-tags multi-prefix no-implicit-names sasl=PLAIN,EXTERNAL server-time setname soju.im/webpush standard-replies sts=duration=86400,port=6697 userhost-in-names znc.in/playback znc.in/self-message
+>> CAP END
+<< :testnet.ergo.chat 001 SaltyTaro :Welcome to the ErgoTestnet IRC Network SaltyTaro
+<< :testnet.ergo.chat 002 SaltyTaro :Your host is testnet.ergo.chat, running version ergo-v2.19.1
+<< :testnet.ergo.chat 003 SaltyTaro :This server was created Fri, 06 Nov 2026 17:19:37 UTC
+<< :testnet.ergo.chat 004 SaltyTaro testnet.ergo.chat ergo-v2.19.1 BERTZios CEIMRUabefhiklmnoqstuv Iabefhkloqv
+<< :testnet.ergo.chat 005 SaltyTaro AWAYLEN=390 BOT=B CASEMAPPING=ascii CHANLIMIT=#:100 CHANMODES=Ibe,k,fl,CEMRUimnstu CHANNELLEN=64 CHANTYPES=# CHATHISTORY=1000 ELIST=U EXCEPTS EXTBAN=,m EXTJWT=1 FORWARD=f :are supported by this server
+<< :testnet.ergo.chat 005 SaltyTaro INVEX KICKLEN=390 MAXLIST=beI:60 MAXTARGETS=4 MODES MONITOR=100 MSGREFTYPES=msgid,timestamp NETWORK=ErgoTestnet NICKLEN=32 PREFIX=(qaohv)~&@%+ RPCHAN=E RPUSER=E SAFELIST :are supported by this server
+<< :testnet.ergo.chat 005 SaltyTaro SAFERATE STATUSMSG=~&@%+ TARGMAX=NAMES:1,LIST:1,KICK:,WHOIS:1,USERHOST:10,PRIVMSG:4,TAGMSG:4,NOTICE:4,MONITOR:100 TOPICLEN=390 UTF8ONLY VAPID=BJXGgDQqhUBt6YWCotDbodNeIGZ_b4K9-E_Um1x6MwxhcJ6AMubrnT0Tu4C6lHIYjQqNsfq9Qme9EcwmMDabnm0 WHOX draft/CHATHISTORY=1000 draft/ICON=https://testnet.ergo.chat/favicon.ico :are supported by this server
+<< :testnet.ergo.chat 251 SaltyTaro :There are 0 users and 37 invisible on 1 server(s)
+<< :testnet.ergo.chat 252 SaltyTaro 0 :IRC Operators online
+<< :testnet.ergo.chat 253 SaltyTaro 0 :unregistered connections
+<< :testnet.ergo.chat 254 SaltyTaro 134 :channels formed
+<< :testnet.ergo.chat 255 SaltyTaro :I have 37 clients and 0 servers
+<< :testnet.ergo.chat 265 SaltyTaro 37 48 :Current local users 37, max 48
+<< :testnet.ergo.chat 266 SaltyTaro 37 48 :Current global users 37, max 48
+<< :testnet.ergo.chat 375 SaltyTaro :- testnet.ergo.chat Message of the day - 
+<< :testnet.ergo.chat 372 SaltyTaro :-      __ __  ______ ___  ______ ___ 
+<< :testnet.ergo.chat 372 SaltyTaro :-   __/ // /_/ ____/ __ \/ ____/ __ \
+<< :testnet.ergo.chat 372 SaltyTaro :-  /_  // __/ __/ / /_/ / / __/ / / /
+<< :testnet.ergo.chat 372 SaltyTaro :- /_  // __/ /___/ _, _/ /_/ / /_/ / 
+<< :testnet.ergo.chat 372 SaltyTaro :-  /_//_/ /_____/_/ |_|\____/\____/  
+<< :testnet.ergo.chat 372 SaltyTaro :- 
+<< :testnet.ergo.chat 372 SaltyTaro :- 
+<< :testnet.ergo.chat 372 SaltyTaro :- This is the default Ergo MOTD.
+<< :testnet.ergo.chat 372 SaltyTaro :- 
+<< :testnet.ergo.chat 372 SaltyTaro :- 
+<< :testnet.ergo.chat 372 SaltyTaro :- If motd-formatting is enabled in the config file, you can use the dollarsign character to
+<< :testnet.ergo.chat 372 SaltyTaro :- create special formatting such as bold, italics and color codes.
+<< :testnet.ergo.chat 372 SaltyTaro :- 
+<< :testnet.ergo.chat 372 SaltyTaro :- For example, here are a few formatted lines (enable motd-formatting to see these in action):
+<< :testnet.ergo.chat 372 SaltyTaro :- 
+<< :testnet.ergo.chat 372 SaltyTaro :- - this is bold text.
+<< :testnet.ergo.chat 372 SaltyTaro :- - this is italics text.
+<< :testnet.ergo.chat 372 SaltyTaro :- - this is 4red and 2blue text.
+<< :testnet.ergo.chat 372 SaltyTaro :- - this is 4,12red text with a light blue background.
+<< :testnet.ergo.chat 372 SaltyTaro :- - this is a normal escaped dollarsign: $
+<< :testnet.ergo.chat 372 SaltyTaro :- 
+<< :testnet.ergo.chat 372 SaltyTaro :- And now a few fun colour charts!
+<< :testnet.ergo.chat 372 SaltyTaro :- 
+<< :testnet.ergo.chat 372 SaltyTaro :- 1,0 00 0,1 01 0,2 02 0,3 03 1,4 04 0,5 05 0,6 06 1,7 07 
+<< :testnet.ergo.chat 372 SaltyTaro :- 1,8 08 1,9 09 0,10 10 1,11 11 0,12 12 1,13 13 1,14 14 1,15 15 
+<< :testnet.ergo.chat 372 SaltyTaro :- 
+<< :testnet.ergo.chat 372 SaltyTaro :- 0,16 16 0,17 17 0,18 18 0,19 19 0,20 20 0,21 21 0,22 22 0,23 23 0,24 24 0,25 25 0,26 26 0,27 27 
+<< :testnet.ergo.chat 372 SaltyTaro :- 0,28 28 0,29 29 0,30 30 0,31 31 0,32 32 0,33 33 0,34 34 0,35 35 0,36 36 0,37 37 0,38 38 0,39 39 
+<< :testnet.ergo.chat 372 SaltyTaro :- 0,40 40 0,41 41 0,42 42 0,43 43 0,44 44 0,45 45 0,46 46 0,47 47 0,48 48 0,49 49 0,50 50 0,51 51 
+<< :testnet.ergo.chat 372 SaltyTaro :- 0,52 52 0,53 53 1,54 54 1,55 55 1,56 56 1,57 57 1,58 58 0,59 59 0,60 60 0,61 61 0,62 62 0,63 63 
+<< :testnet.ergo.chat 372 SaltyTaro :- 0,64 64 1,65 65 1,66 66 1,67 67 1,68 68 1,69 69 1,70 70 1,71 71 0,72 72 0,73 73 0,74 74 0,75 75 
+<< :testnet.ergo.chat 372 SaltyTaro :- 1,76 76 1,77 77 1,78 78 1,79 79 1,80 80 1,81 81 1,82 82 1,83 83 1,84 84 1,85 85 1,86 86 1,87 87 
+<< :testnet.ergo.chat 372 SaltyTaro :- 0,88 88 0,89 89 0,90 90 0,91 91 0,92 92 0,93 93 0,94 94 0,95 95 1,96 96 1,97 97 1,98 98 99,99 99 
+<< :testnet.ergo.chat 372 SaltyTaro :- 
+<< :testnet.ergo.chat 372 SaltyTaro :- For more information on using these, see MOTDFORMATTING.md
+<< :testnet.ergo.chat 376 SaltyTaro :End of MOTD command
+<< :testnet.ergo.chat 221 SaltyTaro +Zi
+<< :testnet.ergo.chat NOTICE SaltyTaro :This server is in debug mode and is logging all user I/O. If you do not wish for everything you send to be readable by the server owner(s), please disconnect.
+>> VERSION
+<< :testnet.ergo.chat 351 SaltyTaro ergo-v2.19.1 testnet.ergo.chat
+<< :testnet.ergo.chat 005 SaltyTaro AWAYLEN=390 BOT=B CASEMAPPING=ascii CHANLIMIT=#:100 CHANMODES=Ibe,k,fl,CEMRUimnstu CHANNELLEN=64 CHANTYPES=# CHATHISTORY=1000 ELIST=U EXCEPTS EXTBAN=,m EXTJWT=1 FORWARD=f :are supported by this server
+<< :testnet.ergo.chat 005 SaltyTaro INVEX KICKLEN=390 MAXLIST=beI:60 MAXTARGETS=4 MODES MONITOR=100 MSGREFTYPES=msgid,timestamp NETWORK=ErgoTestnet NICKLEN=32 PREFIX=(qaohv)~&@%+ RPCHAN=E RPUSER=E SAFELIST :are supported by this server
+<< :testnet.ergo.chat 005 SaltyTaro SAFERATE STATUSMSG=~&@%+ TARGMAX=NAMES:1,LIST:1,KICK:,WHOIS:1,USERHOST:10,PRIVMSG:4,TAGMSG:4,NOTICE:4,MONITOR:100 TOPICLEN=390 UTF8ONLY VAPID=BJXGgDQqhUBt6YWCotDbodNeIGZ_b4K9-E_Um1x6MwxhcJ6AMubrnT0Tu4C6lHIYjQqNsfq9Qme9EcwmMDabnm0 WHOX draft/CHATHISTORY=1000 draft/ICON=https://testnet.ergo.chat/favicon.ico :are supported by this server
+>> TIME
+<< :testnet.ergo.chat 391 SaltyTaro testnet.ergo.chat :Sun, 06 Dec 2026 01:45:42 UTC
+>> ADMIN
+<< :testnet.ergo.chat 421 SaltyTaro ADMIN :Unknown command
+>> LUSERS
+<< :testnet.ergo.chat 251 SaltyTaro :There are 0 users and 37 invisible on 1 server(s)
+<< :testnet.ergo.chat 252 SaltyTaro 0 :IRC Operators online
+<< :testnet.ergo.chat 253 SaltyTaro 0 :unregistered connections
+<< :testnet.ergo.chat 254 SaltyTaro 134 :channels formed
+<< :testnet.ergo.chat 255 SaltyTaro :I have 37 clients and 0 servers
+<< :testnet.ergo.chat 265 SaltyTaro 37 48 :Current local users 37, max 48
+<< :testnet.ergo.chat 266 SaltyTaro 37 48 :Current global users 37, max 48
+>> LINKS
+<< :testnet.ergo.chat 421 SaltyTaro LINKS :Unknown command
+>> HELP
+<< :testnet.ergo.chat 704 SaltyTaro HELPOP :HELPOP <argument>
+<< :testnet.ergo.chat 705 SaltyTaro HELPOP :
+<< :testnet.ergo.chat 705 SaltyTaro HELPOP :Get an explanation of <argument>, or "index" for a list of help topics.
+<< :testnet.ergo.chat 706 SaltyTaro HELPOP :End of /HELPOP
+>> WHOIS SaltyTaro
+<< :testnet.ergo.chat 311 SaltyTaro SaltyTaro ~u rc6g95q2se7vq.irc * :Salty IRC Client
+<< :testnet.ergo.chat 338 SaltyTaro SaltyTaro ~u@203.0.113.9 203.0.113.9 :Actual user@host, Actual IP
+<< :testnet.ergo.chat 379 SaltyTaro SaltyTaro :is using modes +Zi
+<< :testnet.ergo.chat 671 SaltyTaro SaltyTaro :is using a secure connection
+<< :testnet.ergo.chat 317 SaltyTaro SaltyTaro 14 1796521535 :seconds idle, signon time
+<< :testnet.ergo.chat 318 SaltyTaro SaltyTaro :End of /WHOIS list
+>> WHOIS SaltyTaro SaltyTaro
+<< :testnet.ergo.chat 311 SaltyTaro SaltyTaro ~u rc6g95q2se7vq.irc * :Salty IRC Client
+<< :testnet.ergo.chat 338 SaltyTaro SaltyTaro ~u@203.0.113.9 203.0.113.9 :Actual user@host, Actual IP
+<< :testnet.ergo.chat 379 SaltyTaro SaltyTaro :is using modes +Zi
+<< :testnet.ergo.chat 671 SaltyTaro SaltyTaro :is using a secure connection
+<< :testnet.ergo.chat 317 SaltyTaro SaltyTaro 16 1796521535 :seconds idle, signon time
+<< :testnet.ergo.chat 318 SaltyTaro SaltyTaro :End of /WHOIS list
+>> WHOIS NickServ
+<< :testnet.ergo.chat 311 SaltyTaro NickServ NickServ localhost * :Network service, for more info /msg NickServ HELP
+<< :testnet.ergo.chat 313 SaltyTaro NickServ :is a network service
+<< :testnet.ergo.chat 671 SaltyTaro NickServ :is using a secure connection
+<< :testnet.ergo.chat 318 SaltyTaro NickServ :End of /WHOIS list
+>> WHOIS saltytaro-nobody
+<< :testnet.ergo.chat 401 SaltyTaro saltytaro-nobody :No such nick
+<< :testnet.ergo.chat 318 SaltyTaro saltytaro-nobody :End of /WHOIS list
+>> WHOWAS saltytaro-nobody
+<< :testnet.ergo.chat 406 SaltyTaro saltytaro-nobody :There was no such nickname
+<< :testnet.ergo.chat 369 SaltyTaro saltytaro-nobody :End of WHOWAS
+>> WHO SaltyTaro
+<< :testnet.ergo.chat 352 SaltyTaro * ~u rc6g95q2se7vq.irc testnet.ergo.chat SaltyTaro H :0 Salty IRC Client
+<< :testnet.ergo.chat 315 SaltyTaro SaltyTaro :End of WHO list
+>> USERHOST SaltyTaro
+<< :testnet.ergo.chat 302 SaltyTaro :SaltyTaro=+~u@rc6g95q2se7vq.irc
+>> ISON SaltyTaro NickServ saltytaro-nobody
+<< :testnet.ergo.chat 303 SaltyTaro :SaltyTaro NickServ
+>> MODE SaltyTaro
+<< :testnet.ergo.chat 221 SaltyTaro +Zi
+>> AWAY :back soon
+<< :testnet.ergo.chat 306 SaltyTaro :You have been marked as being away
+>> AWAY
+<< :testnet.ergo.chat 305 SaltyTaro :You are no longer marked as being away
+>> JOIN #saltytaro-test
+<< :SaltyTaro!~u@rc6g95q2se7vq.irc JOIN #saltytaro-test
+<< :testnet.ergo.chat 353 SaltyTaro = #saltytaro-test :@SaltyTaro
+<< :testnet.ergo.chat 366 SaltyTaro #saltytaro-test :End of NAMES list
+>> MODE #saltytaro-test
+<< :testnet.ergo.chat 324 SaltyTaro #saltytaro-test +nt
+<< :testnet.ergo.chat 329 SaltyTaro #saltytaro-test 1796521566
+>> MODE #saltytaro-test +b
+<< :testnet.ergo.chat 368 SaltyTaro #saltytaro-test :End of list
+>> TOPIC #saltytaro-test :Testing a home-made IRC client
+<< :SaltyTaro!~u@rc6g95q2se7vq.irc TOPIC #saltytaro-test :Testing a home-made IRC client
+>> TOPIC #saltytaro-test
+<< :testnet.ergo.chat 332 SaltyTaro #saltytaro-test :Testing a home-made IRC client
+<< :testnet.ergo.chat 333 SaltyTaro #saltytaro-test SaltyTaro!~u@rc6g95q2se7vq.irc 1796521570
+>> NAMES #saltytaro-test
+<< :testnet.ergo.chat 353 SaltyTaro = #saltytaro-test :@SaltyTaro
+<< :testnet.ergo.chat 366 SaltyTaro #saltytaro-test :End of NAMES list
+>> WHO #saltytaro-test
+<< :testnet.ergo.chat 352 SaltyTaro #saltytaro-test ~u rc6g95q2se7vq.irc testnet.ergo.chat SaltyTaro H@ :0 Salty IRC Client
+<< :testnet.ergo.chat 315 SaltyTaro #saltytaro-test :End of WHO list
+>> LIST #saltytaro-test
+<< :testnet.ergo.chat 322 SaltyTaro #saltytaro-test 1 :Testing a home-made IRC client
+<< :testnet.ergo.chat 323 SaltyTaro :End of LIST
+>> PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+>> PRIVMSG #saltytaro-test :ACTION waves
+>> NOTICE #saltytaro-test :a notice to the channel
+>> PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line 
+<< :testnet.ergo.chat 417 SaltyTaro :Input line too long
+>> @+typing=active TAGMSG #saltytaro-test
+>> PRIVMSG SaltyTaro :talking to myself
+<< :SaltyTaro!~u@rc6g95q2se7vq.irc PRIVMSG SaltyTaro :talking to myself
+>> NOTICE SaltyTaro :a notice to myself
+<< :SaltyTaro!~u@rc6g95q2se7vq.irc NOTICE SaltyTaro :a notice to myself
+>> PRIVMSG SaltyTaro :VERSION
+<< :SaltyTaro!~u@rc6g95q2se7vq.irc PRIVMSG SaltyTaro :VERSION
+>> PART #saltytaro-test :done testing
+<< :SaltyTaro!~u@rc6g95q2se7vq.irc PART #saltytaro-test :done testing
+>> JOIN
+<< :testnet.ergo.chat 461 SaltyTaro JOIN :Not enough parameters
+>> JOIN saltytaro-test
+<< :testnet.ergo.chat 403 SaltyTaro saltytaro-test :No such channel
+>> PART #saltytaro-nowhere
+<< :testnet.ergo.chat 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> TOPIC #saltytaro-nowhere
+<< :testnet.ergo.chat 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> PRIVMSG saltytaro-nobody :hi
+<< :testnet.ergo.chat 401 SaltyTaro saltytaro-nobody :No such nick
+>> PRIVMSG
+<< :testnet.ergo.chat 461 SaltyTaro PRIVMSG :Not enough parameters
+>> PRIVMSG SaltyTaro
+<< :testnet.ergo.chat 461 SaltyTaro PRIVMSG :Not enough parameters
+>> NICK
+<< :testnet.ergo.chat 461 SaltyTaro NICK :Not enough parameters
+>> NICK #bad
+<< :testnet.ergo.chat 432 SaltyTaro #bad :Erroneous nickname
+>> NICK NickServ
+<< :testnet.ergo.chat 432 SaltyTaro NickServ :Erroneous nickname
+>> MODE NickServ
+<< :testnet.ergo.chat 401 SaltyTaro NickServ :No such nick
+>> SALTYTARO
+<< :testnet.ergo.chat 421 SaltyTaro SALTYTARO :Unknown command
+>> USER SaltyTaro 0 * :again
+<< :testnet.ergo.chat 462 SaltyTaro :You may not reregister
+>> CAP LIST
+<< :testnet.ergo.chat CAP SaltyTaro LIST :
+>> PING :salty-1234
+<< :testnet.ergo.chat PONG testnet.ergo.chat salty-1234
+>> QUIT :Goodbye
+<< :SaltyTaro!~u@rc6g95q2se7vq.irc QUIT :Quit: Goodbye
+<< ERROR :Quit: Goodbye

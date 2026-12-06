@@ -1,0 +1,193 @@
+>> CAP LS 302
+>> NICK SaltyTaro
+>> USER SaltyTaro 0 * :Salty IRC Client
+<< :irc1.accum.se NOTICE * :*** Looking up your hostname...
+<< :irc1.accum.se NOTICE * :*** Couldn't resolve your hostname; using your IP address instead
+<< :irc1.accum.se CAP * LS :unrealircd.org/link-security=2 unrealircd.org/plaintext-policy=user=allow,oper=deny,server=deny unrealircd.org/history-storage=memory away-notify invite-notify extended-join userhost-in-names multi-prefix cap-notify sasl=EXTERNAL,PLAIN setname tls chghost account-notify message-tags batch server-time account-tag echo-message labeled-response draft/chathistory extended-monitor standard-replies draft/no-implicit-names unrealircd.org/json-log
+>> CAP END
+<< PING :9BDA1EB3
+>> PONG :9BDA1EB3
+<< :irc1.accum.se 001 SaltyTaro :Welcome to the GIMPNet IRC Network SaltyTaro!SaltyTaro@203.0.113.9
+<< :irc1.accum.se 002 SaltyTaro :Your host is irc1.accum.se, running version UnrealIRCd-6.2.0.2
+<< :irc1.accum.se 003 SaltyTaro :This server was created Mon Oct 20 2025 at 16:32:31 UTC
+<< :irc1.accum.se 004 SaltyTaro irc1.accum.se UnrealIRCd-6.2.0.2 diopqrstwxzBDGHIRSTWZ beIacdfhiklmnopqrstvzCDFGHKLMNOPQRSTVZ
+<< :irc1.accum.se 005 SaltyTaro ACCOUNTEXTBAN=account,a AWAYLEN=307 BOT=B CASEMAPPING=ascii CHANLIMIT=#:20 CHANMODES=beI,fkL,lFH,cdimnprstzCDGKMNOPQRSTVZ CHANNELLEN=32 CHANTYPES=# CHATHISTORY=50 CLIENTTAGDENY=*,-draft/typing,-typing,-draft/channel-context,-draft/reply DEAF=d ELIST=MNUCT :are supported by this server
+<< :irc1.accum.se 005 SaltyTaro EXCEPTS EXTBAN=~,acfijmnpqrtACFGOST INVEX KICKLEN=307 KNOCK MAP MAXLIST=b:60,e:60,I:60 MAXNICKLEN=30 MINNICKLEN=0 MODES=12 MONITOR=128 MSGREFTYPES=msgid,timestamp :are supported by this server
+<< :irc1.accum.se 005 SaltyTaro NAMELEN=50 NAMESX NETWORK=GIMPNet NICKLEN=30 PREFIX=(qaohv)~&@%+ QUITLEN=307 SAFELIST SILENCE=15 STATUSMSG=~&@%+ TARGMAX=DCCALLOW:,ISON:,JOIN:,KICK:4,KILL:,LIST:,NAMES:1,NOTICE:1,PART:,PRIVMSG:4,SAJOIN:,SAPART:,TAGMSG:1,USERHOST:,USERIP:,WATCH:,WHOIS:1,WHOWAS:1 TOPICLEN=360 UHNAMES :are supported by this server
+<< :irc1.accum.se 005 SaltyTaro USERIP WALLCHOPS WATCH=128 WATCHOPTS=A WHOX :are supported by this server
+<< :irc1.accum.se NOTICE SaltyTaro :*** You are connected to irc1.accum.se with TLSv1.3/X25519/TLS_CHACHA20_POLY1305_SHA256
+<< :irc1.accum.se 251 SaltyTaro :There are 2 users and 239 invisible on 4 servers
+<< :irc1.accum.se 252 SaltyTaro 9 :operator(s) online
+<< :irc1.accum.se 254 SaltyTaro 137 :channels formed
+<< :irc1.accum.se 255 SaltyTaro :I have 67 clients and 1 servers
+<< :irc1.accum.se 265 SaltyTaro 67 79 :Current local users 67, max 79
+<< :irc1.accum.se 266 SaltyTaro 241 6963 :Current global users 241, max 6963
+<< :irc1.accum.se 375 SaltyTaro :- irc1.accum.se Message of the Day - 
+<< :irc1.accum.se 372 SaltyTaro :- 20/10/2025 22:02
+<< :irc1.accum.se 372 SaltyTaro :- Welcome to irc.acc.umu.se!
+<< :irc1.accum.se 372 SaltyTaro :- 
+<< :irc1.accum.se 372 SaltyTaro :- ==( Server Information )==========================================
+<< :irc1.accum.se 372 SaltyTaro :- 
+<< :irc1.accum.se 372 SaltyTaro :-   This server is running at Academic Computer Club, Umeå University
+<< :irc1.accum.se 372 SaltyTaro :-   https://www.accum.se/
+<< :irc1.accum.se 372 SaltyTaro :- 
+<< :irc1.accum.se 372 SaltyTaro :-   Your local admins: stric, maswan
+<< :irc1.accum.se 372 SaltyTaro :- 
+<< :irc1.accum.se 372 SaltyTaro :-   The Network now supports nickname and channel registrations,
+<< :irc1.accum.se 372 SaltyTaro :-   query NickServ, ChanServ (and issue the command 'help'), respectively.
+<< :irc1.accum.se 376 SaltyTaro :End of /MOTD command.
+<< :SaltyTaro MODE SaltyTaro :+iwz
+>> VERSION
+<< :irc1.accum.se 351 SaltyTaro UnrealIRCd-6.2.0.2. irc1.accum.se :0 [*=6100]
+<< :irc1.accum.se 005 SaltyTaro ACCOUNTEXTBAN=account,a AWAYLEN=307 BOT=B CASEMAPPING=ascii CHANLIMIT=#:20 CHANMODES=beI,fkL,lFH,cdimnprstzCDGKMNOPQRSTVZ CHANNELLEN=32 CHANTYPES=# CHATHISTORY=50 CLIENTTAGDENY=*,-draft/typing,-typing,-draft/channel-context,-draft/reply DEAF=d ELIST=MNUCT :are supported by this server
+<< :irc1.accum.se 005 SaltyTaro EXCEPTS EXTBAN=~,acfijmnpqrtACFGOST INVEX KICKLEN=307 KNOCK MAP MAXLIST=b:60,e:60,I:60 MAXNICKLEN=30 MINNICKLEN=0 MODES=12 MONITOR=128 MSGREFTYPES=msgid,timestamp :are supported by this server
+<< :irc1.accum.se 005 SaltyTaro NAMELEN=50 NAMESX NETWORK=GIMPNet NICKLEN=30 PREFIX=(qaohv)~&@%+ QUITLEN=307 SAFELIST SILENCE=15 STATUSMSG=~&@%+ TARGMAX=DCCALLOW:,ISON:,JOIN:,KICK:4,KILL:,LIST:,NAMES:1,NOTICE:1,PART:,PRIVMSG:4,SAJOIN:,SAPART:,TAGMSG:1,USERHOST:,USERIP:,WATCH:,WHOIS:1,WHOWAS:1 TOPICLEN=360 UHNAMES :are supported by this server
+<< :irc1.accum.se 005 SaltyTaro USERIP WALLCHOPS WATCH=128 WATCHOPTS=A WHOX :are supported by this server
+>> TIME
+<< :irc1.accum.se 391 SaltyTaro irc1.accum.se :Sunday December 6 2026 -- 03:04 +01:00
+>> ADMIN
+<< :irc1.accum.se 256 SaltyTaro :Administrative info about irc1.accum.se
+<< :irc1.accum.se 257 SaltyTaro :Academic Computer Club
+<< :irc1.accum.se 258 SaltyTaro :#opers
+<< :irc1.accum.se 259 SaltyTaro :support@accum.se
+<< :irc1.accum.se 259 SaltyTaro :maswan & stric
+>> LUSERS
+<< :irc1.accum.se 251 SaltyTaro :There are 1 users and 240 invisible on 4 servers
+<< :irc1.accum.se 252 SaltyTaro 9 :operator(s) online
+<< :irc1.accum.se 254 SaltyTaro 137 :channels formed
+<< :irc1.accum.se 255 SaltyTaro :I have 67 clients and 1 servers
+<< :irc1.accum.se 265 SaltyTaro 67 79 :Current local users 67, max 79
+<< :irc1.accum.se 266 SaltyTaro 241 6963 :Current global users 241, max 6963
+>> LINKS
+<< :irc1.accum.se 364 SaltyTaro irc.gimp.ca irc0.accum.se :2 GIMPNet
+<< :irc1.accum.se 364 SaltyTaro irc0.accum.se irc1.accum.se :1 GIMPNet Server
+<< :irc1.accum.se 364 SaltyTaro irc1.accum.se irc1.accum.se :0 GIMPNet Server
+<< :irc1.accum.se 365 SaltyTaro * :End of /LINKS list.
+>> HELP
+<< :irc1.accum.se 292 SaltyTaro : -
+<< :irc1.accum.se 290 SaltyTaro :        ***** UnrealIRCd Help System *****
+<< :irc1.accum.se 292 SaltyTaro : -
+<< :irc1.accum.se 292 SaltyTaro : Server Commands Help.
+<< :irc1.accum.se 292 SaltyTaro : Specify your Question after the /HELPOP command.
+<< :irc1.accum.se 292 SaltyTaro : You will find all of the server commands and options
+<< :irc1.accum.se 292 SaltyTaro : available for use.
+<< :irc1.accum.se 292 SaltyTaro : If you need extra assistance please visit the server's
+<< :irc1.accum.se 292 SaltyTaro : help channel or ask an available IRCop.
+<< :irc1.accum.se 292 SaltyTaro : -
+<< :irc1.accum.se 292 SaltyTaro : /HELPOP USERCMDS - To get the list of User Commands
+<< :irc1.accum.se 292 SaltyTaro : /HELPOP OPERCMDS - To get the list of Oper Commands
+<< :irc1.accum.se 292 SaltyTaro : /HELPOP SVSCMDS  - Commands sent via U-Lined Server (Services)
+<< :irc1.accum.se 292 SaltyTaro : /HELPOP UMODES   - To get the list of User Modes
+<< :irc1.accum.se 292 SaltyTaro : /HELPOP SNOMASKS - To get a list of Snomasks
+<< :irc1.accum.se 292 SaltyTaro : /HELPOP CHMODES  - To get the list of Channel Modes
+<< :irc1.accum.se 292 SaltyTaro : -
+<< :irc1.accum.se 292 SaltyTaro : ==-------------------------oOo--------------------------==
+<< :irc1.accum.se 292 SaltyTaro : -
+>> WHOIS SaltyTaro
+<< :irc1.accum.se 311 SaltyTaro SaltyTaro SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :irc1.accum.se 379 SaltyTaro SaltyTaro :is using modes +iwz 
+<< :irc1.accum.se 378 SaltyTaro SaltyTaro :is connecting from *@203.0.113.9 203.0.113.9
+<< :irc1.accum.se 312 SaltyTaro SaltyTaro irc1.accum.se :GIMPNet Server
+<< :irc1.accum.se 671 SaltyTaro SaltyTaro :is using a Secure Connection [TLSv1.3/X25519/TLS_CHACHA20_POLY1305_SHA256]
+<< :irc1.accum.se 317 SaltyTaro SaltyTaro 14 1796522643 :seconds idle, signon time
+<< :irc1.accum.se 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS SaltyTaro SaltyTaro
+<< :irc1.accum.se 311 SaltyTaro SaltyTaro SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :irc1.accum.se 379 SaltyTaro SaltyTaro :is using modes +iwz 
+<< :irc1.accum.se 378 SaltyTaro SaltyTaro :is connecting from *@203.0.113.9 203.0.113.9
+<< :irc1.accum.se 312 SaltyTaro SaltyTaro irc1.accum.se :GIMPNet Server
+<< :irc1.accum.se 671 SaltyTaro SaltyTaro :is using a Secure Connection [TLSv1.3/X25519/TLS_CHACHA20_POLY1305_SHA256]
+<< :irc1.accum.se 317 SaltyTaro SaltyTaro 16 1796522643 :seconds idle, signon time
+<< :irc1.accum.se 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS NickServ
+<< :irc1.accum.se 311 SaltyTaro NickServ services gimpnet-services.gimp.org * :Nickname Registration Service
+<< :irc1.accum.se 313 SaltyTaro NickServ :is an IRC Operator
+<< :irc1.accum.se 313 SaltyTaro NickServ :is a Network Service
+<< :irc1.accum.se 318 SaltyTaro NickServ :End of /WHOIS list.
+>> WHOIS saltytaro-nobody
+<< :irc1.accum.se 401 SaltyTaro saltytaro-nobody :No such nick/channel
+<< :irc1.accum.se 318 SaltyTaro saltytaro-nobody :End of /WHOIS list.
+>> WHOWAS saltytaro-nobody
+<< :irc1.accum.se 406 SaltyTaro saltytaro-nobody :There was no such nickname
+<< :irc1.accum.se 369 SaltyTaro saltytaro-nobody :End of WHOWAS
+>> WHO SaltyTaro
+<< :irc1.accum.se 352 SaltyTaro * SaltyTaro 203.0.113.9 irc1.accum.se SaltyTaro Hs :0 Salty IRC Client
+<< :irc1.accum.se 315 SaltyTaro SaltyTaro :End of /WHO list.
+>> USERHOST SaltyTaro
+<< :irc1.accum.se 302 SaltyTaro :SaltyTaro=+SaltyTaro@203.0.113.9    
+>> ISON SaltyTaro NickServ saltytaro-nobody
+<< :irc1.accum.se 303 SaltyTaro :SaltyTaro NickServ 
+>> MODE SaltyTaro
+<< :irc1.accum.se 221 SaltyTaro +iwz
+>> AWAY :back soon
+<< :irc1.accum.se 306 SaltyTaro :You have been marked as being away
+>> AWAY
+<< :irc1.accum.se 305 SaltyTaro :You are no longer marked as being away
+>> JOIN #saltytaro-test
+<< :SaltyTaro!SaltyTaro@203.0.113.9 JOIN :#saltytaro-test
+<< :irc1.accum.se MODE #saltytaro-test +nt 
+<< :irc1.accum.se 353 SaltyTaro = #saltytaro-test :@SaltyTaro
+<< :irc1.accum.se 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> MODE #saltytaro-test
+<< :irc1.accum.se 324 SaltyTaro #saltytaro-test +nt 
+<< :irc1.accum.se 329 SaltyTaro #saltytaro-test 1796522674
+>> MODE #saltytaro-test +b
+<< :irc1.accum.se 368 SaltyTaro #saltytaro-test :End of Channel Ban List
+>> TOPIC #saltytaro-test :Testing a home-made IRC client
+<< :SaltyTaro!SaltyTaro@203.0.113.9 TOPIC #saltytaro-test :Testing a home-made IRC client
+>> TOPIC #saltytaro-test
+<< :irc1.accum.se 332 SaltyTaro #saltytaro-test :Testing a home-made IRC client
+<< :irc1.accum.se 333 SaltyTaro #saltytaro-test SaltyTaro!SaltyTaro@203.0.113.9 1796522678
+>> NAMES #saltytaro-test
+<< :irc1.accum.se 353 SaltyTaro = #saltytaro-test :@SaltyTaro
+<< :irc1.accum.se 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> WHO #saltytaro-test
+<< :irc1.accum.se 352 SaltyTaro #saltytaro-test SaltyTaro 203.0.113.9 irc1.accum.se SaltyTaro Hs@ :0 Salty IRC Client
+<< :irc1.accum.se 315 SaltyTaro #saltytaro-test :End of /WHO list.
+>> LIST #saltytaro-test
+<< :irc1.accum.se 421 SaltyTaro LIST :You must be connected for at least 60 seconds before you can use this command
+>> PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+>> PRIVMSG #saltytaro-test :ACTION waves
+>> NOTICE #saltytaro-test :a notice to the channel
+>> PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line 
+>> @+typing=active TAGMSG #saltytaro-test
+>> PRIVMSG SaltyTaro :talking to myself
+<< :SaltyTaro!SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :talking to myself
+>> NOTICE SaltyTaro :a notice to myself
+<< :SaltyTaro!SaltyTaro@203.0.113.9 NOTICE SaltyTaro :a notice to myself
+>> PRIVMSG SaltyTaro :VERSION
+<< :SaltyTaro!SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :VERSION
+>> PART #saltytaro-test :done testing
+<< :SaltyTaro!SaltyTaro@203.0.113.9 PART #saltytaro-test :done testing
+>> JOIN
+<< :irc1.accum.se 461 SaltyTaro JOIN :Not enough parameters
+>> JOIN saltytaro-test
+<< :irc1.accum.se 448 SaltyTaro saltytaro-test :Cannot join channel: Channel name must start with a hash mark (#)
+>> PART #saltytaro-nowhere
+<< :irc1.accum.se 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> TOPIC #saltytaro-nowhere
+<< :irc1.accum.se 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> PRIVMSG saltytaro-nobody :hi
+<< :irc1.accum.se 401 SaltyTaro saltytaro-nobody :No such nick/channel
+>> PRIVMSG
+<< :irc1.accum.se 411 SaltyTaro :No recipient given (PRIVMSG)
+>> PRIVMSG SaltyTaro
+<< :irc1.accum.se 412 SaltyTaro :No text to send
+>> NICK
+<< :irc1.accum.se 431 SaltyTaro :No nickname given
+>> NICK #bad
+<< :irc1.accum.se 432 SaltyTaro #bad :Nickname is unavailable: Illegal characters
+>> NICK NickServ
+<< :irc1.accum.se 432 SaltyTaro NickServ :Nickname is unavailable: Reserved for services
+>> MODE NickServ
+<< :irc1.accum.se 502 SaltyTaro :Cant change mode for other users
+>> SALTYTARO
+<< :irc1.accum.se 421 SaltyTaro SALTYTARO :Unknown command
+>> USER SaltyTaro 0 * :again
+<< :irc1.accum.se 462 SaltyTaro :You may not reregister
+>> CAP LIST
+<< :irc1.accum.se CAP SaltyTaro LIST :cap-notify
+>> PING :salty-1234
+<< :irc1.accum.se PONG irc1.accum.se :salty-1234
+>> QUIT :Goodbye
+<< ERROR :Closing Link: SaltyTaro[203.0.113.9] (Quit: Goodbye)

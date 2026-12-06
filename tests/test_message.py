@@ -22,6 +22,7 @@ from salty_irc_client.command_ids import IrcCommandName, IrcNumeric
 from salty_irc_client.message import (
     IrcCommand,
     IrcMessage,
+    IrcParameter,
     IrcParameters,
     IrcSource,
     IrcTag,
@@ -234,9 +235,11 @@ def message_from_case(case: JoinCase) -> IrcMessage:
     return IrcMessage(
         command=IrcCommand(case.verb),
         parameters=IrcParameters.from_values(case.params),
+        # msg-join.yaml: "tags with no value are an empty string".
         tags=IrcTags(
             tuple(
-                IrcTag(IrcTagKey.decode(key), value) for key, value in case.tags.items()
+                IrcTag(IrcTagKey.decode(key), value if value != "" else None)
+                for key, value in case.tags.items()
             )
         )
         if case.tags
@@ -433,14 +436,53 @@ def test_tag_key_name_accepts_ascii_letters_digits_hyphens(name: str) -> None:
     assert str(IrcTagKey(name)) == name
 
 
-@pytest.mark.parametrize("name", ["", "a_b", "a.b", "é", "K"])
-def test_tag_key_name_rejects_others(name: str) -> None:
-    """IRCv3 `<key_name>`: non-empty, and ONLY ascii letters, digits and hyphens.
-    U+00E9 is "e" with an acute accent; U+212A is KELVIN SIGN, which
-    case-insensitive Unicode matching treats as 'k'.
+@pytest.mark.parametrize("name", ["", "a_b", "a.b", "\u00e9", "\u212a"])
+def test_tag_key_name_outside_the_grammar_is_still_received(name: str) -> None:
+    """IRCv3: "Implementations MUST treat tag key names as case-sensitive opaque
+    identifiers and MUST NOT perform any validation that would reject the
+    message if an invalid tag key name is used." None of these fit
+    `<key_name>` (U+00E9 is "e" with an acute accent; U+212A is KELVIN SIGN),
+    but the message must still decode. The line is the spec's 3-tag example
+    with the first key name swapped.
+    """
+    line = f"@{name}=bbb;ccc;example.com/ddd=eee :nick!ident@host.com PRIVMSG me :Hello\r\n"
+    message = IrcMessage.decode(line)
+    assert message.tags is not None
+    assert message.tags.tags[0].key.identifier == name
+    assert message.parameters.values == ["me", "Hello"]
+
+
+@pytest.mark.parametrize("char", ["\0", "\r", "\n", " ", ";", "=", "/"])
+def test_tag_key_name_rejects_characters_that_end_it(char: str) -> None:
+    """IRCv3 grammar: tags are split on `;`, a key ends at `=` (`<tag> ::= <key>
+    ['=' <escaped_value>]`), the vendor ends at the last `/`, and the tags part
+    ends at SPACE; no part of a message may contain NUL, CR or LF. A key name
+    holding one of these can't be sent, because it would be read back as
+    something else.
     """
     with pytest.raises(ValueError):
-        _ = IrcTagKey(name)
+        _ = IrcTagKey(f"a{char}b")
+
+
+@pytest.mark.parametrize("char", ["\0", "\r", "\n", " ", ";", "="])
+def test_tag_vendor_rejects_characters_that_end_it(char: str) -> None:
+    """IRCv3: `<key> ::= [ <client_prefix> ] [ <vendor> '/' ] <key_name>`. Tags
+    are split on `;`, a key ends at `=`, the tags part ends at SPACE, and no
+    part of a message may hold NUL, CR or LF.
+    """
+    with pytest.raises(ValueError):
+        _ = IrcTagKey("foo", vendor=f"example{char}com")
+
+
+@pytest.mark.parametrize(("name", "vendor"), [("+foo", None), ("foo", "+example.com")])
+def test_tag_key_rejects_plus_without_client_prefix(
+    name: str, vendor: str | None
+) -> None:
+    """IRCv3: `<client_prefix> ::= '+'` comes first in a key, so a key without
+    the client prefix can't start with `+`: it would be read back as one.
+    """
+    with pytest.raises(ValueError):
+        _ = IrcTagKey(name, include_prefix=False, vendor=vendor)
 
 
 def test_tag_key_with_client_prefix_and_vendor() -> None:
@@ -707,6 +749,7 @@ def test_message_without_source_has_no_colon_prefix() -> None:
     ("server", "nick", "user", "host"),
     [
         pytest.param(None, None, None, None, id="nothing"),
+        pytest.param("", None, None, None, id="empty-server"),
         pytest.param("irc.example.com", "dan", None, None, id="server+nick"),
         pytest.param("irc.example.com", None, "d", None, id="server+user"),
         pytest.param("irc.example.com", None, None, "localhost", id="server+host"),
@@ -720,6 +763,7 @@ def test_source_shape(
     `source ::= <servername> / ( <nickname> [ "!" <user> ] [ "@" <host> ] )`
     `/` means exactly one of the two: a server name on its own, or a nickname
     (optionally with user and host). user/host only exist on the nickname side.
+    An empty string is no server name, as "Nicknames are non-empty strings".
     """
     with pytest.raises(ValueError):
         _ = IrcSource(server=server, nick=nick, user=user, host=host)
@@ -749,6 +793,46 @@ def test_nick_rejects_forbidden_first_character(bad: str) -> None:
     """
     with pytest.raises(ValueError):
         _ = IrcSource(nick=bad)
+
+
+@pytest.mark.parametrize("first", ["#", "&", "~", "@", "%", "+"])
+def test_nick_rejects_channel_or_membership_prefix(first: str) -> None:
+    """modern.ircdocs.horse, Clients: nicknames "MUST NOT start with a character
+    listed as a channel type, channel membership prefix, or prefix listed in the
+    IRCv3 multi-prefix Extension": the channel types `#` and `&`, and the
+    membership prefixes `~`, `@`, `%` and `+` (`&` is also the admin prefix).
+    """
+    with pytest.raises(ValueError):
+        _ = IrcSource(nick=f"{first}dan")
+
+
+@pytest.mark.parametrize("char", ["\0", "\r", "\n", " ", "!", "@"])
+def test_server_rejects(char: str) -> None:
+    """modern.ircdocs.horse: the source "starts with a (':', 0x3A) character"
+    and is followed by SPACE, and no part of a message may hold NUL, CR or LF.
+    `!` and `@` would make `source ::= <servername> / ( <nickname> [ "!" <user> ]
+    [ "@" <host> ] )` read it back as a nickname.
+    """
+    with pytest.raises(ValueError):
+        _ = IrcSource(server=f"irc{char}example.com")
+
+
+@pytest.mark.parametrize("char", ["\0", "\r", "\n", " "])
+def test_host_rejects_nul_cr_lf_space(char: str) -> None:
+    """modern.ircdocs.horse: the source ends at SPACE, and no part of a message
+    may hold NUL, CR or LF, so a host can't either.
+    """
+    with pytest.raises(ValueError):
+        _ = IrcSource(nick="dan", host=f"local{char}host")
+
+
+def test_user_rejects_at_sign() -> None:
+    """userhost-split.yaml splits the host off at the first `@` (e.g.
+    `coolguy!ag@net\x035w\x03ork.admin`), so a user containing `@` would be
+    read back with part of it in the host.
+    """
+    with pytest.raises(ValueError):
+        _ = IrcSource(nick="dan", user="d@n", host="localhost")
 
 
 @pytest.mark.parametrize("char", ["\0", "\r", "\n", " "])
@@ -788,12 +872,15 @@ def test_command_accepts_lowercase_letters() -> None:
     assert IrcCommand("foo").encode() == "foo"
 
 
-def test_command_accepts_no_letters() -> None:
-    """modern.ircdocs.horse: `command ::= letter* / 3digit`, and `*` allows zero
-    letters. (RFC 1459 and RFC 2812 require at least one: `1*letter`. This
-    client follows the modern spec.)
+def test_command_rejects_no_letters() -> None:
+    """modern.ircdocs.horse: `command ::= letter* / 3digit`, but the next
+    sentence is "The command must either be a valid IRC command or a numeric",
+    and an empty string is neither. RFC 1459 (`<letter> { <letter> }`) and
+    RFC 2812 (`1*letter`) both require at least one letter, and so does every
+    captured server line (tests/data/captures).
     """
-    assert IrcCommand("").encode() == ""
+    with pytest.raises(ValueError):
+        _ = IrcCommand("")
 
 
 @pytest.mark.parametrize(
@@ -903,12 +990,10 @@ ROUND_TRIP_TAGS = _unique(
 
 @pytest.mark.parametrize("tag", ROUND_TRIP_TAGS.values(), ids=ROUND_TRIP_TAGS.keys())
 def test_tag_round_trip(tag: IrcTag) -> None:
-    """Design requirement: IrcTag.decode(tag.encode()) has the same key and
-    value. An empty value may come back missing: IRCv3 "Implementations MUST
-    interpret empty tag values (e.g. foo=) as equivalent to missing tag values".
+    """Design requirement: IrcTag.decode(tag.encode()) gives back the same tag.
+    An empty value is sent as `key=`, so it comes back empty, not missing.
     """
-    decoded = IrcTag.decode(tag.encode())
-    assert (decoded.key, decoded.value or "") == (tag.key, tag.value or "")
+    assert IrcTag.decode(tag.encode()) == tag
 
 
 def _tags(pairs: dict[str, str]) -> IrcTags:
@@ -977,6 +1062,20 @@ def test_parameters_round_trip(params: list[str]) -> None:
     """
     decoded = IrcParameters.decode(IrcParameters.from_values(params).encode())
     assert decoded.values == params
+
+
+ROUND_TRIP_PARAMETER_VALUES = sorted(
+    {value for params in ROUND_TRIP_PARAMETERS.values() for value in params}
+)
+
+
+@pytest.mark.parametrize("value", ROUND_TRIP_PARAMETER_VALUES)
+def test_parameter_round_trip(value: str) -> None:
+    """Design requirement: IrcParameter.decode(parameter.encode()) gives back
+    the same parameter. The values are every parameter in the round trips above.
+    """
+    parameter = IrcParameter(value)
+    assert IrcParameter.decode(parameter.encode()) == parameter
 
 
 def _source_parts(source: IrcSource) -> tuple[str | None, ...]:

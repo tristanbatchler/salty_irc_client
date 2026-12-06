@@ -10,6 +10,13 @@ log = logging.getLogger("salty_irc_client.net")
 CONNECT_TIMEOUT_SECONDS = 10
 
 
+def decode_line(data: bytes) -> str:
+    try:
+        return data.decode("utf-8")
+    except UnicodeDecodeError:
+        return data.decode("latin-1")
+
+
 @dataclass(frozen=True)
 class Connection:
     server: str
@@ -34,11 +41,7 @@ class Connection:
             if not data:
                 return None
 
-            try:
-                line = data.decode("utf-8")
-            except UnicodeDecodeError:
-                line = data.decode("latin-1")
-
+            line = decode_line(data)
             if line == "\r\n":
                 continue
 

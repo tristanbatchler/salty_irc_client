@@ -1,0 +1,194 @@
+>> CAP LS 302
+>> NICK SaltyTaro
+>> USER SaltyTaro 0 * :Salty IRC Client
+<< :tantalum.libera.chat NOTICE * :*** Checking Ident
+<< :tantalum.libera.chat NOTICE * :*** Looking up your hostname...
+<< :tantalum.libera.chat NOTICE * :*** No Ident response
+<< :tantalum.libera.chat NOTICE * :*** Your hostname is invalid; ignoring hostname
+<< :tantalum.libera.chat CAP * LS :account-notify away-notify batch chghost extended-join multi-prefix sasl=ECDSA-NIST256P-CHALLENGE,EXTERNAL,PLAIN,SCRAM-SHA-512 tls account-tag cap-notify echo-message invite-notify labeled-response message-tags no-implicit-names server-time solanum.chat/identify-msg solanum.chat/oper solanum.chat/realhost
+>> CAP END
+<< :tantalum.libera.chat 001 SaltyTaro :Welcome to the Libera.Chat Internet Relay Chat Network SaltyTaro
+<< :tantalum.libera.chat 002 SaltyTaro :Your host is tantalum.libera.chat[93.158.237.2/6697], running version solanum-1.0-dev
+<< :tantalum.libera.chat 003 SaltyTaro :This server was created Fri Nov 13 2026 at 07:28:59 UTC
+<< :tantalum.libera.chat 004 SaltyTaro tantalum.libera.chat solanum-1.0-dev BDGIMQRSZaghiopsuwz BCFILMPQRSTbcefgijklmnopqrstuvz bkloveqjfI
+<< :tantalum.libera.chat 005 SaltyTaro ETRACE KNOCK SAFELIST ELIST=CMNTU MONITOR=100 FNC WHOX CALLERID=g ACCOUNTEXTBAN=a BOT=B CHANTYPES=# EXCEPTS :are supported by this server
+<< :tantalum.libera.chat 005 SaltyTaro INVEX CHANMODES=eIbq,k,flj,BCFLMPQRSTcgimnprstuz CHANLIMIT=#:250 PREFIX=(ov)@+ MAXLIST=bqeI:100 MODES=4 NETWORK=Libera.Chat STATUSMSG=@+ CASEMAPPING=rfc1459 NICKLEN=16 MAXNICKLEN=16 CHANNELLEN=50 :are supported by this server
+<< :tantalum.libera.chat 005 SaltyTaro TOPICLEN=390 DEAF=D TARGMAX=NAMES:1,LIST:1,KICK:1,WHOIS:1,PRIVMSG:4,NOTICE:4,ACCEPT:,MONITOR: EXTBAN=$,agjrxz CLIENTTAGDENY=*,-channel-context,-typing :are supported by this server
+<< :tantalum.libera.chat 251 SaltyTaro :There are 55 users and 30227 invisible on 30 servers
+<< :tantalum.libera.chat 252 SaltyTaro 34 :IRC Operators online
+<< :tantalum.libera.chat 253 SaltyTaro 61 :unknown connection(s)
+<< :tantalum.libera.chat 254 SaltyTaro 22333 :channels formed
+<< :tantalum.libera.chat 255 SaltyTaro :I have 2152 clients and 1 servers
+<< :tantalum.libera.chat 265 SaltyTaro 2152 2527 :Current local users 2152, max 2527
+<< :tantalum.libera.chat 266 SaltyTaro 30282 32146 :Current global users 30282, max 32146
+<< :tantalum.libera.chat 250 SaltyTaro :Highest connection count: 2528 (2527 clients) (83115 connections received)
+<< :tantalum.libera.chat 375 SaltyTaro :- tantalum.libera.chat Message of the Day - 
+<< :tantalum.libera.chat 372 SaltyTaro :- This server provided by Hyperfilter (https://hyperfilter.com)
+<< :tantalum.libera.chat 372 SaltyTaro :-  
+<< :tantalum.libera.chat 372 SaltyTaro :-  
+<< :tantalum.libera.chat 372 SaltyTaro :- Welcome to Libera Chat, the IRC network for
+<< :tantalum.libera.chat 372 SaltyTaro :- free & open-source software and peer directed projects.
+<< :tantalum.libera.chat 372 SaltyTaro :-  
+<< :tantalum.libera.chat 372 SaltyTaro :- Use of Libera Chat is governed by our network policies.
+<< :tantalum.libera.chat 372 SaltyTaro :-  
+<< :tantalum.libera.chat 372 SaltyTaro :- To reduce network abuses we perform open proxy checks
+<< :tantalum.libera.chat 372 SaltyTaro :- on hosts at connection time.
+<< :tantalum.libera.chat 372 SaltyTaro :-  
+<< :tantalum.libera.chat 372 SaltyTaro :- Please visit us in #libera for questions and support.
+<< :tantalum.libera.chat 372 SaltyTaro :-  
+<< :tantalum.libera.chat 372 SaltyTaro :- Website and documentation:  https://libera.chat
+<< :tantalum.libera.chat 372 SaltyTaro :- Webchat:                    https://web.libera.chat
+<< :tantalum.libera.chat 372 SaltyTaro :- Network policies:           https://libera.chat/policies
+<< :tantalum.libera.chat 372 SaltyTaro :- Email:                      support@libera.chat
+<< :tantalum.libera.chat 376 SaltyTaro :End of /MOTD command.
+<< :SaltyTaro MODE SaltyTaro :+Ziw
+>> VERSION
+<< :tantalum.libera.chat 351 SaltyTaro solanum-1.0-dev(20261107-92afd034). tantalum.libera.chat :eIKMpS6 TS6ow
+<< :tantalum.libera.chat 005 SaltyTaro ETRACE KNOCK SAFELIST ELIST=CMNTU MONITOR=100 FNC WHOX CALLERID=g ACCOUNTEXTBAN=a BOT=B CHANTYPES=# EXCEPTS :are supported by this server
+<< :tantalum.libera.chat 005 SaltyTaro INVEX CHANMODES=eIbq,k,flj,BCFLMPQRSTcgimnprstuz CHANLIMIT=#:250 PREFIX=(ov)@+ MAXLIST=bqeI:100 MODES=4 NETWORK=Libera.Chat STATUSMSG=@+ CASEMAPPING=rfc1459 NICKLEN=16 MAXNICKLEN=16 CHANNELLEN=50 :are supported by this server
+<< :tantalum.libera.chat 005 SaltyTaro TOPICLEN=390 DEAF=D TARGMAX=NAMES:1,LIST:1,KICK:1,WHOIS:1,PRIVMSG:4,NOTICE:4,ACCEPT:,MONITOR: EXTBAN=$,agjrxz CLIENTTAGDENY=*,-channel-context,-typing :are supported by this server
+>> TIME
+<< :tantalum.libera.chat 391 SaltyTaro tantalum.libera.chat :Sunday December 6 2026 -- 01:45:50 +00:00
+>> ADMIN
+<< :tantalum.libera.chat 256 SaltyTaro tantalum.libera.chat :Administrative info
+<< :tantalum.libera.chat 257 SaltyTaro :You're using Libera Chat! For assistance, please '/stats p' and message someone on the list
+<< :tantalum.libera.chat 258 SaltyTaro :For further assistance, please see https://libera.chat/, or email
+<< :tantalum.libera.chat 259 SaltyTaro :support@libera.chat
+>> LUSERS
+<< :tantalum.libera.chat 251 SaltyTaro :There are 55 users and 30224 invisible on 30 servers
+<< :tantalum.libera.chat 252 SaltyTaro 34 :IRC Operators online
+<< :tantalum.libera.chat 253 SaltyTaro 65 :unknown connection(s)
+<< :tantalum.libera.chat 254 SaltyTaro 22333 :channels formed
+<< :tantalum.libera.chat 255 SaltyTaro :I have 2152 clients and 1 servers
+<< :tantalum.libera.chat 265 SaltyTaro 2152 2527 :Current local users 2152, max 2527
+<< :tantalum.libera.chat 266 SaltyTaro 30279 32146 :Current global users 30279, max 32146
+<< :tantalum.libera.chat 250 SaltyTaro :Highest connection count: 2528 (2527 clients) (83115 connections received)
+>> LINKS
+<< :tantalum.libera.chat 364 SaltyTaro services. tantalum.libera.chat :1 Atheme IRC Services
+<< :tantalum.libera.chat 364 SaltyTaro tantalum.libera.chat tantalum.libera.chat :0 Amsterdam, NL
+<< :tantalum.libera.chat 365 SaltyTaro * :End of /LINKS list.
+>> HELP
+<< :tantalum.libera.chat 704 SaltyTaro index :Help topics available to users:
+<< :tantalum.libera.chat 705 SaltyTaro index : 
+<< :tantalum.libera.chat 705 SaltyTaro index :ACCEPT          ADMIN           AWAY            BATCH
+<< :tantalum.libera.chat 705 SaltyTaro index :CHALLENGE       CHANTRACE       CMODE           CREDITS
+<< :tantalum.libera.chat 705 SaltyTaro index :ERROR           EXTBAN          FINDFORWARDS    HELP
+<< :tantalum.libera.chat 705 SaltyTaro index :INFO            INVITE          ISON            JOIN
+<< :tantalum.libera.chat 705 SaltyTaro index :KICK            KNOCK           LINKS           LIST
+<< :tantalum.libera.chat 705 SaltyTaro index :LUSERS          MAP             MONITOR         MOTD
+<< :tantalum.libera.chat 705 SaltyTaro index :NAMES           NICK            NOTICE          OPER
+<< :tantalum.libera.chat 705 SaltyTaro index :PART            PASS            PING            PONG
+<< :tantalum.libera.chat 705 SaltyTaro index :PRIVMSG         QUIT            STATS           TAGMSG
+<< :tantalum.libera.chat 705 SaltyTaro index :TIME            TOPIC           TRACE           UMODE
+<< :tantalum.libera.chat 705 SaltyTaro index :USER            USERHOST        USERS           VERSION
+<< :tantalum.libera.chat 705 SaltyTaro index :WHO             WHOIS           WHOWAS
+<< :tantalum.libera.chat 706 SaltyTaro index :End of /HELP.
+>> WHOIS SaltyTaro
+<< :tantalum.libera.chat 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :tantalum.libera.chat 312 SaltyTaro SaltyTaro tantalum.libera.chat :Amsterdam, NL
+<< :tantalum.libera.chat 671 SaltyTaro SaltyTaro :is using a secure connection [TLSv1.3, TLS_AES_256_GCM_SHA384]
+<< :tantalum.libera.chat 338 SaltyTaro SaltyTaro 203.0.113.9 :actually using host
+<< :tantalum.libera.chat 317 SaltyTaro SaltyTaro 14 1796521543 :seconds idle, signon time
+<< :tantalum.libera.chat 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS SaltyTaro SaltyTaro
+<< :tantalum.libera.chat 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :tantalum.libera.chat 312 SaltyTaro SaltyTaro tantalum.libera.chat :Amsterdam, NL
+<< :tantalum.libera.chat 671 SaltyTaro SaltyTaro :is using a secure connection [TLSv1.3, TLS_AES_256_GCM_SHA384]
+<< :tantalum.libera.chat 338 SaltyTaro SaltyTaro 203.0.113.9 :actually using host
+<< :tantalum.libera.chat 317 SaltyTaro SaltyTaro 16 1796521543 :seconds idle, signon time
+<< :tantalum.libera.chat 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS NickServ
+<< :tantalum.libera.chat 311 SaltyTaro NickServ NickServ services.libera.chat * :Nickname Services
+<< :tantalum.libera.chat 312 SaltyTaro NickServ services. :Atheme IRC Services
+<< :tantalum.libera.chat 313 SaltyTaro NickServ :is a Network Service
+<< :tantalum.libera.chat 318 SaltyTaro NickServ :End of /WHOIS list.
+>> WHOIS saltytaro-nobody
+<< :tantalum.libera.chat 401 SaltyTaro saltytaro-nobody :No such nick/channel
+<< :tantalum.libera.chat 318 SaltyTaro saltytaro-nobody :End of /WHOIS list.
+>> WHOWAS saltytaro-nobody
+<< :tantalum.libera.chat 406 SaltyTaro saltytaro-nobody :There was no such nickname
+<< :tantalum.libera.chat 369 SaltyTaro saltytaro-nobody :End of WHOWAS
+>> WHO SaltyTaro
+<< :tantalum.libera.chat 352 SaltyTaro * ~SaltyTaro 203.0.113.9 tantalum.libera.chat SaltyTaro H :0 Salty IRC Client
+<< :tantalum.libera.chat 315 SaltyTaro SaltyTaro :End of /WHO list.
+>> USERHOST SaltyTaro
+<< :tantalum.libera.chat 302 SaltyTaro :SaltyTaro=+~SaltyTaro@203.0.113.9 
+>> ISON SaltyTaro NickServ saltytaro-nobody
+<< :tantalum.libera.chat 303 SaltyTaro :SaltyTaro NickServ 
+>> MODE SaltyTaro
+<< :tantalum.libera.chat 221 SaltyTaro +Ziw
+>> AWAY :back soon
+<< :tantalum.libera.chat 306 SaltyTaro :You have been marked as being away
+>> AWAY
+<< :tantalum.libera.chat 305 SaltyTaro :You are no longer marked as being away
+>> JOIN #saltytaro-test
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 JOIN #saltytaro-test
+<< :tantalum.libera.chat MODE #saltytaro-test +Cnst
+<< :tantalum.libera.chat 353 SaltyTaro @ #saltytaro-test :@SaltyTaro
+<< :tantalum.libera.chat 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> MODE #saltytaro-test
+<< :tantalum.libera.chat 324 SaltyTaro #saltytaro-test +Cnst
+<< :tantalum.libera.chat 329 SaltyTaro #saltytaro-test 1796521574
+>> MODE #saltytaro-test +b
+<< :tantalum.libera.chat 368 SaltyTaro #saltytaro-test :End of Channel Ban List
+>> TOPIC #saltytaro-test :Testing a home-made IRC client
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 TOPIC #saltytaro-test :Testing a home-made IRC client
+>> TOPIC #saltytaro-test
+<< :tantalum.libera.chat 332 SaltyTaro #saltytaro-test :Testing a home-made IRC client
+<< :tantalum.libera.chat 333 SaltyTaro #saltytaro-test SaltyTaro!~SaltyTaro@203.0.113.9 1796521578
+>> NAMES #saltytaro-test
+<< :tantalum.libera.chat 353 SaltyTaro @ #saltytaro-test :@SaltyTaro
+<< :tantalum.libera.chat 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> WHO #saltytaro-test
+<< :tantalum.libera.chat 352 SaltyTaro #saltytaro-test ~SaltyTaro 203.0.113.9 tantalum.libera.chat SaltyTaro H@ :0 Salty IRC Client
+<< :tantalum.libera.chat 315 SaltyTaro #saltytaro-test :End of /WHO list.
+>> LIST #saltytaro-test
+<< :tantalum.libera.chat 321 SaltyTaro Channel :Users  Name
+<< :tantalum.libera.chat 322 SaltyTaro #saltytaro-test 1 :Testing a home-made IRC client
+<< :tantalum.libera.chat 323 SaltyTaro :End of /LIST
+>> PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+>> PRIVMSG #saltytaro-test :ACTION waves
+>> NOTICE #saltytaro-test :a notice to the channel
+>> PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line 
+>> @+typing=active TAGMSG #saltytaro-test
+>> PRIVMSG SaltyTaro :talking to myself
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :talking to myself
+>> NOTICE SaltyTaro :a notice to myself
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 NOTICE SaltyTaro :a notice to myself
+>> PRIVMSG SaltyTaro :VERSION
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :VERSION
+>> PART #saltytaro-test :done testing
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PART #saltytaro-test :done testing
+>> JOIN
+<< :tantalum.libera.chat 461 SaltyTaro JOIN :Not enough parameters
+>> JOIN saltytaro-test
+<< :tantalum.libera.chat 403 SaltyTaro saltytaro-test :No such channel
+>> PART #saltytaro-nowhere
+<< :tantalum.libera.chat 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> TOPIC #saltytaro-nowhere
+<< :tantalum.libera.chat 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> PRIVMSG saltytaro-nobody :hi
+<< :tantalum.libera.chat 401 SaltyTaro saltytaro-nobody :No such nick/channel
+>> PRIVMSG
+<< :tantalum.libera.chat 411 SaltyTaro :No recipient given (PRIVMSG)
+>> PRIVMSG SaltyTaro
+<< :tantalum.libera.chat 412 SaltyTaro :No text to send
+>> NICK
+<< :tantalum.libera.chat 431 SaltyTaro :No nickname given
+>> NICK #bad
+<< :tantalum.libera.chat 432 SaltyTaro #bad :Erroneous Nickname
+>> NICK NickServ
+<< :tantalum.libera.chat 432 SaltyTaro NickServ :Erroneous Nickname
+>> MODE NickServ
+<< :tantalum.libera.chat 502 SaltyTaro :Can't change mode for other users
+>> SALTYTARO
+<< :tantalum.libera.chat 421 SaltyTaro SALTYTARO :Unknown command
+>> USER SaltyTaro 0 * :again
+<< :tantalum.libera.chat 462 SaltyTaro :You are already connected and cannot handshake again
+>> CAP LIST
+<< :tantalum.libera.chat CAP SaltyTaro LIST :cap-notify
+>> PING :salty-1234
+<< :tantalum.libera.chat PONG tantalum.libera.chat :salty-1234
+>> QUIT :Goodbye
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 QUIT :Client Quit
+<< ERROR :Closing Link: 203.0.113.9 (Client Quit)

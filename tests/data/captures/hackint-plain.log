@@ -1,0 +1,211 @@
+>> CAP LS 302
+>> NICK SaltyTaro
+>> USER SaltyTaro 0 * :Salty IRC Client
+<< :vindobona.hackint.org NOTICE * :*** Checking Ident
+<< :vindobona.hackint.org NOTICE * :*** Looking up your hostname...
+<< :vindobona.hackint.org NOTICE * :*** Your hostname is invalid; ignoring hostname
+<< :vindobona.hackint.org NOTICE * :*** No Ident response
+<< :vindobona.hackint.org CAP * LS :account-notify away-notify batch chghost extended-join multi-prefix sasl=PLAIN,AUTHCOOKIE,EXTERNAL,ECDSA-NIST256P-CHALLENGE tls userhost-in-names account-tag cap-notify echo-message labeled-response message-tags no-implicit-names server-time
+>> CAP END
+<< PING :9F38E9EB
+>> PONG :9F38E9EB
+<< :vindobona.hackint.org 001 SaltyTaro :Welcome to the hackint Internet Relay Chat Network SaltyTaro
+<< :vindobona.hackint.org 002 SaltyTaro :Your host is vindobona.hackint.org[0.0.0.0/6697], running version solanum-1.0-dev
+<< :vindobona.hackint.org 003 SaltyTaro :This server was created Tue Nov 17 2026 at 12:47:28 UTC
+<< :vindobona.hackint.org 004 SaltyTaro vindobona.hackint.org solanum-1.0-dev DGMQRSZagioswxz CFILPQbcefgijklmnopqrstvz bkloveqjfI
+<< :vindobona.hackint.org 005 SaltyTaro ETRACE KNOCK SAFELIST ELIST=CMNTU MONITOR=100 FNC WHOX CALLERID=g ACCOUNTEXTBAN=a CHANTYPES=# EXCEPTS INVEX :are supported by this server
+<< :vindobona.hackint.org 005 SaltyTaro CHANMODES=eIbq,k,flj,CFLPQcgimnprstz CHANLIMIT=#:256 PREFIX=(ov)@+ MAXLIST=bqeI:100 MODES=4 NETWORK=hackint STATUSMSG=@+ CASEMAPPING=rfc1459 NICKLEN=31 MAXNICKLEN=31 CHANNELLEN=50 TOPICLEN=390 :are supported by this server
+<< :vindobona.hackint.org 005 SaltyTaro DEAF=D TARGMAX=NAMES:1,LIST:1,KICK:1,WHOIS:1,PRIVMSG:4,NOTICE:4,ACCEPT:,MONITOR: EXTBAN=$,acjorx CLIENTTAGDENY=*,-typing,-reply,-channel-context :are supported by this server
+<< :vindobona.hackint.org 251 SaltyTaro :There are 7 users and 5320 invisible on 9 servers
+<< :vindobona.hackint.org 252 SaltyTaro 7 :IRC Operators online
+<< :vindobona.hackint.org 254 SaltyTaro 1974 :channels formed
+<< :vindobona.hackint.org 255 SaltyTaro :I have 419 clients and 1 servers
+<< :vindobona.hackint.org 265 SaltyTaro 419 420 :Current local users 419, max 420
+<< :vindobona.hackint.org 266 SaltyTaro 5327 5694 :Current global users 5327, max 5694
+<< :vindobona.hackint.org 250 SaltyTaro :Highest connection count: 421 (420 clients) (6477 connections received)
+<< :vindobona.hackint.org 375 SaltyTaro :- vindobona.hackint.org Message of the Day - 
+<< :vindobona.hackint.org 372 SaltyTaro :-                  __               __
+<< :vindobona.hackint.org 372 SaltyTaro :-                 / /_  ____ ______/ /__
+<< :vindobona.hackint.org 372 SaltyTaro :-                / __ \/ __ `/ ___/ //_/
+<< :vindobona.hackint.org 372 SaltyTaro :-               / / / / /_/ / /__/ ,<           __
+<< :vindobona.hackint.org 372 SaltyTaro :-              /_/ /_/\__,_/\___/_/|_| (*)___  / /_
+<< :vindobona.hackint.org 372 SaltyTaro :-                                     / / __ \/ __/
+<< :vindobona.hackint.org 372 SaltyTaro :-                                    / / / / / /_
+<< :vindobona.hackint.org 372 SaltyTaro :-             https://hackint.org   /_/_/ /_/\__/
+<< :vindobona.hackint.org 372 SaltyTaro :-             https://hackint.eu
+<< :vindobona.hackint.org 372 SaltyTaro :- ======================================================================
+<< :vindobona.hackint.org 372 SaltyTaro :-  
+<< :vindobona.hackint.org 372 SaltyTaro :- Welcome to the European part of the hackint IRC Network! Hackint is
+<< :vindobona.hackint.org 372 SaltyTaro :- a communications  network  for  the  hacker community of the world.
+<< :vindobona.hackint.org 372 SaltyTaro :- This is the other half the world making a connection between friends
+<< :vindobona.hackint.org 372 SaltyTaro :- and like-minded people all over the world. You are in Vienna, Austria.
+<< :vindobona.hackint.org 372 SaltyTaro :- This Server is run by Fusl.
+<< :vindobona.hackint.org 372 SaltyTaro :-  
+<< :vindobona.hackint.org 372 SaltyTaro :- Vindobona, the ever-green danube haven.
+<< :vindobona.hackint.org 372 SaltyTaro :-  
+<< :vindobona.hackint.org 372 SaltyTaro :- Please check out our website, https://hackint.org, for up to date
+<< :vindobona.hackint.org 372 SaltyTaro :- information about hackint. Highly recommended reading is our FAQ,
+<< :vindobona.hackint.org 372 SaltyTaro :- which can be found at https://www.hackint.org/faq.html
+<< :vindobona.hackint.org 372 SaltyTaro :- For IRC related support, visit #hackint.
+<< :vindobona.hackint.org 372 SaltyTaro :-  
+<< :vindobona.hackint.org 372 SaltyTaro :- We would like to remind you that unauthorized public logging of
+<< :vindobona.hackint.org 372 SaltyTaro :- channels on this network is prohibited.  Public channel logging should
+<< :vindobona.hackint.org 372 SaltyTaro :- only take place where the channel owner(s) have requested this and all
+<< :vindobona.hackint.org 372 SaltyTaro :- users of the channel are made aware of it.
+<< :vindobona.hackint.org 372 SaltyTaro :-  
+<< :vindobona.hackint.org 372 SaltyTaro :- hackint runs an open proxy scanner. Your use of the network indicates
+<< :vindobona.hackint.org 372 SaltyTaro :- your acceptance of this policy.
+<< :vindobona.hackint.org 372 SaltyTaro :-  
+<< :vindobona.hackint.org 372 SaltyTaro :- This server, its staff and the people hosting it are not responsible
+<< :vindobona.hackint.org 372 SaltyTaro :- for the content that passes through this server.
+<< :vindobona.hackint.org 372 SaltyTaro :-  
+<< :vindobona.hackint.org 372 SaltyTaro :- Thank you for using hackint!
+<< :vindobona.hackint.org 376 SaltyTaro :End of /MOTD command.
+<< :SaltyTaro MODE SaltyTaro :+Zi
+>> VERSION
+<< :vindobona.hackint.org 351 SaltyTaro solanum-1.0-dev(20261016-394c9649). vindobona.hackint.org :eIKMpS6 TS6ow
+<< :vindobona.hackint.org 005 SaltyTaro ETRACE KNOCK SAFELIST ELIST=CMNTU MONITOR=100 FNC WHOX CALLERID=g ACCOUNTEXTBAN=a CHANTYPES=# EXCEPTS INVEX :are supported by this server
+<< :vindobona.hackint.org 005 SaltyTaro CHANMODES=eIbq,k,flj,CFLPQcgimnprstz CHANLIMIT=#:256 PREFIX=(ov)@+ MAXLIST=bqeI:100 MODES=4 NETWORK=hackint STATUSMSG=@+ CASEMAPPING=rfc1459 NICKLEN=31 MAXNICKLEN=31 CHANNELLEN=50 TOPICLEN=390 :are supported by this server
+<< :vindobona.hackint.org 005 SaltyTaro DEAF=D TARGMAX=NAMES:1,LIST:1,KICK:1,WHOIS:1,PRIVMSG:4,NOTICE:4,ACCEPT:,MONITOR: EXTBAN=$,acjorx CLIENTTAGDENY=*,-typing,-reply,-channel-context :are supported by this server
+>> TIME
+<< :vindobona.hackint.org 391 SaltyTaro vindobona.hackint.org :Sunday December 6 2026 -- 01:45:48 +00:00
+>> ADMIN
+<< :vindobona.hackint.org 256 SaltyTaro vindobona.hackint.org :Administrative info
+<< :vindobona.hackint.org 257 SaltyTaro :Fusl
+<< :vindobona.hackint.org 258 SaltyTaro :Ask in #hackint
+<< :vindobona.hackint.org 259 SaltyTaro :staff@hackint.org
+>> LUSERS
+<< :vindobona.hackint.org 251 SaltyTaro :There are 7 users and 5320 invisible on 9 servers
+<< :vindobona.hackint.org 252 SaltyTaro 7 :IRC Operators online
+<< :vindobona.hackint.org 253 SaltyTaro 2 :unknown connection(s)
+<< :vindobona.hackint.org 254 SaltyTaro 1974 :channels formed
+<< :vindobona.hackint.org 255 SaltyTaro :I have 419 clients and 1 servers
+<< :vindobona.hackint.org 265 SaltyTaro 419 420 :Current local users 419, max 420
+<< :vindobona.hackint.org 266 SaltyTaro 5327 5694 :Current global users 5327, max 5694
+<< :vindobona.hackint.org 250 SaltyTaro :Highest connection count: 421 (420 clients) (6477 connections received)
+>> LINKS
+<< :vindobona.hackint.org 364 SaltyTaro vindobona.hackint.org vindobona.hackint.org :0 The HackINT irc network
+<< :vindobona.hackint.org 365 SaltyTaro * :End of /LINKS list.
+>> HELP
+<< :vindobona.hackint.org 704 SaltyTaro index :Help topics available to users:
+<< :vindobona.hackint.org 705 SaltyTaro index : 
+<< :vindobona.hackint.org 705 SaltyTaro index :ACCEPT          ADMIN           AWAY            BATCH
+<< :vindobona.hackint.org 705 SaltyTaro index :CHALLENGE       CHANTRACE       CMODE           CREDITS
+<< :vindobona.hackint.org 705 SaltyTaro index :ERROR           EXTBAN          FINDFORWARDS    HELP
+<< :vindobona.hackint.org 705 SaltyTaro index :INFO            INVITE          ISON            JOIN
+<< :vindobona.hackint.org 705 SaltyTaro index :KICK            KNOCK           LINKS           LIST
+<< :vindobona.hackint.org 705 SaltyTaro index :LUSERS          MAP             MONITOR         MOTD
+<< :vindobona.hackint.org 705 SaltyTaro index :NAMES           NICK            NOTICE          OPER
+<< :vindobona.hackint.org 705 SaltyTaro index :PART            PASS            PING            PONG
+<< :vindobona.hackint.org 705 SaltyTaro index :PRIVMSG         QUIT            STATS           TAGMSG
+<< :vindobona.hackint.org 705 SaltyTaro index :TIME            TOPIC           TRACE           UMODE
+<< :vindobona.hackint.org 705 SaltyTaro index :USER            USERHOST        USERS           VERSION
+<< :vindobona.hackint.org 705 SaltyTaro index :WHO             WHOIS           WHOWAS
+<< :vindobona.hackint.org 706 SaltyTaro index :End of /HELP.
+>> WHOIS SaltyTaro
+<< :vindobona.hackint.org 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :vindobona.hackint.org 312 SaltyTaro SaltyTaro vindobona.hackint.org :The HackINT irc network
+<< :vindobona.hackint.org 671 SaltyTaro SaltyTaro :is using a secure connection [TLSv1.3, TLS_AES_256_GCM_SHA384]
+<< :vindobona.hackint.org 317 SaltyTaro SaltyTaro 14 1796521541 :seconds idle, signon time
+<< :vindobona.hackint.org 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS SaltyTaro SaltyTaro
+<< :vindobona.hackint.org 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :vindobona.hackint.org 312 SaltyTaro SaltyTaro vindobona.hackint.org :The HackINT irc network
+<< :vindobona.hackint.org 671 SaltyTaro SaltyTaro :is using a secure connection [TLSv1.3, TLS_AES_256_GCM_SHA384]
+<< :vindobona.hackint.org 317 SaltyTaro SaltyTaro 16 1796521541 :seconds idle, signon time
+<< :vindobona.hackint.org 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS NickServ
+<< :vindobona.hackint.org 311 SaltyTaro NickServ NickServ services.hackint.org * :Nickname Services
+<< :vindobona.hackint.org 312 SaltyTaro NickServ services.hackint.org :Atheme IRC Services
+<< :vindobona.hackint.org 313 SaltyTaro NickServ :is a Network Service
+<< :vindobona.hackint.org 318 SaltyTaro NickServ :End of /WHOIS list.
+>> WHOIS saltytaro-nobody
+<< :vindobona.hackint.org 401 SaltyTaro saltytaro-nobody :No such nick/channel
+<< :vindobona.hackint.org 318 SaltyTaro saltytaro-nobody :End of /WHOIS list.
+>> WHOWAS saltytaro-nobody
+<< :vindobona.hackint.org 406 SaltyTaro saltytaro-nobody :There was no such nickname
+<< :vindobona.hackint.org 369 SaltyTaro saltytaro-nobody :End of WHOWAS
+>> WHO SaltyTaro
+<< :vindobona.hackint.org 352 SaltyTaro * ~SaltyTaro 203.0.113.9 vindobona.hackint.org SaltyTaro H :0 Salty IRC Client
+<< :vindobona.hackint.org 315 SaltyTaro SaltyTaro :End of /WHO list.
+>> USERHOST SaltyTaro
+<< :vindobona.hackint.org 302 SaltyTaro :SaltyTaro=+~SaltyTaro@203.0.113.9 
+>> ISON SaltyTaro NickServ saltytaro-nobody
+<< :vindobona.hackint.org 303 SaltyTaro :SaltyTaro NickServ 
+>> MODE SaltyTaro
+<< :vindobona.hackint.org 221 SaltyTaro +Zi
+>> AWAY :back soon
+<< :vindobona.hackint.org 306 SaltyTaro :You have been marked as being away
+>> AWAY
+<< :vindobona.hackint.org 305 SaltyTaro :You are no longer marked as being away
+>> JOIN #saltytaro-test
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 JOIN #saltytaro-test
+<< :vindobona.hackint.org MODE #saltytaro-test +nst
+<< :vindobona.hackint.org 353 SaltyTaro @ #saltytaro-test :@SaltyTaro
+<< :vindobona.hackint.org 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> MODE #saltytaro-test
+<< :vindobona.hackint.org 324 SaltyTaro #saltytaro-test +nst
+<< :vindobona.hackint.org 329 SaltyTaro #saltytaro-test 1796521572
+>> MODE #saltytaro-test +b
+<< :vindobona.hackint.org 368 SaltyTaro #saltytaro-test :End of Channel Ban List
+>> TOPIC #saltytaro-test :Testing a home-made IRC client
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 TOPIC #saltytaro-test :Testing a home-made IRC client
+>> TOPIC #saltytaro-test
+<< :vindobona.hackint.org 332 SaltyTaro #saltytaro-test :Testing a home-made IRC client
+<< :vindobona.hackint.org 333 SaltyTaro #saltytaro-test SaltyTaro!~SaltyTaro@203.0.113.9 1796521577
+>> NAMES #saltytaro-test
+<< :vindobona.hackint.org 353 SaltyTaro @ #saltytaro-test :@SaltyTaro
+<< :vindobona.hackint.org 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> WHO #saltytaro-test
+<< :vindobona.hackint.org 352 SaltyTaro #saltytaro-test ~SaltyTaro 203.0.113.9 vindobona.hackint.org SaltyTaro H@ :0 Salty IRC Client
+<< :vindobona.hackint.org 315 SaltyTaro #saltytaro-test :End of /WHO list.
+>> LIST #saltytaro-test
+<< :vindobona.hackint.org 321 SaltyTaro Channel :Users  Name
+<< :vindobona.hackint.org 322 SaltyTaro #saltytaro-test 1 :Testing a home-made IRC client
+<< :vindobona.hackint.org 323 SaltyTaro :End of /LIST
+>> PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+>> PRIVMSG #saltytaro-test :ACTION waves
+>> NOTICE #saltytaro-test :a notice to the channel
+>> PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line 
+>> @+typing=active TAGMSG #saltytaro-test
+>> PRIVMSG SaltyTaro :talking to myself
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :talking to myself
+>> NOTICE SaltyTaro :a notice to myself
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 NOTICE SaltyTaro :a notice to myself
+>> PRIVMSG SaltyTaro :VERSION
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :VERSION
+>> PART #saltytaro-test :done testing
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PART #saltytaro-test :done testing
+>> JOIN
+<< :vindobona.hackint.org 461 SaltyTaro JOIN :Not enough parameters
+>> JOIN saltytaro-test
+<< :vindobona.hackint.org 403 SaltyTaro saltytaro-test :No such channel
+>> PART #saltytaro-nowhere
+<< :vindobona.hackint.org 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> TOPIC #saltytaro-nowhere
+<< :vindobona.hackint.org 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> PRIVMSG saltytaro-nobody :hi
+<< :vindobona.hackint.org 401 SaltyTaro saltytaro-nobody :No such nick/channel
+>> PRIVMSG
+<< :vindobona.hackint.org 411 SaltyTaro :No recipient given (PRIVMSG)
+>> PRIVMSG SaltyTaro
+<< :vindobona.hackint.org 412 SaltyTaro :No text to send
+>> NICK
+<< :vindobona.hackint.org 431 SaltyTaro :No nickname given
+>> NICK #bad
+<< :vindobona.hackint.org 432 SaltyTaro #bad :Erroneous Nickname
+>> NICK NickServ
+<< :vindobona.hackint.org 433 SaltyTaro NickServ :Nickname is already in use.
+>> MODE NickServ
+<< :vindobona.hackint.org 502 SaltyTaro :Can't change mode for other users
+>> SALTYTARO
+<< :vindobona.hackint.org 421 SaltyTaro SALTYTARO :Unknown command
+>> USER SaltyTaro 0 * :again
+<< :vindobona.hackint.org 462 SaltyTaro :You are already connected and cannot handshake again
+>> CAP LIST
+<< :vindobona.hackint.org CAP SaltyTaro LIST :cap-notify
+>> PING :salty-1234
+<< :vindobona.hackint.org PONG vindobona.hackint.org :salty-1234
+>> QUIT :Goodbye
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 QUIT :Client Quit
+<< ERROR :Closing Link: 203.0.113.9 (Client Quit)

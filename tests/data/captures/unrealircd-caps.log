@@ -1,0 +1,226 @@
+>> CAP LS 302
+>> NICK SaltyTaro
+>> USER SaltyTaro 0 * :Salty IRC Client
+<< :irc3.unrealircd.org CAP * LS * :sts=port=6697,duration=2592000 unrealircd.org/link-security=2 unrealircd.org/plaintext-policy=user=deny,oper=deny,server=deny unrealircd.org/history-storage=memory,disk=encrypted draft/multiline=max-bytes=1500,max-lines=7 away-notify invite-notify extended-join userhost-in-names multi-prefix cap-notify sasl=EXTERNAL,PLAIN setname tls chghost account-notify message-tags batch server-time account-tag echo-message labeled-response draft/chathistory extended-monitor
+<< :irc3.unrealircd.org CAP * LS :standard-replies no-implicit-names draft/no-implicit-names draft/extended-isupport unrealircd.org/json-log
+>> CAP REQ :account-notify account-tag away-notify batch cap-notify chghost echo-message extended-join invite-notify labeled-response message-tags multi-prefix server-time setname userhost-in-names
+<< PING :3254D7CA
+>> PONG :3254D7CA
+<< :irc3.unrealircd.org CAP SaltyTaro ACK :account-notify account-tag away-notify batch cap-notify chghost echo-message extended-join invite-notify labeled-response message-tags multi-prefix server-time setname userhost-in-names 
+>> CAP END
+<< :irc3.unrealircd.org 001 SaltyTaro :Welcome to the Unreal IRC Network SaltyTaro!~SaltyTaro@203.0.113.9
+<< :irc3.unrealircd.org 002 SaltyTaro :Your host is irc3.unrealircd.org, running version UnrealIRCd-6.2.8-rc1
+<< :irc3.unrealircd.org 003 SaltyTaro :This server was created Sat Nov 14 2026 at 10:44:52 UTC
+<< :irc3.unrealircd.org 004 SaltyTaro irc3.unrealircd.org UnrealIRCd-6.2.8-rc1 diopqrstwxzBDGHIRSTWZ beIacdfhiklmnopqrstvzCDFGHKLMNOPQRSTVZ
+<< :irc3.unrealircd.org 005 SaltyTaro ACCOUNTEXTBAN=account,a AWAYLEN=307 BOT=B CASEMAPPING=ascii CHANLIMIT=#:15 CHANMODES=beI,fkL,lFH,cdimnprstzCDGKMNOPQRSTVZ CHANNELLEN=32 CHANTYPES=# CHATHISTORY=50 CLIENTTAGDENY=*,-draft/typing,-typing,-draft/channel-context,-draft/reply,-reply DEAF=d ELIST=MNUCT :are supported by this server
+<< :irc3.unrealircd.org 005 SaltyTaro EXCEPTS EXTBAN=~,acfijmnpqrtACFGOST INVEX KICKLEN=307 KNOCK MAP MAXLIST=b:60,e:60,I:60 MAXNICKLEN=30 MINNICKLEN=0 MODES=12 MONITOR=128 MSGREFTYPES=msgid,timestamp :are supported by this server
+<< :irc3.unrealircd.org 005 SaltyTaro NAMELEN=50 NAMESX NETWORK=Unreal NICKLEN=30 PREFIX=(qaohv)~&@%+ QUITLEN=307 SAFELIST SILENCE=15 STATUSMSG=~&@%+ TARGMAX=DCCALLOW:,ISON:,JOIN:,KICK:4,KILL:,LIST:,NAMES:1,NOTICE:1,PART:,PRIVMSG:4,SAJOIN:,SAPART:,TAGMSG:1,USERHOST:,USERIP:,WATCH:,WHOIS:1,WHOWAS:1 TOPICLEN=360 UHNAMES :are supported by this server
+<< :irc3.unrealircd.org 005 SaltyTaro USERIP WALLCHOPS WATCH=128 WATCHOPTS=A WHOX draft/ICON=https://www.unrealircd.org/favicon.ico :are supported by this server
+<< :irc3.unrealircd.org 396 SaltyTaro Clk-74DBB064.v4.dyn.203.0.113.9.au :is now your displayed host
+<< :irc3.unrealircd.org NOTICE SaltyTaro :*** You are connected to irc3.unrealircd.org with TLSv1.3/X25519MLKEM768/TLS_CHACHA20_POLY1305_SHA256
+<< :irc3.unrealircd.org 251 SaltyTaro :There are 2 users and 143 invisible on 5 servers
+<< :irc3.unrealircd.org 252 SaltyTaro 9 :operator(s) online
+<< :irc3.unrealircd.org 253 SaltyTaro 4 :unknown connection(s)
+<< :irc3.unrealircd.org 254 SaltyTaro 46 :channels formed
+<< :irc3.unrealircd.org 255 SaltyTaro :I have 33 clients and 1 servers
+<< :irc3.unrealircd.org 265 SaltyTaro 33 93 :Current local users 33, max 93
+<< :irc3.unrealircd.org 266 SaltyTaro 145 301 :Current global users 145, max 301
+<< :irc3.unrealircd.org 375 SaltyTaro :- irc3.unrealircd.org Message of the Day - 
+<< :irc3.unrealircd.org 372 SaltyTaro :- 14/10/2025 17:56
+<< :irc3.unrealircd.org 372 SaltyTaro :-                      ** Official Channels **
+<< :irc3.unrealircd.org 372 SaltyTaro :- 
+<< :irc3.unrealircd.org 372 SaltyTaro :- UnrealIRCd Support Channels:
+<< :irc3.unrealircd.org 372 SaltyTaro :- #Unreal-Support     English Support for UnrealIRCd
+<< :irc3.unrealircd.org 372 SaltyTaro :- #Unreal-Support.de  German Support for UnrealIRCd
+<< :irc3.unrealircd.org 372 SaltyTaro :- 
+<< :irc3.unrealircd.org 372 SaltyTaro :- Other UnrealIRCd Channels:
+<< :irc3.unrealircd.org 372 SaltyTaro :- #Unreal-Devel   Discussions on the development of UnrealIRCd
+<< :irc3.unrealircd.org 372 SaltyTaro :- 4Support for UnrealIRCd will only be given in #Unreal-Support
+<< :irc3.unrealircd.org 372 SaltyTaro :- 
+<< :irc3.unrealircd.org 372 SaltyTaro :-                       ** Other Channels **
+<< :irc3.unrealircd.org 372 SaltyTaro :- 
+<< :irc3.unrealircd.org 372 SaltyTaro :- #Anope     Get help with Anope
+<< :irc3.unrealircd.org 372 SaltyTaro :- #atheme    Get help with atheme-services
+<< :irc3.unrealircd.org 372 SaltyTaro :- #BOPM      Get help with setting up and running a BOPM
+<< :irc3.unrealircd.org 372 SaltyTaro :- #Chat      General offtopic chat
+<< :irc3.unrealircd.org 372 SaltyTaro :- 
+<< :irc3.unrealircd.org 372 SaltyTaro :-                           ** Rules **
+<< :irc3.unrealircd.org 372 SaltyTaro :- 
+<< :irc3.unrealircd.org 372 SaltyTaro :- 1. Usual IRC Rules (no flooding, harassing, spaming)
+<< :irc3.unrealircd.org 372 SaltyTaro :- 2. Do not abuse services (excessive nick/channel registration)
+<< :irc3.unrealircd.org 372 SaltyTaro :- 3. Getting support on this network is a privilege, not a
+<< :irc3.unrealircd.org 372 SaltyTaro :-    right. We reserve the right to terminate your connection
+<< :irc3.unrealircd.org 372 SaltyTaro :-    to this network for any reason, including none.
+<< :irc3.unrealircd.org 372 SaltyTaro :- 4. Only #Unreal* channels are official UnrealIRCd channels.
+<< :irc3.unrealircd.org 372 SaltyTaro :-    All other channels claiming to be UnrealIRCd channels will
+<< :irc3.unrealircd.org 372 SaltyTaro :-    be closed.
+<< :irc3.unrealircd.org 372 SaltyTaro :- 5. Proxies, open bouncers, and gateways are not permitted.
+<< :irc3.unrealircd.org 372 SaltyTaro :-    Private bouncers are permitted as long as they are properly
+<< :irc3.unrealircd.org 372 SaltyTaro :-    configured (ex. to not create a flood of nick changes).
+<< :irc3.unrealircd.org 376 SaltyTaro :End of /MOTD command.
+<< :SaltyTaro MODE SaltyTaro :+iwxz
+>> VERSION
+<< :irc3.unrealircd.org 351 SaltyTaro UnrealIRCd-6.2.8-rc1. irc3.unrealircd.org :03 [*=6100]
+<< :irc3.unrealircd.org 005 SaltyTaro ACCOUNTEXTBAN=account,a AWAYLEN=307 BOT=B CASEMAPPING=ascii CHANLIMIT=#:15 CHANMODES=beI,fkL,lFH,cdimnprstzCDGKMNOPQRSTVZ CHANNELLEN=32 CHANTYPES=# CHATHISTORY=50 CLIENTTAGDENY=*,-draft/typing,-typing,-draft/channel-context,-draft/reply,-reply DEAF=d ELIST=MNUCT :are supported by this server
+<< :irc3.unrealircd.org 005 SaltyTaro EXCEPTS EXTBAN=~,acfijmnpqrtACFGOST INVEX KICKLEN=307 KNOCK MAP MAXLIST=b:60,e:60,I:60 MAXNICKLEN=30 MINNICKLEN=0 MODES=12 MONITOR=128 MSGREFTYPES=msgid,timestamp :are supported by this server
+<< :irc3.unrealircd.org 005 SaltyTaro NAMELEN=50 NAMESX NETWORK=Unreal NICKLEN=30 PREFIX=(qaohv)~&@%+ QUITLEN=307 SAFELIST SILENCE=15 STATUSMSG=~&@%+ TARGMAX=DCCALLOW:,ISON:,JOIN:,KICK:4,KILL:,LIST:,NAMES:1,NOTICE:1,PART:,PRIVMSG:4,SAJOIN:,SAPART:,TAGMSG:1,USERHOST:,USERIP:,WATCH:,WHOIS:1,WHOWAS:1 TOPICLEN=360 UHNAMES :are supported by this server
+<< :irc3.unrealircd.org 005 SaltyTaro USERIP WALLCHOPS WATCH=128 WATCHOPTS=A WHOX draft/ICON=https://www.unrealircd.org/favicon.ico :are supported by this server
+>> TIME
+<< :irc3.unrealircd.org 391 SaltyTaro irc3.unrealircd.org :Sunday December 6 2026 -- 01:47 +00:00
+>> ADMIN
+<< :irc3.unrealircd.org 256 SaltyTaro :Administrative info about irc3.unrealircd.org
+<< :irc3.unrealircd.org 257 SaltyTaro :Bram Matthys aka 'Syzop'
+<< :irc3.unrealircd.org 258 SaltyTaro :syzop@vulnscan.org
+>> LUSERS
+<< :irc3.unrealircd.org 251 SaltyTaro :There are 1 users and 144 invisible on 5 servers
+<< :irc3.unrealircd.org 252 SaltyTaro 9 :operator(s) online
+<< :irc3.unrealircd.org 254 SaltyTaro 46 :channels formed
+<< :irc3.unrealircd.org 255 SaltyTaro :I have 33 clients and 1 servers
+<< :irc3.unrealircd.org 265 SaltyTaro 33 93 :Current local users 33, max 93
+<< :irc3.unrealircd.org 266 SaltyTaro 145 301 :Current global users 145, max 301
+>> LINKS
+<< :irc3.unrealircd.org 364 SaltyTaro irc2.unrealircd.org hub.unrealircd.org :2 UnrealIRCd server (OVH, Canada)
+<< :irc3.unrealircd.org 364 SaltyTaro irc4.unrealircd.org hub.unrealircd.org :2 UnrealIRCd server (Hetzner, Germany)
+<< :irc3.unrealircd.org 364 SaltyTaro hub.unrealircd.org irc3.unrealircd.org :1 Primary UnrealIRCd server
+<< :irc3.unrealircd.org 364 SaltyTaro irc3.unrealircd.org irc3.unrealircd.org :0 UnrealIRCd server (OVH, France)
+<< :irc3.unrealircd.org 365 SaltyTaro * :End of /LINKS list.
+>> HELP
+<< :irc3.unrealircd.org 292 SaltyTaro : -
+<< :irc3.unrealircd.org 290 SaltyTaro :        ***** UnrealIRCd Help System *****
+<< :irc3.unrealircd.org 292 SaltyTaro : -
+<< :irc3.unrealircd.org 292 SaltyTaro : Server Commands Help.
+<< :irc3.unrealircd.org 292 SaltyTaro : Specify your Question after the /HELPOP command.
+<< :irc3.unrealircd.org 292 SaltyTaro : You will find all of the server commands and options
+<< :irc3.unrealircd.org 292 SaltyTaro : available for use.
+<< :irc3.unrealircd.org 292 SaltyTaro : If you need extra assistance please visit the server's
+<< :irc3.unrealircd.org 292 SaltyTaro : help channel or ask an available IRCop.
+<< :irc3.unrealircd.org 292 SaltyTaro : -
+<< :irc3.unrealircd.org 292 SaltyTaro : /HELPOP USERCMDS - To get the list of User Commands
+<< :irc3.unrealircd.org 292 SaltyTaro : /HELPOP OPERCMDS - To get the list of Oper Commands
+<< :irc3.unrealircd.org 292 SaltyTaro : /HELPOP SVSCMDS  - Commands sent via U-Lined Server (Services)
+<< :irc3.unrealircd.org 292 SaltyTaro : /HELPOP UMODES   - To get the list of User Modes
+<< :irc3.unrealircd.org 292 SaltyTaro : /HELPOP SNOMASKS - To get a list of Snomasks
+<< :irc3.unrealircd.org 292 SaltyTaro : /HELPOP CHMODES  - To get the list of Channel Modes
+<< :irc3.unrealircd.org 292 SaltyTaro : /HELPOP EXTBANS - To get the list of server/channel extbans
+<< :irc3.unrealircd.org 292 SaltyTaro : -
+<< :irc3.unrealircd.org 292 SaltyTaro : ==-------------------------oOo--------------------------==
+<< :irc3.unrealircd.org 292 SaltyTaro : -
+>> WHOIS SaltyTaro
+<< :irc3.unrealircd.org 311 SaltyTaro SaltyTaro ~SaltyTaro Clk-74DBB064.v4.dyn.203.0.113.9.au * :Salty IRC Client
+<< :irc3.unrealircd.org 379 SaltyTaro SaltyTaro :is using modes +iwxz 
+<< :irc3.unrealircd.org 378 SaltyTaro SaltyTaro :is connecting from *@203.0.113.9 203.0.113.9
+<< :irc3.unrealircd.org 312 SaltyTaro SaltyTaro irc3.unrealircd.org :UnrealIRCd server (OVH, France)
+<< :irc3.unrealircd.org 671 SaltyTaro SaltyTaro :is using a Secure Connection [TLSv1.3/X25519MLKEM768/TLS_CHACHA20_POLY1305_SHA256]
+<< :irc3.unrealircd.org 317 SaltyTaro SaltyTaro 14 1796521627 :seconds idle, signon time
+<< :irc3.unrealircd.org 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS SaltyTaro SaltyTaro
+<< :irc3.unrealircd.org 311 SaltyTaro SaltyTaro ~SaltyTaro Clk-74DBB064.v4.dyn.203.0.113.9.au * :Salty IRC Client
+<< :irc3.unrealircd.org 379 SaltyTaro SaltyTaro :is using modes +iwxz 
+<< :irc3.unrealircd.org 378 SaltyTaro SaltyTaro :is connecting from *@203.0.113.9 203.0.113.9
+<< :irc3.unrealircd.org 312 SaltyTaro SaltyTaro irc3.unrealircd.org :UnrealIRCd server (OVH, France)
+<< :irc3.unrealircd.org 671 SaltyTaro SaltyTaro :is using a Secure Connection [TLSv1.3/X25519MLKEM768/TLS_CHACHA20_POLY1305_SHA256]
+<< :irc3.unrealircd.org 317 SaltyTaro SaltyTaro 16 1796521627 :seconds idle, signon time
+<< :irc3.unrealircd.org 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS NickServ
+<< :irc3.unrealircd.org 311 SaltyTaro NickServ services services.unrealircd.org * :Nickname Registration Service
+<< :irc3.unrealircd.org 313 SaltyTaro NickServ :is an IRC Operator
+<< :irc3.unrealircd.org 313 SaltyTaro NickServ :is a Network Service
+<< :irc3.unrealircd.org 335 SaltyTaro NickServ :is a Bot on Unreal
+<< :irc3.unrealircd.org 318 SaltyTaro NickServ :End of /WHOIS list.
+>> WHOIS saltytaro-nobody
+<< :irc3.unrealircd.org 401 SaltyTaro saltytaro-nobody :No such nick/channel
+<< :irc3.unrealircd.org 318 SaltyTaro saltytaro-nobody :End of /WHOIS list.
+>> WHOWAS saltytaro-nobody
+<< :irc3.unrealircd.org 406 SaltyTaro saltytaro-nobody :There was no such nickname
+<< :irc3.unrealircd.org 369 SaltyTaro saltytaro-nobody :End of WHOWAS
+>> WHO SaltyTaro
+<< :irc3.unrealircd.org 352 SaltyTaro * ~SaltyTaro Clk-74DBB064.v4.dyn.203.0.113.9.au irc3.unrealircd.org SaltyTaro Hs :0 Salty IRC Client
+<< :irc3.unrealircd.org 315 SaltyTaro SaltyTaro :End of /WHO list.
+>> USERHOST SaltyTaro
+<< :irc3.unrealircd.org 302 SaltyTaro :SaltyTaro=+~SaltyTaro@203.0.113.9    
+>> ISON SaltyTaro NickServ saltytaro-nobody
+<< :irc3.unrealircd.org 303 SaltyTaro :SaltyTaro NickServ 
+>> MODE SaltyTaro
+<< :irc3.unrealircd.org 221 SaltyTaro +iwxz
+>> AWAY :back soon
+<< :irc3.unrealircd.org 306 SaltyTaro :You have been marked as being away
+>> AWAY
+<< :irc3.unrealircd.org 305 SaltyTaro :You are no longer marked as being away
+>> JOIN #saltytaro-test
+<< @msgid=Bz2SWERU9fEr8fzQlpCkeO-WQd7Tqr0Y+wPBk101aSKow;time=2026-12-06T01:47:38.615Z :SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au JOIN #saltytaro-test * :Salty IRC Client
+<< @msgid=Bz2SWERU9fEr8fzQlpCkeO-8QmJzMlY/EXTWReIFPYAqA;time=2026-12-06T01:47:38.615Z :irc3.unrealircd.org MODE #saltytaro-test +nt 
+<< :irc3.unrealircd.org 353 SaltyTaro = #saltytaro-test :@SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au
+<< :irc3.unrealircd.org 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> MODE #saltytaro-test
+<< :irc3.unrealircd.org 324 SaltyTaro #saltytaro-test +nt 
+<< :irc3.unrealircd.org 329 SaltyTaro #saltytaro-test 1796521658
+>> MODE #saltytaro-test +b
+<< :irc3.unrealircd.org 368 SaltyTaro #saltytaro-test :End of Channel Ban List
+>> TOPIC #saltytaro-test :Testing a home-made IRC client
+<< @msgid=YrxMkMT1gwa886wD7YCBQ7;time=2026-12-06T01:47:43.123Z :SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au TOPIC #saltytaro-test :Testing a home-made IRC client
+>> TOPIC #saltytaro-test
+<< :irc3.unrealircd.org 332 SaltyTaro #saltytaro-test :Testing a home-made IRC client
+<< :irc3.unrealircd.org 333 SaltyTaro #saltytaro-test SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au 1796521662
+>> NAMES #saltytaro-test
+<< :irc3.unrealircd.org 353 SaltyTaro = #saltytaro-test :@SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au
+<< :irc3.unrealircd.org 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> WHO #saltytaro-test
+<< :irc3.unrealircd.org 352 SaltyTaro #saltytaro-test ~SaltyTaro Clk-74DBB064.v4.dyn.203.0.113.9.au irc3.unrealircd.org SaltyTaro Hs@ :0 Salty IRC Client
+<< :irc3.unrealircd.org 315 SaltyTaro #saltytaro-test :End of /WHO list.
+>> LIST #saltytaro-test
+<< :irc3.unrealircd.org 321 SaltyTaro Channel :Users  Name
+<< :irc3.unrealircd.org 322 SaltyTaro #saltytaro-test 1 :[+nt] Testing a home-made IRC client
+<< :irc3.unrealircd.org 323 SaltyTaro :End of /LIST
+>> PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+<< @msgid=woFW4X63IG69AktUqQjeRs;time=2026-12-06T01:47:50.631Z :SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+>> PRIVMSG #saltytaro-test :ACTION waves
+<< @msgid=YRXXnGcaZRqwG9nFZoXgG4;time=2026-12-06T01:47:52.135Z :SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au PRIVMSG #saltytaro-test :ACTION waves
+>> NOTICE #saltytaro-test :a notice to the channel
+<< @msgid=Q0JCRf7GbAYTqlQsGdXi9c;time=2026-12-06T01:47:53.635Z :SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au NOTICE #saltytaro-test :a notice to the channel
+>> PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line 
+<< @msgid=zpUe3GhBkLeLVoTltdxf2B;time=2026-12-06T01:47:55.136Z :SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line lo
+>> @+typing=active TAGMSG #saltytaro-test
+<< @+typing=active;msgid=GEIm9RKFhRizhxqkGrclhS;time=2026-12-06T01:47:56.636Z :SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au TAGMSG #saltytaro-test
+>> PRIVMSG SaltyTaro :talking to myself
+<< @msgid=ruMUkyM8gzXX1D31pO4qr6;time=2026-12-06T01:47:58.143Z :SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au PRIVMSG SaltyTaro :talking to myself
+<< @msgid=ruMUkyM8gzXX1D31pO4qr6;time=2026-12-06T01:47:58.143Z :SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au PRIVMSG SaltyTaro :talking to myself
+>> NOTICE SaltyTaro :a notice to myself
+<< @msgid=yriIW0Zg1jFqV8YWohLLRW;time=2026-12-06T01:47:59.643Z :SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au NOTICE SaltyTaro :a notice to myself
+<< @msgid=yriIW0Zg1jFqV8YWohLLRW;time=2026-12-06T01:47:59.643Z :SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au NOTICE SaltyTaro :a notice to myself
+>> PRIVMSG SaltyTaro :VERSION
+<< @msgid=bWm3BPctRDhUyC0n7GoUa3;time=2026-12-06T01:48:01.143Z :SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au PRIVMSG SaltyTaro :VERSION
+<< @msgid=bWm3BPctRDhUyC0n7GoUa3;time=2026-12-06T01:48:01.143Z :SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au PRIVMSG SaltyTaro :VERSION
+>> PART #saltytaro-test :done testing
+<< @msgid=K8bWl2x2rPXCzQwl5JBWVI-ar49bVjsV92NrLVqXE0jWw;time=2026-12-06T01:48:02.643Z :SaltyTaro!~SaltyTaro@Clk-74DBB064.v4.dyn.203.0.113.9.au PART #saltytaro-test :done testing
+>> JOIN
+<< :irc3.unrealircd.org 461 SaltyTaro JOIN :Not enough parameters
+>> JOIN saltytaro-test
+<< :irc3.unrealircd.org 448 SaltyTaro saltytaro-test :Cannot join channel: Channel name must start with a hash mark (#)
+>> PART #saltytaro-nowhere
+<< :irc3.unrealircd.org 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> TOPIC #saltytaro-nowhere
+<< :irc3.unrealircd.org 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> PRIVMSG saltytaro-nobody :hi
+<< :irc3.unrealircd.org 401 SaltyTaro saltytaro-nobody :No such nick/channel
+>> PRIVMSG
+<< :irc3.unrealircd.org 411 SaltyTaro :No recipient given (PRIVMSG)
+>> PRIVMSG SaltyTaro
+<< :irc3.unrealircd.org 412 SaltyTaro :No text to send
+>> NICK
+<< :irc3.unrealircd.org 431 SaltyTaro :No nickname given
+>> NICK #bad
+<< :irc3.unrealircd.org 432 SaltyTaro #bad :Nickname is unavailable: Illegal characters
+>> NICK NickServ
+<< :irc3.unrealircd.org 432 SaltyTaro NickServ :Nickname is unavailable: Reserved for services
+>> MODE NickServ
+<< :irc3.unrealircd.org 502 SaltyTaro :Cant change mode for other users
+>> SALTYTARO
+<< :irc3.unrealircd.org 421 SaltyTaro SALTYTARO :Unknown command
+>> USER SaltyTaro 0 * :again
+<< :irc3.unrealircd.org 462 SaltyTaro :You may not reregister
+>> CAP LIST
+<< :irc3.unrealircd.org CAP SaltyTaro LIST :away-notify invite-notify extended-join userhost-in-names multi-prefix cap-notify setname chghost account-notify message-tags batch server-time account-tag echo-message labeled-response
+>> PING :salty-1234
+<< @msgid=aNO1YyVl5WK53NnijXkpnL;time=2026-12-06T01:48:25.171Z :irc3.unrealircd.org PONG irc3.unrealircd.org :salty-1234
+>> QUIT :Goodbye
+<< ERROR :Closing Link: SaltyTaro[203.0.113.9] (Quit: Goodbye)

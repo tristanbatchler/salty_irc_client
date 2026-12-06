@@ -1,0 +1,216 @@
+>> CAP LS 302
+>> NICK SaltyTaro
+>> USER SaltyTaro 0 * :Salty IRC Client
+<< :aussie.tilde.chat NOTICE * :*** Looking up your ident...
+<< :aussie.tilde.chat NOTICE * :*** Looking up your hostname...
+<< :aussie.tilde.chat NOTICE * :*** Found your hostname (203.0.113.9) -- cached
+<< :aussie.tilde.chat CAP * LS :account-notify account-tag away-notify batch cap-notify chghost echo-message extended-join extended-monitor inspircd.org/poison invite-notify labeled-response message-tags multi-prefix sasl server-time setname standard-replies tls userhost-in-names 
+>> CAP END
+<< :aussie.tilde.chat NOTICE SaltyTaro :*** Ident lookup timed out, using ~SaltyTaro instead.
+<< :aussie.tilde.chat 001 SaltyTaro :Welcome to the tilde.chat IRC Network SaltyTaro!~SaltyTaro@203.0.113.9
+<< :aussie.tilde.chat 002 SaltyTaro :Your host is aussie.tilde.chat, running version InspIRCd-3
+<< :aussie.tilde.chat 003 SaltyTaro :This server was created 12:42:04 Dec 05 2026
+<< :aussie.tilde.chat 004 SaltyTaro aussie.tilde.chat InspIRCd-3 BILNRSTWcghiorswz ABCEFHIJLMNOQRSTXYabcefghijklmnopqrstuvz :BEFHIJLXYabefghjkloqv
+<< :aussie.tilde.chat 005 SaltyTaro ACCEPT=30 AWAYLEN=200 BOT=B CALLERID=g CASEMAPPING=rfc1459 CHANLIMIT=#:120 CHANMODES=IXbeg,k,BEFHJLfjl,ACMNOQRSTcimnprstuz CHANNELLEN=64 CHANTYPES=# ELIST=CMNTU ESILENCE=CcdiNnPpTtx EXCEPTS=e :are supported by this server
+<< :aussie.tilde.chat 005 SaltyTaro EXTBAN=,ACNOQRSTUacmnprwz HOSTLEN=64 INVEX=I KEYLEN=32 KICKLEN=255 LINELEN=512 MAXLIST=I:100,X:100,b:100,e:100,g:100 MAXTARGETS=20 MODES=20 MONITOR=30 NAMELEN=128 NAMESX NETWORK=tilde.chat :are supported by this server
+<< :aussie.tilde.chat 005 SaltyTaro NICKLEN=31 PREFIX=(Yqaohv)!~&@%+ REMOVE SAFELIST SECURELIST=60 SILENCE=32 STATUSMSG=!~&@%+ TOPICLEN=307 UHNAMES USERIP USERLEN=11 USERMODES=,,s,BILNRSTWcghiorwz WATCH=30 :are supported by this server
+<< :aussie.tilde.chat 005 SaltyTaro WHOX :are supported by this server
+<< :aussie.tilde.chat 251 SaltyTaro :There are 619 users and 91 invisible on 6 servers
+<< :aussie.tilde.chat 252 SaltyTaro 16 :operator(s) online
+<< :aussie.tilde.chat 253 SaltyTaro 1 :unknown connections
+<< :aussie.tilde.chat 254 SaltyTaro 315 :channels formed
+<< :aussie.tilde.chat 255 SaltyTaro :I have 12 clients and 1 servers
+<< :aussie.tilde.chat 265 SaltyTaro :Current local users: 12  Max: 14
+<< :aussie.tilde.chat 266 SaltyTaro :Current global users: 710  Max: 719
+<< :aussie.tilde.chat 375 SaltyTaro :aussie.tilde.chat message of the day
+<< :aussie.tilde.chat 372 SaltyTaro :                         _       __  _ __    __           __          __ 
+<< :aussie.tilde.chat 372 SaltyTaro :  ____ ___  ____________(_)__   / /_(_) /___/ /__   _____/ /_  ____ _/ /_
+<< :aussie.tilde.chat 372 SaltyTaro : / __ `/ / / / ___/ ___/ / _ \ / __/ / / __  / _ \ / ___/ __ \/ __ `/ __/
+<< :aussie.tilde.chat 372 SaltyTaro :/ /_/ / /_/ (__  |__  ) /  __// /_/ / / /_/ /  __// /__/ / / / /_/ / /_  
+<< :aussie.tilde.chat 372 SaltyTaro :\__,_/\__,_/____/____/_/\___(_)__/_/_/\__,_/\___(_)___/_/ /_/\__,_/\__/  
+<< :aussie.tilde.chat 372 SaltyTaro :                                                                         
+<< :aussie.tilde.chat 372 SaltyTaro :welcome to tilde.chat
+<< :aussie.tilde.chat 372 SaltyTaro :this is the irc network for the tildeverse (https://tildeverse.org)
+<< :aussie.tilde.chat 372 SaltyTaro : 
+<< :aussie.tilde.chat 372 SaltyTaro :check out the appropriate channel for your tilde:
+<< :aussie.tilde.chat 372 SaltyTaro : 
+<< :aussie.tilde.chat 372 SaltyTaro :  - aussies.space    ~> #aussie
+<< :aussie.tilde.chat 372 SaltyTaro :  - cosmic.voyage    ~> #cosmic
+<< :aussie.tilde.chat 372 SaltyTaro :  - ctrl-c.club      ~> #ctrl-c
+<< :aussie.tilde.chat 372 SaltyTaro :  - envs             ~> #envs
+<< :aussie.tilde.chat 372 SaltyTaro :  - rw.rs            ~> #rw.rs
+<< :aussie.tilde.chat 372 SaltyTaro :  - texto-plano.xyz  ~> #texto-plano
+<< :aussie.tilde.chat 372 SaltyTaro :  - tilde.club       ~> #club
+<< :aussie.tilde.chat 372 SaltyTaro :  - tilde.guru       ~> #guru
+<< :aussie.tilde.chat 372 SaltyTaro :  - tilde.institute  ~> #institute
+<< :aussie.tilde.chat 372 SaltyTaro :  - tilde.pink       ~> #pink
+<< :aussie.tilde.chat 372 SaltyTaro :  - tilde.team       ~> #team
+<< :aussie.tilde.chat 372 SaltyTaro :  - tilde.town       ~> #town
+<< :aussie.tilde.chat 372 SaltyTaro :  - tilde.green      ~> #tilde.green
+<< :aussie.tilde.chat 372 SaltyTaro : 
+<< :aussie.tilde.chat 372 SaltyTaro :the main lobby channel is #meta. you must log in with nickserv to speak there.
+<< :aussie.tilde.chat 372 SaltyTaro :to get registered, run /quote ns help register or read our wiki: https://tilde.wiki/Tilde.chat/Nicks_and_Accounts
+<< :aussie.tilde.chat 372 SaltyTaro :check out https://tilde.chat/stats/ or run /list to find other channels
+<< :aussie.tilde.chat 372 SaltyTaro :/join #helpdesk if you need assistance
+<< :aussie.tilde.chat 372 SaltyTaro : 
+<< :aussie.tilde.chat 372 SaltyTaro :check out #tilderadio for our internet radio station!
+<< :aussie.tilde.chat 372 SaltyTaro : 
+<< :aussie.tilde.chat 372 SaltyTaro :please see our etiquette guidelines: https://tilde.wiki/IRC_etiquette_guide
+<< :aussie.tilde.chat 372 SaltyTaro : 
+<< :aussie.tilde.chat 372 SaltyTaro :  ~~ be excellent to each other ~~
+<< :aussie.tilde.chat 376 SaltyTaro :End of message of the day.
+<< :aussie.tilde.chat NOTICE SaltyTaro :*** You are connected to irc.tilde.chat using TLS (SSL) cipher 'TLS1.3-ECDHE-RSA-AES-256-GCM-AEAD'
+>> VERSION
+<< :aussie.tilde.chat 351 SaltyTaro InspIRCd-3. aussie.tilde.chat :
+<< :aussie.tilde.chat 005 SaltyTaro ACCEPT=30 AWAYLEN=200 BOT=B CALLERID=g CASEMAPPING=rfc1459 CHANLIMIT=#:120 CHANMODES=IXbeg,k,BEFHJLfjl,ACMNOQRSTcimnprstuz CHANNELLEN=64 CHANTYPES=# ELIST=CMNTU ESILENCE=CcdiNnPpTtx EXCEPTS=e :are supported by this server
+<< :aussie.tilde.chat 005 SaltyTaro EXTBAN=,ACNOQRSTUacmnprwz HOSTLEN=64 INVEX=I KEYLEN=32 KICKLEN=255 LINELEN=512 MAXLIST=I:100,X:100,b:100,e:100,g:100 MAXTARGETS=20 MODES=20 MONITOR=30 NAMELEN=128 NAMESX NETWORK=tilde.chat :are supported by this server
+<< :aussie.tilde.chat 005 SaltyTaro NICKLEN=31 PREFIX=(Yqaohv)!~&@%+ REMOVE SAFELIST SECURELIST=60 SILENCE=32 STATUSMSG=!~&@%+ TOPICLEN=307 UHNAMES USERIP USERLEN=11 USERMODES=,,s,BILNRSTWcghiorwz WATCH=30 :are supported by this server
+<< :aussie.tilde.chat 005 SaltyTaro WHOX :are supported by this server
+>> TIME
+<< :aussie.tilde.chat 391 SaltyTaro aussie.tilde.chat :Sun Dec 06 2026 01:45:47
+>> ADMIN
+<< :aussie.tilde.chat 256 SaltyTaro aussie.tilde.chat :Administrative info
+<< :aussie.tilde.chat 257 SaltyTaro :Name: fosslinux
+<< :aussie.tilde.chat 258 SaltyTaro :Nickname: fosslinux
+<< :aussie.tilde.chat 259 SaltyTaro :Email: fosslinux@aussies.space
+>> LUSERS
+<< :aussie.tilde.chat 251 SaltyTaro :There are 620 users and 91 invisible on 6 servers
+<< :aussie.tilde.chat 252 SaltyTaro 16 :operator(s) online
+<< :aussie.tilde.chat 254 SaltyTaro 315 :channels formed
+<< :aussie.tilde.chat 255 SaltyTaro :I have 13 clients and 1 servers
+<< :aussie.tilde.chat 265 SaltyTaro :Current local users: 13  Max: 14
+<< :aussie.tilde.chat 266 SaltyTaro :Current global users: 711  Max: 719
+>> LINKS
+<< :aussie.tilde.chat 364 SaltyTaro services.tilde.chat newhub.tilde.chat :3 services for tilde.chat
+<< :aussie.tilde.chat 364 SaltyTaro cosmic.tilde.chat newhub.tilde.chat :3 tildeverse irc on cosmic.voyage
+<< :aussie.tilde.chat 364 SaltyTaro newhub.tilde.chat institute.tilde.chat :2 tildeverse irc hub
+<< :aussie.tilde.chat 364 SaltyTaro bsd.tilde.chat institute.tilde.chat :2 tildeverse irc on bsd.tilde.team
+<< :aussie.tilde.chat 364 SaltyTaro institute.tilde.chat aussie.tilde.chat :1 tildeverse irc on tilde.institute
+<< :aussie.tilde.chat 364 SaltyTaro aussie.tilde.chat aussie.tilde.chat :0 tildeverse irc on aussies.space
+<< :aussie.tilde.chat 365 SaltyTaro * :End of /LINKS list.
+>> HELP
+<< :aussie.tilde.chat 704 SaltyTaro start :InspIRCd Help System
+<< :aussie.tilde.chat 705 SaltyTaro start : 
+<< :aussie.tilde.chat 705 SaltyTaro start :This system provides help for commands and modes.
+<< :aussie.tilde.chat 705 SaltyTaro start :Specify your question or a command name as the
+<< :aussie.tilde.chat 705 SaltyTaro start :parameter for this command.
+<< :aussie.tilde.chat 705 SaltyTaro start : 
+<< :aussie.tilde.chat 705 SaltyTaro start :/HELPOP CUSER    -      To see a list of user commands
+<< :aussie.tilde.chat 705 SaltyTaro start :/HELPOP COPER    -      To see a list of oper commands
+<< :aussie.tilde.chat 705 SaltyTaro start :/HELPOP UMODES   -      To see a list of user modes
+<< :aussie.tilde.chat 705 SaltyTaro start :/HELPOP CHMODES  -      To see a list of channel modes
+<< :aussie.tilde.chat 705 SaltyTaro start :/HELPOP SNOMASKS -      To see a list of oper snotice masks
+<< :aussie.tilde.chat 705 SaltyTaro start :/HELPOP EXTBANS  -      To see a list of extended bans
+<< :aussie.tilde.chat 705 SaltyTaro start :/HELPOP INDEX    -      To see a list of help topics
+<< :aussie.tilde.chat 705 SaltyTaro start : 
+<< :aussie.tilde.chat 706 SaltyTaro start :End of /HELPOP.
+>> WHOIS SaltyTaro
+<< :aussie.tilde.chat 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :aussie.tilde.chat 378 SaltyTaro SaltyTaro :is connecting from ~SaltyTaro@203.0.113.9 203.0.113.9
+<< :aussie.tilde.chat 312 SaltyTaro SaltyTaro aussie.tilde.chat :tildeverse irc on aussies.space
+<< :aussie.tilde.chat 379 SaltyTaro SaltyTaro :is using modes +
+<< :aussie.tilde.chat 671 SaltyTaro SaltyTaro :is using a secure connection
+<< :aussie.tilde.chat 317 SaltyTaro SaltyTaro 14 1796521535 :seconds idle, signon time
+<< :aussie.tilde.chat 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS SaltyTaro SaltyTaro
+<< :aussie.tilde.chat 311 SaltyTaro SaltyTaro ~SaltyTaro 203.0.113.9 * :Salty IRC Client
+<< :aussie.tilde.chat 378 SaltyTaro SaltyTaro :is connecting from ~SaltyTaro@203.0.113.9 203.0.113.9
+<< :aussie.tilde.chat 312 SaltyTaro SaltyTaro aussie.tilde.chat :tildeverse irc on aussies.space
+<< :aussie.tilde.chat 379 SaltyTaro SaltyTaro :is using modes +
+<< :aussie.tilde.chat 671 SaltyTaro SaltyTaro :is using a secure connection
+<< :aussie.tilde.chat 317 SaltyTaro SaltyTaro 16 1796521535 :seconds idle, signon time
+<< :aussie.tilde.chat 318 SaltyTaro SaltyTaro :End of /WHOIS list.
+>> WHOIS NickServ
+<< :aussie.tilde.chat 311 SaltyTaro NickServ services services.tilde.chat * :Nickname Registration Service
+<< :aussie.tilde.chat 312 SaltyTaro NickServ services.tilde.chat :services for tilde.chat
+<< :aussie.tilde.chat 313 SaltyTaro NickServ :is a service on tilde.chat
+<< :aussie.tilde.chat 335 SaltyTaro NickServ :is a bot on tilde.chat
+<< :aussie.tilde.chat 318 SaltyTaro NickServ :End of /WHOIS list.
+>> WHOIS saltytaro-nobody
+<< :aussie.tilde.chat 401 SaltyTaro saltytaro-nobody :No such nick
+<< :aussie.tilde.chat 318 SaltyTaro saltytaro-nobody :End of /WHOIS list.
+>> WHOWAS saltytaro-nobody
+<< :aussie.tilde.chat 406 SaltyTaro saltytaro-nobody :There was no such nickname
+<< :aussie.tilde.chat 369 SaltyTaro saltytaro-nobody :End of WHOWAS
+>> WHO SaltyTaro
+<< :aussie.tilde.chat 352 SaltyTaro * ~SaltyTaro 203.0.113.9 aussie.tilde.chat SaltyTaro Hs :0 Salty IRC Client
+<< :aussie.tilde.chat 315 SaltyTaro SaltyTaro :End of /WHO list.
+>> USERHOST SaltyTaro
+<< :aussie.tilde.chat 302 SaltyTaro :SaltyTaro=+~SaltyTaro@203.0.113.9 
+>> ISON SaltyTaro NickServ saltytaro-nobody
+<< :aussie.tilde.chat 303 SaltyTaro :SaltyTaro NickServ
+>> MODE SaltyTaro
+<< :aussie.tilde.chat 221 SaltyTaro :+
+>> AWAY :back soon
+<< :aussie.tilde.chat 306 SaltyTaro :You have been marked as being away
+>> AWAY
+<< :aussie.tilde.chat 305 SaltyTaro :You are no longer marked as being away
+>> JOIN #saltytaro-test
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 JOIN :#saltytaro-test
+<< :aussie.tilde.chat 353 SaltyTaro = #saltytaro-test :@SaltyTaro
+<< :aussie.tilde.chat 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> MODE #saltytaro-test
+<< :aussie.tilde.chat 324 SaltyTaro #saltytaro-test :+nt
+<< :aussie.tilde.chat 329 SaltyTaro #saltytaro-test :1796521571
+>> MODE #saltytaro-test +b
+<< :aussie.tilde.chat 368 SaltyTaro #saltytaro-test :End of channel ban list
+>> TOPIC #saltytaro-test :Testing a home-made IRC client
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 TOPIC #saltytaro-test :Testing a home-made IRC client
+>> TOPIC #saltytaro-test
+<< :aussie.tilde.chat 332 SaltyTaro #saltytaro-test :Testing a home-made IRC client
+<< :aussie.tilde.chat 333 SaltyTaro #saltytaro-test SaltyTaro!~SaltyTaro@203.0.113.9 :1796521575
+>> NAMES #saltytaro-test
+<< :aussie.tilde.chat 353 SaltyTaro = #saltytaro-test :@SaltyTaro
+<< :aussie.tilde.chat 366 SaltyTaro #saltytaro-test :End of /NAMES list.
+>> WHO #saltytaro-test
+<< :aussie.tilde.chat 352 SaltyTaro #saltytaro-test ~SaltyTaro 203.0.113.9 aussie.tilde.chat SaltyTaro H@s :0 Salty IRC Client
+<< :aussie.tilde.chat 315 SaltyTaro #saltytaro-test :End of /WHO list.
+>> LIST #saltytaro-test
+<< :aussie.tilde.chat NOTICE SaltyTaro :*** You cannot view the channel list right now. Please try again in 14s.
+<< :aussie.tilde.chat 321 SaltyTaro Channel :Users Name
+<< :aussie.tilde.chat 323 SaltyTaro :End of channel list.
+>> PRIVMSG #saltytaro-test :hello from a home-made client ✓ café 🧂
+>> PRIVMSG #saltytaro-test :ACTION waves
+>> NOTICE #saltytaro-test :a notice to the channel
+>> PRIVMSG #saltytaro-test :long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line long line 
+>> @+typing=active TAGMSG #saltytaro-test
+>> PRIVMSG SaltyTaro :talking to myself
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :talking to myself
+>> NOTICE SaltyTaro :a notice to myself
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 NOTICE SaltyTaro :a notice to myself
+>> PRIVMSG SaltyTaro :VERSION
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PRIVMSG SaltyTaro :VERSION
+>> PART #saltytaro-test :done testing
+<< :SaltyTaro!~SaltyTaro@203.0.113.9 PART #saltytaro-test :"done testing"
+>> JOIN
+<< :aussie.tilde.chat 461 SaltyTaro JOIN :Not enough parameters.
+>> JOIN saltytaro-test
+<< :aussie.tilde.chat 476 SaltyTaro saltytaro-test :Invalid channel name
+>> PART #saltytaro-nowhere
+<< :aussie.tilde.chat 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> TOPIC #saltytaro-nowhere
+<< :aussie.tilde.chat 403 SaltyTaro #saltytaro-nowhere :No such channel
+>> PRIVMSG saltytaro-nobody :hi
+<< :aussie.tilde.chat 401 SaltyTaro saltytaro-nobody :No such nick
+>> PRIVMSG
+<< :aussie.tilde.chat 461 SaltyTaro PRIVMSG :Not enough parameters.
+>> PRIVMSG SaltyTaro
+<< :aussie.tilde.chat 461 SaltyTaro PRIVMSG :Not enough parameters.
+>> NICK
+<< :aussie.tilde.chat 461 SaltyTaro NICK :Not enough parameters.
+>> NICK #bad
+<< :aussie.tilde.chat 432 SaltyTaro #bad :Erroneous Nickname
+>> NICK NickServ
+<< :aussie.tilde.chat 432 SaltyTaro NickServ :Invalid nickname: Reserved for a network service
+>> MODE NickServ
+>> SALTYTARO
+<< :aussie.tilde.chat 502 SaltyTaro :Can't view modes for other users
+<< :aussie.tilde.chat 421 SaltyTaro SALTYTARO :Unknown command
+>> USER SaltyTaro 0 * :again
+<< :aussie.tilde.chat 462 SaltyTaro :You may not reregister
+>> CAP LIST
+<< :aussie.tilde.chat CAP SaltyTaro LIST :cap-notify 
+>> PING :salty-1234
+<< :aussie.tilde.chat PONG aussie.tilde.chat :salty-1234
+>> QUIT :Goodbye
+<< ERROR :Closing link: (~SaltyTaro@203.0.113.9) [quit: Goodbye]

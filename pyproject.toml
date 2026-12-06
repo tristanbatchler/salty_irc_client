@@ -19,15 +19,28 @@ build-backend = "uv_build"
 [dependency-groups]
 dev = [
     "basedpyright>=1.40.2",
+    "hypothesis>=6.170.29",
     "irc-parser-tests>=0.0.4",
+    "irctokens>=2.0.2",
+    "mutmut>=3.10.0",
     "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
     "ruff>=0.17.6",
+    "trustme>=1.2.1",
     "types-pyyaml>=6.0.12.20261122",
 ]
 
 [tool.basedpyright]
 typeCheckingMode = "all"
+# mutants/ holds mutmut's deliberately broken copies of the code.
+exclude = ["**/.*", "**/__pycache__", "mutants"]
 
 [tool.pytest.ini_options]
+testpaths = ["tests"]
 # A warning is a failure, as in the other checkers.
 filterwarnings = ["error"]
+
+[tool.mutmut]
+source_paths = ["src/salty_irc_client/"]
+do_not_mutate = ["src/salty_irc_client/command_ids.py"]
+also_copy = ["tests/", "scripts/"]
