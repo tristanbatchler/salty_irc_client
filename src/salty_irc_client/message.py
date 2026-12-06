@@ -3,7 +3,9 @@ from __future__ import annotations
 import re
 from abc import ABC, abstractmethod
 from dataclasses import dataclass
-from typing import ClassVar, Self, override
+from functools import cached_property
+from re import Pattern
+from typing import ClassVar, Literal, Self, override
 
 
 class TextCodec(ABC):
@@ -75,19 +77,27 @@ class IrcTag(TextCodec):
         "\r": r"\r",
         "\n": r"\n",
     }
+    _ESCAPE_REGEX: ClassVar[Pattern[str]] = re.compile("|".join(re.escape(k) for k in _ESCAPE_TABLE))
     _UNESCAPE_TABLE: ClassVar[dict[str, str]] = {v: k for k, v in _ESCAPE_TABLE.items()}
+    _UNESCAPE_REGEX: ClassVar[Pattern[str]] = re.compile("|".join(re.escape(k) for k in _UNESCAPE_TABLE))
 
-    @staticmethod
-    def _apply_table_rules(table: dict[str, str], text: str) -> str:
-        regex = re.compile("|".join(re.escape(k) for k in table))
+    @classmethod
+    def _apply_table_rules(cls, direction: Literal['escape', 'unescape'], text: str) -> str:
+        is_escape = direction == 'escape'
+        regex = cls._ESCAPE_REGEX if is_escape else cls._UNESCAPE_REGEX
+        table = cls._ESCAPE_TABLE if is_escape else cls._UNESCAPE_TABLE
         return regex.sub(repl=lambda match: table[match[0]], string=text)
+
+    @cached_property
+    def _escaped_value(self) -> str:
+        assert self.value is not None, "attempted to escape value before value was set"
+        return self._apply_table_rules('escape', self.value)
 
     def __post_init__(self):
         if not self.value:
             return
 
-        escaped_value = self._apply_table_rules(self._ESCAPE_TABLE, self.value)
-        if any(char in escaped_value for char in self._FORBIDDEN_VALUE_CHARS):
+        if '\0' in self._escaped_value:
             raise ValueError("tag value must not contain NUL")
 
     @override
@@ -95,8 +105,7 @@ class IrcTag(TextCodec):
         if not self.value:
             return f"{self.key}"
 
-        escaped_value = self._apply_table_rules(self._ESCAPE_TABLE, self.value)
-        return f"{self.key}={escaped_value}"
+        return f"{self.key}={self._escaped_value}"
 
     @override
     @classmethod
@@ -105,7 +114,7 @@ class IrcTag(TextCodec):
         value: str | None = None
         if "=" in text:
             text, escaped_value = text.split("=", maxsplit=1)
-            value = cls._apply_table_rules(cls._UNESCAPE_TABLE, escaped_value)
+            value = cls._apply_table_rules('unescape', escaped_value)
 
         key = IrcTagKey.decode(text)
         return cls(key, value=value)
@@ -163,7 +172,7 @@ class IrcParameter(TextCodec):
             raise ValueError("parameter must not contain NUL, CR or LF")
 
     @override
-    def encode(self):
+    def encode(self) -> str:
         return self.identifier
 
     @override
